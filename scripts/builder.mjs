@@ -1,13 +1,29 @@
 import http from "node:http";
 import { isMerchantId } from "../src/server/site-input.mjs";
 import { isDeepStrictEqual } from "node:util";
+import { runInstalledSiteInput } from "./installed-site-input.mjs";
 
 export const operationKinds = ["APPLY_TEMPLATE", "PUBLISH_SITE"];
 const safeId = /^[a-zA-Z0-9][a-zA-Z0-9_-]*$/;
-const fail = (status, message) => Object.assign(new Error(message), { status });
+const fail = (status, message, code) => Object.assign(new Error(message), { status, code });
+
+async function readJson(request, maxBytes = Infinity) {
+  const chunks = [];
+  let size = 0;
+  for await (const chunk of request) {
+    size += chunk.length;
+    if (size > maxBytes) throw fail(413, "Request too large");
+    chunks.push(chunk);
+  }
+  try {
+    return JSON.parse(Buffer.concat(chunks).toString("utf8"));
+  } catch {
+    throw fail(400, "Invalid JSON", "INVALID_JSON");
+  }
+}
 
 /** One HTTP process owns the queue and its volatile observations. Nothing replays on restart. */
-export function createBuilder({ execute, logger = console }) {
+export function createBuilder({ execute, localDataDir, logger = console }) {
   const records = new Map(), queue = [];
   let accepting = true, processing, current = null;
   const cancellation = new AbortController();
@@ -64,12 +80,19 @@ export function createBuilder({ execute, logger = console }) {
         current: current ? { requestId: current.requestId, kind: current.request.kind, stage: current.stage } : null });
       if (req.method === "GET" && url.pathname.startsWith("/builds/")) return json(res, 200, get(decodeURIComponent(url.pathname.slice(8))));
       if (req.method === "POST" && url.pathname === "/build") {
-        const chunks=[];let size=0;for await(const chunk of req){size+=chunk.length;if(size>64*1024)throw fail(413,"Request too large");chunks.push(chunk);}
-        let request;try{request=JSON.parse(Buffer.concat(chunks).toString());}catch{throw fail(400,"Invalid JSON");}
-        const record=submit(request);return json(res,202,{requestId:record.requestId,status:record.status});
+        const record = submit(await readJson(req, 64 * 1024));
+        return json(res, 202, { requestId: record.requestId, status: record.status });
+      }
+      const operation = /^\/internal\/site-input\/(validate|instantiate)$/.exec(url.pathname)?.[1];
+      if (req.method === "POST" && operation) {
+        return json(res, 200, await runInstalledSiteInput(localDataDir, operation, await readJson(req)));
       }
       throw fail(404,"Not found");
-    }catch(error){json(res,error.status||500,{error:{message:error.message}});}
+    } catch (error) {
+      json(res, error.status || 500, {
+        error: { code: error.code, message: error.message, diagnostics: error.diagnostics },
+      });
+    }
   });
   return { server, submit, get, get done(){return processing||Promise.resolve();}, async stop(){
     accepting=false;queue.length=0;cancellation.abort();await processing;

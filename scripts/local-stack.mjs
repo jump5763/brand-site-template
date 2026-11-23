@@ -41,7 +41,7 @@ export async function startLocalStack({ env = process.env, logger = console, sig
   const cleanupTimer = setInterval(() => { void maintain().catch(error => logger.error(`Maintenance failed: ${error.message}`)); }, 60 * 60 * 1000);
   cleanupTimer.unref();
   const execute = (...args) => exclusive(() => runJob(...args));
-  const builder=createBuilder({execute,logger});
+  const builder=createBuilder({execute,localDataDir,logger});
   const startConfirmed = (...args) => exclusive(async () => {
     if (args.length) throw new Error("Current runtime startup accepts no package selector");
     const {activeRuntime} = await api("GET", "/site-runtime");
@@ -51,7 +51,7 @@ export async function startLocalStack({ env = process.env, logger = console, sig
   try {
     await listen(artifacts,artifactPort);
     signal?.throwIfAborted();
-    await listen(builder.server,builderPort);
+    await listen(builder.server,builderPort,env.BUILDER_HOST || undefined);
   } catch(error){clearInterval(cleanupTimer);await runtime.stop();if(artifacts.listening)await new Promise(r=>artifacts.close(r));throw error;}
   logger.log(`HTTP Builder ready on ${builder.server.address().port}; artifacts ${artifacts.address().port}; runtime ${runtime.getCurrent()?.runtimeId||"none"}`);
   const close=()=>closing??=(async()=>{
