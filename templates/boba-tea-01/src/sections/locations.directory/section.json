@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "locations.directory",
+  "type": "locations",
+  "variant": "directory",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Branch directory with one shared map, branch facts, and photo cards",
+    "description": "One full-width Google map that recentres on whichever shop card is chosen in the arrow-paged rail beneath it. Every card carries the storefront photograph, address, week's hours, tap-to-call phone, directions, and branch-specific ordering.",
+    "useWhen": [
+      "A locations page needs practical branch details alongside the map"
+    ],
+    "avoidWhen": [
+      "A homepage only needs a compact map and branch picker"
+    ],
+    "rendering": "client-island"
+  }
+}

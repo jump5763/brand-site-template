@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "faq.preview",
+  "type": "faq",
+  "variant": "preview",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Homepage FAQ preview",
+    "description": "Three collapsible questions with a plus and minus control on the right, plus a capsule link to the complete FAQ page.",
+    "useWhen": [
+      "A homepage should answer a few practical questions before checkout"
+    ],
+    "avoidWhen": [
+      "The full grouped FAQ page content is required"
+    ],
+    "rendering": "client-island"
+  }
+}

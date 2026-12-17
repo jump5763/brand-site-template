@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "home.story-preview",
+  "type": "home",
+  "variant": "story-preview",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Centered brand belief panel with scalloped edges",
+    "description": "Generous cream section with a large centered heading above a level wine panel with scalloped edges, a short paragraph, and a story action.",
+    "useWhen": [
+      "A short brand-belief statement should introduce a longer story page"
+    ],
+    "avoidWhen": [
+      "Long-form editorial copy with images needs a full story layout"
+    ],
+    "rendering": "server"
+  }
+}

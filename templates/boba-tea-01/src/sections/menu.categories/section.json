@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "menu.categories",
+  "type": "menu",
+  "variant": "categories",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Floating category dock",
+    "description": "Floating capsule dock pinned to the bottom edge of the viewport, styled with the same border, cream tint, shadow and blur as the site header and listing menu categories as anchor links. It stays hidden on load and glides up into view only while the item list is on screen, highlights the category currently being read, and slides away again when the reader reaches the footer. Each link jumps to the matching category Section on the same page.",
+    "useWhen": [
+      "A long menu page needs in-page category navigation that shows the reader's current position without taking up room at the top of the page"
+    ],
+    "avoidWhen": [
+      "The menu fits on one screen without categories"
+    ],
+    "rendering": "client-island"
+  }
+}

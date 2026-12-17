@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "story.hero",
+  "type": "story",
+  "variant": "hero",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Story opening with a square photograph",
+    "description": "Split hero with one square photograph beside a centred two-line headline and a short introduction. Supplies the page h1.",
+    "useWhen": [
+      "A brand story page opens with a photograph plus a short introduction"
+    ],
+    "avoidWhen": [
+      "The page needs long-form editorial copy blocks"
+    ],
+    "rendering": "server"
+  }
+}

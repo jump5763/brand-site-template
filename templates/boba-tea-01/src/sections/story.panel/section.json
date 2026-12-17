@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "story.panel",
+  "type": "story",
+  "variant": "panel",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Story panel wrapped in a scalloped wine band",
+    "description": "Deep-wine band that runs to both viewport edges with scalloped top and bottom edges meeting the neighbouring sections, holding a story heading, one or two paragraphs on an ivory surface, and a framed photograph.",
+    "useWhen": [
+      "A single story idea deserves a strong graphic band inside a page"
+    ],
+    "avoidWhen": [
+      "Multiple paragraphs need a plain reading layout"
+    ],
+    "rendering": "server"
+  }
+}

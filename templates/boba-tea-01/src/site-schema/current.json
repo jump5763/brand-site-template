@@ -1,0 +1,2287 @@
+{
+  "siteId": "good-chew",
+  "siteUrl": "https://goodchew.example.com",
+  "theme": {
+    "fonts": {
+      "heading": "Recoleta",
+      "typography": "System Sans"
+    },
+    "colors": {
+      "background": "#FFFEF6",
+      "foreground": "#541F03",
+      "card": "#FFFEF6",
+      "cardForeground": "#541F03",
+      "popover": "#FFFFDF",
+      "popoverForeground": "#541F03",
+      "primary": "#541F03",
+      "primaryForeground": "#FFFEF6",
+      "secondary": "#99CCFF",
+      "secondaryForeground": "#541F03",
+      "muted": "#FFFFDF",
+      "mutedForeground": "#6E6E73",
+      "accent": "#99CCFF",
+      "accentForeground": "#541F03",
+      "destructive": "#B3261E",
+      "destructiveForeground": "#FFFEF6",
+      "border": "#E9DCD4",
+      "input": "#D2D2D7",
+      "ring": "#541F03"
+    }
+  },
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "metadata": {
+        "canonicalPath": "/",
+        "title": "Good Chew — Bubble tea and fried chicken in Seattle",
+        "description": "Bubble tea shaken to order and buttermilk fried chicken dropped fresh in Seattle. Three shops, one paper bag, no small portions.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "home-hero",
+          "type": "home",
+          "variant": "hero",
+          "content": {
+            "headlineLines": ["Bubble tea,", "fried chicken,", "no small portions."],
+            "description": "Good Chew runs two counters in one shop: one shakes boba to order, the other drops buttermilk chicken into the fryer. Order both, eat either.",
+            "media": {
+              "kind": "image",
+              "path": "/media/c302ce18-1b00-4102-989e-9dc94c34a2a9-a9e7a0227568477.68421e805e7e5.webp",
+              "alt": "Brown sugar bubble tea with warm tapioca pearls layered in a tall clear cup",
+              "width": 2400,
+              "height": 1600
+            },
+            "action": {
+              "label": "Order Online",
+              "target": { "kind": "external", "href": "https://order.goodchew.example.com/" }
+            }
+          }
+        },
+        {
+          "id": "home-featured",
+          "type": "home",
+          "variant": "featured",
+          "content": {
+            "title": "Start with the order that built the shop",
+            "description": "Four things we would put in your hands on a first visit: the boba we are known for, the chicken we fry to order, the wings we glaze in honey butter, and the combo that puts two of them in one bag.",
+            "itemActionLabel": "View details",
+            "action": {
+              "label": "View full menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "items": [
+              {
+                "name": "Brown Sugar Boba Milk Tea",
+                "description": "Fresh milk, dark brown sugar syrup cooked in-house, and warm tapioca pearls.",
+                "price": "$6.50",
+                "badge": "Signature",
+                "image": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=1200&q=80",
+                  "alt": "Tall glass of milk tea with dark tapioca pearls settled at the bottom"
+                },
+                "target": { "kind": "page", "pageId": "item-brown-sugar-boba-milk-tea" }
+              },
+              {
+                "name": "Buttermilk Crispy Chicken",
+                "description": "Two pieces brined overnight, dredged twice, and fried when you order.",
+                "price": "$9.50",
+                "badge": "Fried to order",
+                "image": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1200&q=80",
+                  "alt": "Golden fried chicken pieces piled in a paper-lined basket"
+                },
+                "target": { "kind": "page", "pageId": "item-buttermilk-crispy-chicken" }
+              },
+              {
+                "name": "Honey Butter Wings",
+                "description": "Six wings tossed in honey, butter, and toasted garlic.",
+                "price": "$12.50",
+                "badge": "Shares well",
+                "image": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1200&q=80",
+                  "alt": "Glazed chicken wings piled on a plate"
+                },
+                "target": { "kind": "page", "pageId": "item-honey-butter-wings" }
+              },
+              {
+                "name": "Classic Combo",
+                "description": "One regular drink, two pieces of chicken, and a dip for the table.",
+                "price": "$14.50",
+                "badge": "Best value",
+                "image": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=1200&q=80",
+                  "alt": "Fried chicken with a drink and dip arranged together on a tray"
+                },
+                "target": { "kind": "page", "pageId": "item-classic-combo" }
+              }
+            ]
+          }
+        },
+        {
+          "id": "home-story-preview",
+          "type": "home",
+          "variant": "story-preview",
+          "content": {
+            "titleLines": ["Two cravings.", "One paper bag."],
+            "body": "We opened in 2019 because the same trip kept happening: a tea shop on one block, a chicken counter three blocks away, and a lukewarm bag in between. So we put both behind one door, cooked the boba every two hours, and started frying chicken to order instead of holding it under a lamp.",
+            "action": {
+              "label": "Read our story",
+              "target": { "kind": "page", "pageId": "story" }
+            }
+          }
+        },
+        {
+          "id": "home-locations",
+          "type": "locations",
+          "variant": "selector",
+          "content": {
+            "title": "Five shops, the same two counters",
+            "description": "Pick a shop to see the week's hours and the phone number. Every location card moves the map; directions open in Google Maps.",
+            "branches": [
+              {
+                "id": "capitol-hill",
+                "name": "Capitol Hill",
+                "addressLines": ["1524 E Olive Way", "Seattle, WA 98102"],
+                "phone": "(206) 555-0142",
+                "hours": [
+                  { "days": "Mon–Thu", "time": "11:00–21:00" },
+                  { "days": "Fri–Sat", "time": "11:00–23:00" },
+                  { "days": "Sun", "time": "11:00–20:00" }
+                ],
+                "mapQuery": "1524 E Olive Way, Seattle, WA 98102",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=1524%20E%20Olive%20Way%2C%20Seattle%2C%20WA%2098102",
+                "orderHref": "https://order.goodchew.example.com/",
+                "orderLabel": "Order Online"
+              },
+              {
+                "id": "ballard",
+                "name": "Ballard",
+                "addressLines": ["5412 Ballard Ave NW", "Seattle, WA 98107"],
+                "phone": "(206) 555-0188",
+                "hours": [
+                  { "days": "Mon–Thu", "time": "11:00–21:00" },
+                  { "days": "Fri–Sat", "time": "11:00–23:00" },
+                  { "days": "Sun", "time": "11:00–20:00" }
+                ],
+                "mapQuery": "5412 Ballard Ave NW, Seattle, WA 98107",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=5412%20Ballard%20Ave%20NW%2C%20Seattle%2C%20WA%2098107",
+                "orderHref": "https://order.goodchew.example.com/",
+                "orderLabel": "Order Online"
+              },
+              {
+                "id": "west-seattle",
+                "name": "West Seattle",
+                "addressLines": ["4455 California Ave SW", "Seattle, WA 98116"],
+                "phone": "(206) 555-0173",
+                "hours": [
+                  { "days": "Mon–Thu", "time": "11:00–21:00" },
+                  { "days": "Fri–Sat", "time": "11:00–23:00" },
+                  { "days": "Sun", "time": "11:00–20:00" }
+                ],
+                "mapQuery": "4455 California Ave SW, Seattle, WA 98116",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=4455%20California%20Ave%20SW%2C%20Seattle%2C%20WA%2098116",
+                "orderHref": "https://order.goodchew.example.com/",
+                "orderLabel": "Order Online"
+              },
+              {
+                "id": "fremont",
+                "name": "Fremont",
+                "addressLines": ["3512 Fremont Ave N", "Seattle, WA 98103"],
+                "phone": "(206) 555-0119",
+                "hours": [
+                  { "days": "Mon–Thu", "time": "11:00–21:00" },
+                  { "days": "Fri–Sat", "time": "11:00–23:00" },
+                  { "days": "Sun", "time": "11:00–20:00" }
+                ],
+                "mapQuery": "3512 Fremont Ave N, Seattle, WA 98103",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=3512%20Fremont%20Ave%20N%2C%20Seattle%2C%20WA%2098103",
+                "orderHref": "https://order.goodchew.example.com/",
+                "orderLabel": "Order Online"
+              },
+              {
+                "id": "columbia-city",
+                "name": "Columbia City",
+                "addressLines": ["4905 Rainier Ave S", "Seattle, WA 98118"],
+                "phone": "(206) 555-0156",
+                "hours": [
+                  { "days": "Mon–Thu", "time": "11:00–21:00" },
+                  { "days": "Fri–Sat", "time": "11:00–23:00" },
+                  { "days": "Sun", "time": "11:00–20:00" }
+                ],
+                "mapQuery": "4905 Rainier Ave S, Seattle, WA 98118",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=4905%20Rainier%20Ave%20S%2C%20Seattle%2C%20WA%2098118",
+                "orderHref": "https://order.goodchew.example.com/",
+                "orderLabel": "Order Online"
+              }
+            ],
+            "labels": {
+              "carouselLabel": "All five shops",
+              "mapLabel": "Map",
+              "previousLabel": "Previous shop",
+              "nextLabel": "Next shop",
+              "hoursLabel": "Hours",
+              "directionsLabel": "Get directions",
+              "orderLabel": "Order Online"
+            },
+            "allLocations": {
+              "label": "See all locations",
+              "target": { "kind": "page", "pageId": "locations" }
+            }
+          }
+        },
+        {
+          "id": "home-reviews",
+          "type": "home",
+          "variant": "reviews",
+          "content": {
+            "title": "What regulars tell us",
+            "description": "Six quotations from guests who order often enough that we know their usual. Draft copy for review before launch.",
+            "reviews": [
+              {
+                "quote": "The brown sugar boba is the only reason I walk past two other tea shops on my way home.",
+                "author": "Maya R.",
+                "detail": "Capitol Hill · weekly regular"
+              },
+              {
+                "quote": "Two pieces of chicken and a large jasmine tea for under fifteen dollars is genuinely generous.",
+                "author": "Devin K.",
+                "detail": "Ballard · lunch order"
+              },
+              {
+                "quote": "The team remembered my order and my kid's name by the second visit.",
+                "author": "Priya S.",
+                "detail": "West Seattle · family of four"
+              },
+              {
+                "quote": "Honey butter wings with a salted cream oolong is my Friday ritual, and they never rush the fryer.",
+                "author": "Tomas L.",
+                "detail": "Capitol Hill · Friday regular"
+              },
+              {
+                "quote": "We ordered the family bucket for six people and everyone found something they wanted.",
+                "author": "Aisha B.",
+                "detail": "Ballard · group order"
+              },
+              {
+                "quote": "Pickup was ready in eleven minutes on a Saturday and the chicken was still crackling.",
+                "author": "Jonah M.",
+                "detail": "West Seattle · pickup order"
+              }
+            ]
+          }
+        },
+        {
+          "id": "home-faq",
+          "type": "faq",
+          "variant": "preview",
+          "content": {
+            "title": "Before you order",
+            "description": "Three questions we answer most often at the counter. The full FAQ groups every question by topic.",
+            "items": [
+              {
+                "id": "book-table",
+                "question": "Do I need to book a table?",
+                "answer": "No. All five shops are walk-in only, and tables turn over quickly. For groups of eight or more, call the shop that morning and we will hold the long table for twenty minutes past your arrival time."
+              },
+              {
+                "id": "pickup-delivery",
+                "question": "Can I order for pickup or delivery?",
+                "answer": "Yes. Pickup is available at every shop through our ordering service, usually within fifteen minutes. Delivery runs through the same service inside a three-mile radius, depending on how busy the fryer is."
+              },
+              {
+                "id": "customise",
+                "question": "How do I choose sweetness, ice, and toppings?",
+                "answer": "Every drink is shaken to order, so sweetness from 0% to 100%, ice level, cup size, and toppings are all chosen when you add the drink to your order. Fried chicken takes portion, flavour, and sauce the same way."
+              }
+            ],
+            "action": {
+              "label": "Read the full FAQ",
+              "target": { "kind": "page", "pageId": "faq" }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu",
+      "path": "/menu",
+      "metadata": {
+        "canonicalPath": "/menu",
+        "title": "Menu — Good Chew",
+        "description": "The full Good Chew menu: 36 items across milk tea, fruit tea, specials, fried chicken, snacks, and combos, with prices and allergen details.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "menu-intro",
+          "type": "menu",
+          "variant": "intro",
+          "content": {
+            "title": "Everything we make",
+            "description": "Six categories, thirty-six items, and no hidden sizes. Drinks are shaken to order and chicken is fried when you order it, so a busy Saturday adds about ten minutes to the fryer.",
+            "media": {
+              "kind": "image",
+              "path": "/media/e394b1ae-230f-4d99-8d54-a926bd576cb7-brand-story-cafe.png",
+              "alt": "Two milk teas with tapioca pearls stood beside a basket of fried chicken",
+              "width": 1600,
+              "height": 1200
+            },
+            "action": {
+              "label": "Order Online",
+              "target": { "kind": "external", "href": "https://order.goodchew.example.com/" }
+            }
+          }
+        },
+        {
+          "id": "menu-nav",
+          "type": "menu",
+          "variant": "categories",
+          "content": {
+            "navLabel": "Menu categories",
+            "categories": [
+              { "id": "milk-tea", "name": "Milk tea" },
+              { "id": "fruit-tea", "name": "Fruit tea" },
+              { "id": "specials", "name": "Specials" },
+              { "id": "fried-chicken", "name": "Fried chicken" },
+              { "id": "snacks", "name": "Snacks" },
+              { "id": "combos", "name": "Combos" }
+            ]
+          }
+        },
+        {
+          "id": "milk-tea",
+          "type": "menu",
+          "variant": "catalog",
+          "content": {
+            "category": {
+              "name": "Milk tea",
+              "description": "Fresh milk and tea shaken with ice. Sweetness and ice chosen per drink.",
+              "items": [
+                {
+                  "name": "Brown Sugar Boba Milk Tea",
+                  "description": "Dark brown sugar syrup cooked in-house, fresh milk, warm tapioca pearls.",
+                  "price": "$6.50",
+                  "badge": "Signature",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=1000&q=80", "alt": "Milk tea with tapioca pearls in a tall glass" },
+                  "target": { "kind": "page", "pageId": "item-brown-sugar-boba-milk-tea" }
+                },
+                {
+                  "name": "Jasmine Milk Tea",
+                  "description": "Jasmine green tea, fresh milk, and a light hand with the sugar.",
+                  "price": "$5.75",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1000&q=80", "alt": "Pale milk tea served over ice in a clear cup" },
+                  "target": { "kind": "page", "pageId": "item-jasmine-milk-tea" }
+                },
+                {
+                  "name": "Taro Coconut Milk Tea",
+                  "description": "Steamed taro, coconut milk, and black tea for a nutty finish.",
+                  "price": "$6.25",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1525803377221-4f6ccdaa5133?auto=format&fit=crop&w=1000&q=80", "alt": "Purple taro milk tea in a glass with a wide straw" },
+                  "target": { "kind": "page", "pageId": "item-taro-coconut-milk-tea" }
+                },
+                {
+                  "name": "Matcha Oat Milk Tea",
+                  "description": "Ceremonial-grade matcha whisked to order with oat milk.",
+                  "price": "$6.75",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=1000&q=80", "alt": "Green matcha latte in a clear glass with ice" },
+                  "target": { "kind": "page", "pageId": "item-matcha-oat-milk-tea" }
+                },
+                {
+                  "name": "Oolong Milk Tea",
+                  "description": "Roasted oolong shaken with fresh milk. Toasty rather than floral.",
+                  "price": "$5.95",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1000&q=80", "alt": "Oolong milk tea over ice in a tall glass" },
+                  "target": { "kind": "page", "pageId": "item-oolong-milk-tea" }
+                },
+                {
+                  "name": "Lychee Milk Tea",
+                  "description": "Lychee purée, black tea, and fresh milk, shaken over ice.",
+                  "price": "$6.25",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1000&q=80", "alt": "Pink lychee milk tea over ice in a glass" },
+                  "target": { "kind": "page", "pageId": "item-lychee-milk-tea" }
+                }
+              ]
+            },
+            "labels": { "itemActionLabel": "View details" }
+          }
+        },
+        {
+          "id": "fruit-tea",
+          "type": "menu",
+          "variant": "catalog",
+          "content": {
+            "category": {
+              "name": "Fruit tea",
+              "description": "Brewed tea over real fruit, shaken with ice. No powders.",
+              "items": [
+                {
+                  "name": "Mango Passionfruit Tea",
+                  "description": "Alphonso mango purée, passionfruit, and green tea with a salty edge.",
+                  "price": "$6.75",
+                  "badge": "Summer",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=1000&q=80", "alt": "Yellow mango tea with ice in a tall glass" },
+                  "target": { "kind": "page", "pageId": "item-mango-passionfruit-tea" }
+                },
+                {
+                  "name": "Strawberry Basil Tea",
+                  "description": "Muddled strawberries, fresh basil, and black tea.",
+                  "price": "$6.50",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=1000&q=80", "alt": "Strawberry iced tea with fruit pieces and ice" },
+                  "target": { "kind": "page", "pageId": "item-strawberry-basil-tea" }
+                },
+                {
+                  "name": "Yuzu Green Tea",
+                  "description": "Yuzu juice, honey, and sencha over crushed ice.",
+                  "price": "$6.25",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=1000&q=80", "alt": "Citrus tea with a slice of yuzu on the rim" },
+                  "target": { "kind": "page", "pageId": "item-yuzu-green-tea" }
+                },
+                {
+                  "name": "Lychee Rose Tea",
+                  "description": "Lychee juice, a spoon of rose syrup, and jasmine tea.",
+                  "price": "$6.50",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1000&q=80", "alt": "Pink lychee tea in a glass with ice and a straw" },
+                  "target": { "kind": "page", "pageId": "item-lychee-rose-tea" }
+                },
+                {
+                  "name": "Peach Oolong Tea",
+                  "description": "White peach purée and chilled oolong, nothing else in the cup.",
+                  "price": "$6.75",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=1000&q=80", "alt": "Peach oolong tea with fruit pieces over ice" },
+                  "target": { "kind": "page", "pageId": "item-peach-oolong-tea" }
+                },
+                {
+                  "name": "Grapefruit Green Tea",
+                  "description": "Ruby grapefruit, jasmine green tea, and a pinch of salt.",
+                  "price": "$6.50",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1000&q=80", "alt": "Pink grapefruit green tea with ice in a glass" },
+                  "target": { "kind": "page", "pageId": "item-grapefruit-green-tea" }
+                }
+              ]
+            },
+            "labels": { "itemActionLabel": "View details" }
+          }
+        },
+        {
+          "id": "specials",
+          "type": "menu",
+          "variant": "catalog",
+          "content": {
+            "category": {
+              "name": "Specials",
+              "description": "Shakes, coolers, and drinks we keep changing our minds about.",
+              "items": [
+                {
+                  "name": "Salted Cream Oolong",
+                  "description": "Roasted oolong under a thick salted cream cap.",
+                  "price": "$6.75",
+                  "badge": "Staff pick",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1000&q=80", "alt": "Oolong tea topped with a layer of salted cream" },
+                  "target": { "kind": "page", "pageId": "item-salted-cream-oolong" }
+                },
+                {
+                  "name": "Peanut Butter Shake",
+                  "description": "Roasted peanut butter, vanilla ice cream, and a pinch of salt.",
+                  "price": "$7.25",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=1000&q=80", "alt": "Thick milkshake in a tall glass with a straw" },
+                  "target": { "kind": "page", "pageId": "item-peanut-butter-shake" }
+                },
+                {
+                  "name": "Horchata Boba",
+                  "description": "Rice, cinnamon, and milk with cold tapioca pearls.",
+                  "price": "$6.95",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1000&q=80", "alt": "Creamy iced drink dusted with cinnamon" },
+                  "target": { "kind": "page", "pageId": "item-horchata-boba" }
+                },
+                {
+                  "name": "Sparkling Hibiscus Cooler",
+                  "description": "Steeped hibiscus, lime, and soda water over ice.",
+                  "price": "$6.25",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=1000&q=80", "alt": "Deep red sparkling cooler in a glass with lime" },
+                  "target": { "kind": "page", "pageId": "item-sparkling-hibiscus-cooler" }
+                },
+                {
+                  "name": "Vietnamese Iced Coffee",
+                  "description": "Dark-roast coffee dripped straight onto sweetened condensed milk.",
+                  "price": "$6.50",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1000&q=80", "alt": "Iced coffee with condensed milk in a glass" },
+                  "target": { "kind": "page", "pageId": "item-vietnamese-iced-coffee" }
+                },
+                {
+                  "name": "Ube Cream Soda",
+                  "description": "Ube syrup, soda, and a slow float of cold cream.",
+                  "price": "$6.95",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=1000&q=80", "alt": "Purple ube cream soda in a tall glass with ice" },
+                  "target": { "kind": "page", "pageId": "item-ube-cream-soda" }
+                }
+              ]
+            },
+            "labels": { "itemActionLabel": "View details" }
+          }
+        },
+        {
+          "id": "fried-chicken",
+          "type": "menu",
+          "variant": "catalog",
+          "content": {
+            "category": {
+              "name": "Fried chicken",
+              "description": "Brined overnight, dredged twice, fried when you order. Two pieces to a portion unless stated.",
+              "items": [
+                {
+                  "name": "Buttermilk Crispy Chicken",
+                  "description": "Overnight buttermilk brine, double dredge, craggy crust.",
+                  "price": "$9.50",
+                  "badge": "Fried to order",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1000&q=80", "alt": "Crisp fried chicken pieces in a basket" },
+                  "target": { "kind": "page", "pageId": "item-buttermilk-crispy-chicken" }
+                },
+                {
+                  "name": "Honey Butter Wings",
+                  "description": "Six wings tossed in honey, butter, and toasted garlic.",
+                  "price": "$12.50",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1000&q=80", "alt": "Glazed chicken wings piled on a plate" },
+                  "target": { "kind": "page", "pageId": "item-honey-butter-wings" }
+                },
+                {
+                  "name": "Gochujang Chicken Sandwich",
+                  "description": "Fried thigh, gochujang glaze, pickles, and slaw in a milk bun.",
+                  "price": "$11.75",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=1000&q=80", "alt": "Fried chicken sandwich with pickles in a soft bun" },
+                  "target": { "kind": "page", "pageId": "item-gochujang-chicken-sandwich" }
+                },
+                {
+                  "name": "Five-Spice Tenders",
+                  "description": "Five tenders dusted with five-spice and white pepper.",
+                  "price": "$10.25",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1000&q=80", "alt": "Chicken tenders arranged beside a dipping sauce" },
+                  "target": { "kind": "page", "pageId": "item-five-spice-tenders" }
+                },
+                {
+                  "name": "Nashville Hot Chicken",
+                  "description": "Buttermilk chicken brushed with cayenne and brown sugar oil.",
+                  "price": "$10.75",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=1000&q=80", "alt": "Hot fried chicken pieces coated in red spice oil" },
+                  "target": { "kind": "page", "pageId": "item-nashville-hot-chicken" }
+                },
+                {
+                  "name": "Karaage with Yuzu Mayo",
+                  "description": "Soy and ginger marinated thigh, rice-flour crust, yuzu mayo.",
+                  "price": "$9.95",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1000&q=80", "alt": "Japanese fried chicken pieces with a small bowl of yuzu mayonnaise" },
+                  "target": { "kind": "page", "pageId": "item-karaage-yuzu-mayo" }
+                }
+              ]
+            },
+            "labels": { "itemActionLabel": "View details" }
+          }
+        },
+        {
+          "id": "snacks",
+          "type": "menu",
+          "variant": "catalog",
+          "content": {
+            "category": {
+              "name": "Snacks",
+              "description": "Small plates to fill the gap while the fryer works.",
+              "items": [
+                {
+                  "name": "Shoestring Fries",
+                  "description": "Thin-cut fries, double fried, salted at the pass.",
+                  "price": "$4.75",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=1000&q=80", "alt": "Shoestring fries stacked in a paper cone" },
+                  "target": { "kind": "page", "pageId": "item-shoestring-fries" }
+                },
+                {
+                  "name": "Pickled Cucumber Salad",
+                  "description": "Rice vinegar, sesame, chilli, and cold cucumber.",
+                  "price": "$4.25",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1000&q=80", "alt": "Cold cucumber salad with sesame seeds in a bowl" },
+                  "target": { "kind": "page", "pageId": "item-pickled-cucumber-salad" }
+                },
+                {
+                  "name": "Corn Cheese Toast",
+                  "description": "Sweetcorn, mozzarella, and spring onion on thick toast.",
+                  "price": "$6.50",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=1000&q=80", "alt": "Toasted bread topped with melted cheese and corn" },
+                  "target": { "kind": "page", "pageId": "item-corn-cheese-toast" }
+                },
+                {
+                  "name": "Chicken Skin Chips",
+                  "description": "Crisp chicken skin with our house five-spice salt.",
+                  "price": "$5.50",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=80", "alt": "Crisp golden chicken skin pieces in a small bowl" },
+                  "target": { "kind": "page", "pageId": "item-chicken-skin-chips" }
+                },
+                {
+                  "name": "Kimchi Fried Rice",
+                  "description": "Aged kimchi, short-grain rice, and a fried egg on top.",
+                  "price": "$7.50",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=1000&q=80", "alt": "Kimchi fried rice with a fried egg in a bowl" },
+                  "target": { "kind": "page", "pageId": "item-kimchi-fried-rice" }
+                },
+                {
+                  "name": "Chilli Oil Wontons",
+                  "description": "Pork wontons, black vinegar, and house chilli oil.",
+                  "price": "$7.95",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=1000&q=80", "alt": "Wontons in red chilli oil with spring onion in a bowl" },
+                  "target": { "kind": "page", "pageId": "item-chilli-oil-wontons" }
+                }
+              ]
+            },
+            "labels": { "itemActionLabel": "View details" }
+          }
+        },
+        {
+          "id": "combos",
+          "type": "menu",
+          "variant": "catalog",
+          "content": {
+            "category": {
+              "name": "Combos",
+              "description": "Tea and chicken in one bag, at a lower price than ordering both.",
+              "items": [
+                {
+                  "name": "Classic Combo",
+                  "description": "One regular drink, two pieces of chicken, and a dip.",
+                  "price": "$14.50",
+                  "badge": "Best value",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=1000&q=80", "alt": "Chicken and a drink on a tray with a pot of dip" },
+                  "target": { "kind": "page", "pageId": "item-classic-combo" }
+                },
+                {
+                  "name": "Wing and Tea Combo",
+                  "description": "Six wings, one regular drink, and two dips.",
+                  "price": "$16.50",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=1000&q=80", "alt": "Basket of wings beside a cold drink" },
+                  "target": { "kind": "page", "pageId": "item-wing-and-tea-combo" }
+                },
+                {
+                  "name": "Sandwich Combo",
+                  "description": "One chicken sandwich, fries, and a regular drink.",
+                  "price": "$17.25",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=1000&q=80", "alt": "Chicken sandwich with fries and a drink" },
+                  "target": { "kind": "page", "pageId": "item-sandwich-combo" }
+                },
+                {
+                  "name": "Family Bucket",
+                  "description": "Eight pieces of chicken and two large drinks.",
+                  "price": "$34.00",
+                  "badge": "Feeds four",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1000&q=80", "alt": "Large bucket of fried chicken opened on a table" },
+                  "target": { "kind": "page", "pageId": "item-family-bucket" }
+                },
+                {
+                  "name": "Solo Lunch Combo",
+                  "description": "Two pieces of chicken, rice, and a regular drink. Weekdays until 3pm.",
+                  "price": "$12.50",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80", "alt": "Fried chicken, rice, and a drink on a tray" },
+                  "target": { "kind": "page", "pageId": "item-solo-lunch-combo" }
+                },
+                {
+                  "name": "Matcha Snack Combo",
+                  "description": "Any milk tea plus any snack, $1.50 off the pair.",
+                  "price": "$11.50",
+                  "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80", "alt": "Iced matcha drink and a snack on a tray" },
+                  "target": { "kind": "page", "pageId": "item-matcha-snack-combo" }
+                }
+              ]
+            },
+            "labels": { "itemActionLabel": "View details" }
+          }
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "path": "/story",
+      "metadata": {
+        "canonicalPath": "/story",
+        "title": "Our story — Good Chew",
+        "description": "How a tea shop, a chicken counter, and a lukewarm paper bag became one Seattle shop with five branches.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "story-hero",
+          "type": "story",
+          "variant": "hero",
+          "content": {
+            "titleLines": ["Tea and chicken", "in one shop."],
+            "intro": "Good Chew started as a weekly walk between a tea shop on Olive Way and a chicken counter three blocks away. The tea was good. The chicken was good. The bag was always lukewarm by the time we got home.",
+            "media": {
+              "kind": "image",
+              "path": "/media/87ae10f6-d01a-4794-99ad-c49fb44ef30f-community-picnic.png",
+              "alt": "Warm café interior with wooden tables and pendant lights",
+              "width": 1600,
+              "height": 1100
+            }
+          }
+        },
+        {
+          "id": "story-panel",
+          "type": "story",
+          "variant": "panel",
+          "content": {
+            "title": "The bag that started the shop",
+            "paragraphs": [
+              "In 2019 we leased a narrow room on E Olive Way with two windows and a kitchen that could only face one direction. We put the tea counter at the front and the fryer at the back, close enough that a boba order and a basket of chicken leave the pass together.",
+              "The rule we wrote on the wall the first week still holds: boba is cooked in small batches every two hours, and chicken goes into the oil when the order prints, never before."
+            ],
+            "media": {
+              "kind": "image",
+              "path": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1400&q=80",
+              "alt": "Basket of freshly fried chicken on a paper-lined counter",
+              "width": 1400,
+              "height": 1050
+            }
+          }
+        },
+        {
+          "id": "story-editorial",
+          "type": "story",
+          "variant": "editorial",
+          "content": {
+            "title": "Two counters, one pass",
+            "paragraphs": [
+              "Tea: we brew jasmine, oolong, and sencha fresh every four hours, then shake each drink to order. Sweetness is syrup, not powder, so 25% actually tastes like 25%.",
+              "Chicken: thighs and wings brine overnight in buttermilk, get a double dredge in seasoned flour, and rest for four minutes after frying so the crust stays on the bird instead of in the bag.",
+              "Everything that can be made in-house is: brown sugar syrup, five-spice salt, pickles, and the dips we send out with every basket."
+            ],
+            "caption": "Draft photograph: the fryer station at the Capitol Hill shop, mid-service.",
+            "media": {
+              "kind": "image",
+              "path": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1800&q=80",
+              "alt": "Glazed fried chicken pieces resting on a rack in a restaurant kitchen",
+              "width": 1800,
+              "height": 1000
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "locations",
+      "path": "/locations",
+      "metadata": {
+        "canonicalPath": "/locations",
+        "title": "Locations — Good Chew",
+        "description": "Five Good Chew shops in Seattle: Capitol Hill, Ballard, West Seattle, Fremont, and Columbia City. Addresses, opening hours, phone numbers, and directions on one map.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "locations-intro",
+          "type": "locations",
+          "variant": "intro",
+          "content": {
+            "title": "Five walk-in shops",
+            "intro": "Pick the shop closest to you. Choosing a location card below moves the map to that address, and every card carries the shop's hours, phone number, and directions.",
+            "media": {
+              "kind": "image",
+              "path": "/media/99d17674-9d9a-45ae-854b-f1ac57ee3094-storefront-location.png",
+              "alt": "Warm dining room with timber tables and pendant lights",
+              "width": 1600,
+              "height": 1200
+            }
+          }
+        },
+        {
+          "id": "locations-directory",
+          "type": "locations",
+          "variant": "directory",
+          "content": {
+            "title": "Pick a shop",
+            "description": "Every shop runs both counters and the full menu. Hours differ only on Sundays and holidays.",
+            "branches": [
+              {
+                "id": "capitol-hill",
+                "name": "Capitol Hill",
+                "addressLines": ["1524 E Olive Way", "Seattle, WA 98102"],
+                "phone": "(206) 555-0142",
+                "hours": [
+                  { "days": "Mon–Thu", "time": "11:00–21:00" },
+                  { "days": "Fri–Sat", "time": "11:00–23:00" },
+                  { "days": "Sun", "time": "11:00–20:00" }
+                ],
+                "mapQuery": "1524 E Olive Way, Seattle, WA 98102",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=1524%20E%20Olive%20Way%2C%20Seattle%2C%20WA%2098102",
+                "orderHref": "https://order.goodchew.example.com/",
+                "orderLabel": "Order Online",
+                "photo": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1400&q=80",
+                  "alt": "Shopfront with large windows and a small counter inside"
+                }
+              },
+              {
+                "id": "ballard",
+                "name": "Ballard",
+                "addressLines": ["5412 Ballard Ave NW", "Seattle, WA 98107"],
+                "phone": "(206) 555-0188",
+                "hours": [
+                  { "days": "Mon–Thu", "time": "11:00–21:00" },
+                  { "days": "Fri–Sat", "time": "11:00–23:00" },
+                  { "days": "Sun", "time": "11:00–20:00" }
+                ],
+                "mapQuery": "5412 Ballard Ave NW, Seattle, WA 98107",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=5412%20Ballard%20Ave%20NW%2C%20Seattle%2C%20WA%2098107",
+                "orderHref": "https://order.goodchew.example.com/",
+                "orderLabel": "Order Online",
+                "photo": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1400&q=80",
+                  "alt": "Café interior with a long bench seat and hanging lamps"
+                }
+              },
+              {
+                "id": "west-seattle",
+                "name": "West Seattle",
+                "addressLines": ["4455 California Ave SW", "Seattle, WA 98116"],
+                "phone": "(206) 555-0173",
+                "hours": [
+                  { "days": "Mon–Thu", "time": "11:00–21:00" },
+                  { "days": "Fri–Sat", "time": "11:00–23:00" },
+                  { "days": "Sun", "time": "11:00–20:00" }
+                ],
+                "mapQuery": "4455 California Ave SW, Seattle, WA 98116",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=4455%20California%20Ave%20SW%2C%20Seattle%2C%20WA%2098116",
+                "orderHref": "https://order.goodchew.example.com/",
+                "orderLabel": "Order Online",
+                "photo": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=1400&q=80",
+                  "alt": "Neighbourhood restaurant with warm lighting and wooden tables"
+                }
+              },
+              {
+                "id": "fremont",
+                "name": "Fremont",
+                "addressLines": ["3512 Fremont Ave N", "Seattle, WA 98103"],
+                "phone": "(206) 555-0119",
+                "hours": [
+                  { "days": "Mon–Thu", "time": "11:00–21:00" },
+                  { "days": "Fri–Sat", "time": "11:00–23:00" },
+                  { "days": "Sun", "time": "11:00–20:00" }
+                ],
+                "mapQuery": "3512 Fremont Ave N, Seattle, WA 98103",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=3512%20Fremont%20Ave%20N%2C%20Seattle%2C%20WA%2098103",
+                "orderHref": "https://order.goodchew.example.com/",
+                "orderLabel": "Order Online",
+                "photo": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1400&q=80",
+                  "alt": "Dining room with wooden tables and chairs beside large windows"
+                }
+              },
+              {
+                "id": "columbia-city",
+                "name": "Columbia City",
+                "addressLines": ["4905 Rainier Ave S", "Seattle, WA 98118"],
+                "phone": "(206) 555-0156",
+                "hours": [
+                  { "days": "Mon–Thu", "time": "11:00–21:00" },
+                  { "days": "Fri–Sat", "time": "11:00–23:00" },
+                  { "days": "Sun", "time": "11:00–20:00" }
+                ],
+                "mapQuery": "4905 Rainier Ave S, Seattle, WA 98118",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=4905%20Rainier%20Ave%20S%2C%20Seattle%2C%20WA%2098118",
+                "orderHref": "https://order.goodchew.example.com/",
+                "orderLabel": "Order Online",
+                "photo": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1400&q=80",
+                  "alt": "Café counter with stools and warm pendant lighting"
+                }
+              }
+            ],
+            "labels": {
+              "carouselLabel": "All five shops",
+              "mapLabel": "Map",
+              "previousLabel": "Previous shop",
+              "nextLabel": "Next shop",
+              "hoursLabel": "Hours",
+              "directionsLabel": "Get directions",
+              "orderLabel": "Order Online"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "path": "/faq",
+      "metadata": {
+        "canonicalPath": "/faq",
+        "title": "FAQ — Good Chew",
+        "description": "Answers about visiting, ordering and pickup, customising drinks, and ingredients or allergens at Good Chew.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "faq-intro",
+          "type": "faq",
+          "variant": "intro",
+          "content": {
+            "title": "Questions, answered",
+            "intro": "Visiting, ordering, customising a drink, and what is inside the food. Several answers can stay open, so you can read a whole group at once.",
+            "media": {
+              "kind": "image",
+              "path": "/media/a55d7555-80f2-4b69-b41e-fe546ed874ab-menu-matcha-latte.png",
+              "alt": "Tray holding fried chicken and a cold drink at the pickup counter",
+              "width": 1600,
+              "height": 1200
+            }
+          }
+        },
+        {
+          "id": "faq-groups",
+          "type": "faq",
+          "variant": "groups",
+          "content": {
+            "groups": [
+              {
+                "id": "visiting",
+                "name": "Visiting",
+                "description": "Hours, seating, and what to expect when you walk in.",
+                "items": [
+                  {
+                    "id": "opening-hours",
+                    "question": "When are the shops open?",
+                    "answer": "Monday to Thursday 11:00 to 21:00, Friday and Saturday 11:00 to 23:00, and Sunday 11:00 to 20:00. The fryer closes thirty minutes before the shop does, so the last chicken order is half an hour earlier."
+                  },
+                  {
+                    "id": "reservations",
+                    "question": "Can I reserve a table?",
+                    "answer": "No. All five shops are walk-in only. For groups of eight or more, call the shop that morning and we will hold the long table for twenty minutes past your stated arrival time."
+                  },
+                  {
+                    "id": "seating",
+                    "question": "Is there seating for a small group?",
+                    "answer": "Capitol Hill has a long shared table for eight. Ballard has bench seating for six plus four window seats. West Seattle has six two-person tables that we push together on request."
+                  },
+                  {
+                    "id": "dogs",
+                    "question": "Can I bring a dog?",
+                    "answer": "Well-behaved dogs are welcome at the two outdoor tables at Ballard and West Seattle. Inside, only service animals, as required by health rules."
+                  }
+                ]
+              },
+              {
+                "id": "ordering",
+                "name": "Ordering and pickup",
+                "description": "How the ordering service works and how long the fryer takes.",
+                "items": [
+                  {
+                    "id": "pickup-time",
+                    "question": "How long does pickup take?",
+                    "answer": "Usually ten to fifteen minutes. When the fryer is at its busiest on a Friday or Saturday evening, the ordering service shows a live estimate before you confirm."
+                  },
+                  {
+                    "id": "delivery",
+                    "question": "Do you deliver?",
+                    "answer": "Yes, through the same ordering service, inside a three-mile radius of each shop. Fried chicken travels better than most food, but we recommend eating within twenty minutes of pickup."
+                  },
+                  {
+                    "id": "changes",
+                    "question": "Can I change an order after placing it?",
+                    "answer": "Call the shop directly using the number on your confirmation. If the fryer has not started your chicken, we can usually change it; once it is in the oil, we cannot."
+                  }
+                ]
+              },
+              {
+                "id": "customising",
+                "name": "Drinks and customising",
+                "description": "Sweetness, ice, toppings, and milk swaps.",
+                "items": [
+                  {
+                    "id": "sweetness",
+                    "question": "How sweet is 50% sweetness?",
+                    "answer": "Sweetness is added as syrup, not powder, so 50% is roughly half the sugar of our standard recipe. Most first-time guests order 50% or 75%; 0% is unsweetened tea with milk."
+                  },
+                  {
+                    "id": "milk-swap",
+                    "question": "Can I swap the milk?",
+                    "answer": "Yes. Oat milk is available for every milk tea and shake, and soy milk at Capitol Hill and Ballard. Swaps add $0.75 and are chosen inside the ordering service."
+                  },
+                  {
+                    "id": "toppings",
+                    "question": "Which toppings do you have?",
+                    "answer": "Tapioca pearls cooked every two hours, grass jelly, and cheese foam, each $0.75 to $1.00. Pearls are the only topping we cannot add to the sparkling coolers, because they sink and set."
+                  }
+                ]
+              },
+              {
+                "id": "ingredients",
+                "name": "Ingredients and allergens",
+                "description": "What is in the food, and how we handle allergies.",
+                "items": [
+                  {
+                    "id": "allergen-list",
+                    "question": "What allergens are in the kitchen?",
+                    "answer": "Gluten, milk, egg, soy, sesame, and peanuts are all handled in the same kitchen. Each item page lists the allergens it contains, and staff can read the full ingredient sheet at the counter."
+                  },
+                  {
+                    "id": "gluten-free",
+                    "question": "Do you have gluten-free options?",
+                    "answer": "Fruit teas, coolers, and plain milk tea are gluten-free. The fryer is shared with buttermilk-brined chicken, so no fried item can be guaranteed gluten-free. Rice bowls are not currently on the menu."
+                  },
+                  {
+                    "id": "vegetarian",
+                    "question": "Is anything vegetarian?",
+                    "answer": "All drinks are vegetarian, and oat or soy milk can replace dairy. Shoestring fries, pickled cucumber salad, and corn cheese toast are cooked separately from the chicken fryer."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-brown-sugar-boba-milk-tea",
+      "path": "/menu/brown-sugar-boba-milk-tea",
+      "metadata": {
+        "canonicalPath": "/menu/brown-sugar-boba-milk-tea",
+        "title": "Brown Sugar Boba Milk Tea — Good Chew",
+        "description": "Dark brown sugar syrup cooked in-house, cold fresh milk, and warm tapioca pearls. $6.50, with cup size, sweetness, ice, and toppings chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Brown Sugar Boba Milk Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "milk-tea" },
+            "backLabel": "Back to milk tea",
+            "description": "Our signature drink: dark brown sugar syrup cooked in-house and swirled down the inside of the cup, cold fresh milk, and tapioca pearls kept warm until the moment they go in.",
+            "price": "$6.50",
+            "badge": "Signature",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1558857563-b371033873b8?auto=format&fit=crop&w=1200&q=80", "alt": "Milk tea with brown sugar streaks and tapioca pearls in a clear cup" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-jasmine-milk-tea",
+      "path": "/menu/jasmine-milk-tea",
+      "metadata": {
+        "canonicalPath": "/menu/jasmine-milk-tea",
+        "title": "Jasmine Milk Tea — Good Chew",
+        "description": "Jasmine green tea with fresh milk and a light hand with the sugar. $5.75 with cup size, sweetness, and ice chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Jasmine Milk Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "milk-tea" },
+            "backLabel": "Back to milk tea",
+            "description": "Jasmine green tea brewed fresh every four hours, then shaken with cold fresh milk. Floral rather than sweet, which is why most guests order it at 50%.",
+            "price": "$5.75",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1200&q=80", "alt": "Pale jasmine milk tea served over ice in a clear cup" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-taro-coconut-milk-tea",
+      "path": "/menu/taro-coconut-milk-tea",
+      "metadata": {
+        "canonicalPath": "/menu/taro-coconut-milk-tea",
+        "title": "Taro Coconut Milk Tea — Good Chew",
+        "description": "Steamed taro and coconut milk with black tea. $6.25 with cup size, sweetness, ice, and toppings chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Taro Coconut Milk Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "milk-tea" },
+            "backLabel": "Back to milk tea",
+            "description": "Real taro steamed and pressed to order, loosened with coconut milk, and finished with black tea. Nutty rather than candy-sweet.",
+            "price": "$6.25",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1525803377221-4f6ccdaa5133?auto=format&fit=crop&w=1200&q=80", "alt": "Purple taro milk tea in a glass with a wide straw" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-matcha-oat-milk-tea",
+      "path": "/menu/matcha-oat-milk-tea",
+      "metadata": {
+        "canonicalPath": "/menu/matcha-oat-milk-tea",
+        "title": "Matcha Oat Milk Tea — Good Chew",
+        "description": "Ceremonial-grade matcha whisked to order and shaken with oat milk. $6.75 with cup size, sweetness, and ice chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Matcha Oat Milk Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "milk-tea" },
+            "backLabel": "Back to milk tea",
+            "description": "Ceremonial-grade matcha whisked with a little hot water, then shaken hard with oat milk and ice so it stays suspended instead of settling into a bitter layer.",
+            "price": "$6.75",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=1200&q=80", "alt": "Green matcha latte in a clear glass filled with ice" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-oolong-milk-tea",
+      "path": "/menu/oolong-milk-tea",
+      "metadata": {
+        "canonicalPath": "/menu/oolong-milk-tea",
+        "title": "Oolong Milk Tea — Good Chew",
+        "description": "Roasted oolong tea shaken with fresh milk. $5.95 with cup size, sweetness, ice, and milk chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Oolong Milk Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "milk-tea" },
+            "backLabel": "Back to milk tea",
+            "description": "Roasted oolong brewed four minutes, chilled, then shaken with fresh milk. The roast keeps the drink from reading sweet, which is why most guests order it at full sugar.",
+            "price": "$5.95",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1200&q=80", "alt": "Oolong milk tea with a light cream cap in a glass" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-lychee-milk-tea",
+      "path": "/menu/lychee-milk-tea",
+      "metadata": {
+        "canonicalPath": "/menu/lychee-milk-tea",
+        "title": "Lychee Milk Tea — Good Chew",
+        "description": "Lychee purée blended into black tea and topped with fresh milk. $6.25 with cup size, sweetness, ice, and toppings chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Lychee Milk Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "milk-tea" },
+            "backLabel": "Back to milk tea",
+            "description": "Tinned lychee is the honest choice here: it keeps the perfume that fresh fruit loses on the way to the shop. We blend the fruit into black tea, then top the cup with fresh milk.",
+            "price": "$6.25",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=1200&q=80", "alt": "Pink lychee milk tea over ice with a wide straw" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-mango-passionfruit-tea",
+      "path": "/menu/mango-passionfruit-tea",
+      "metadata": {
+        "canonicalPath": "/menu/mango-passionfruit-tea",
+        "title": "Mango Passionfruit Tea — Good Chew",
+        "description": "Alphonso mango purée and passionfruit shaken with green tea over ice. $6.75 with sweetness and toppings chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Mango Passionfruit Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fruit-tea" },
+            "backLabel": "Back to fruit tea",
+            "description": "Alphonso mango purée and fresh passionfruit shaken with jasmine green tea and a pinch of salt, which keeps the fruit from tasting flat.",
+            "price": "$6.75",
+            "badge": "Summer",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=1200&q=80", "alt": "Yellow mango tea with ice in a tall glass" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-strawberry-basil-tea",
+      "path": "/menu/strawberry-basil-tea",
+      "metadata": {
+        "canonicalPath": "/menu/strawberry-basil-tea",
+        "title": "Strawberry Basil Tea — Good Chew",
+        "description": "Muddled strawberries, fresh basil, and black tea shaken over ice. $6.50 with sweetness and toppings chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Strawberry Basil Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fruit-tea" },
+            "backLabel": "Back to fruit tea",
+            "description": "Strawberries muddled to order with fresh basil leaves, topped with black tea. The basil is added last so it stays green and peppery rather than stewed.",
+            "price": "$6.50",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=1200&q=80", "alt": "Strawberry iced tea with fruit pieces and ice in a glass" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-yuzu-green-tea",
+      "path": "/menu/yuzu-green-tea",
+      "metadata": {
+        "canonicalPath": "/menu/yuzu-green-tea",
+        "title": "Yuzu Green Tea — Good Chew",
+        "description": "Yuzu juice and honey shaken with sencha over crushed ice. $6.25 with sweetness and ice chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Yuzu Green Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fruit-tea" },
+            "backLabel": "Back to fruit tea",
+            "description": "Yuzu juice and a spoon of honey shaken with sencha and poured over crushed ice, which keeps the citrus sharp instead of syrupy.",
+            "price": "$6.25",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=1200&q=80", "alt": "Citrus green tea with a slice of yuzu on the rim" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-lychee-rose-tea",
+      "path": "/menu/lychee-rose-tea",
+      "metadata": {
+        "canonicalPath": "/menu/lychee-rose-tea",
+        "title": "Lychee Rose Tea — Good Chew",
+        "description": "Lychee juice, a spoon of rose syrup, and jasmine tea over ice. $6.50 with sweetness and toppings chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Lychee Rose Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fruit-tea" },
+            "backLabel": "Back to fruit tea",
+            "description": "Canned lychee juice shaken with jasmine tea and one spoon of rose syrup. Floral and light, and the only drink on the menu we serve with a whole lychee.",
+            "price": "$6.50",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=1200&q=80", "alt": "Pink lychee tea in a glass with ice and a straw" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-peach-oolong-tea",
+      "path": "/menu/peach-oolong-tea",
+      "metadata": {
+        "canonicalPath": "/menu/peach-oolong-tea",
+        "title": "Peach Oolong Tea — Good Chew",
+        "description": "White peach purée stirred into chilled oolong with no added sugar. $6.75 with cup size, sweetness, ice, and toppings chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Peach Oolong Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fruit-tea" },
+            "backLabel": "Back to fruit tea",
+            "description": "White peach purée stirred into chilled oolong. There is no sugar beyond the fruit, which is why it reads lighter than the rest of the fruit teas.",
+            "price": "$6.75",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=1200&q=80", "alt": "Peach oolong tea with peach pieces over ice in a glass" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-grapefruit-green-tea",
+      "path": "/menu/grapefruit-green-tea",
+      "metadata": {
+        "canonicalPath": "/menu/grapefruit-green-tea",
+        "title": "Grapefruit Green Tea — Good Chew",
+        "description": "Ruby grapefruit juice and jasmine green tea with a pinch of salt. $6.50 with cup size, sweetness, and ice chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Grapefruit Green Tea",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fruit-tea" },
+            "backLabel": "Back to fruit tea",
+            "description": "Ruby grapefruit juiced to order, jasmine green tea, and a pinch of salt to pull the bitterness back. Shaken hard and poured over a full glass of ice.",
+            "price": "$6.50",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1200&q=80", "alt": "Ruby grapefruit green tea over ice with a slice of grapefruit" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-salted-cream-oolong",
+      "path": "/menu/salted-cream-oolong",
+      "metadata": {
+        "canonicalPath": "/menu/salted-cream-oolong",
+        "title": "Salted Cream Oolong — Good Chew",
+        "description": "Roasted oolong under a thick salted cream cap. $6.75 with cup size, sweetness, and ice chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Salted Cream Oolong",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "specials" },
+            "backLabel": "Back to specials",
+            "description": "Roasted oolong brewed strong, chilled, and topped with a salted cream cap whipped to order. Drink it without a straw so the cream and tea mix as you go.",
+            "price": "$6.75",
+            "badge": "Staff pick",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1200&q=80", "alt": "Oolong tea topped with a thick layer of salted cream" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-peanut-butter-shake",
+      "path": "/menu/peanut-butter-shake",
+      "metadata": {
+        "canonicalPath": "/menu/peanut-butter-shake",
+        "title": "Peanut Butter Shake — Good Chew",
+        "description": "Roasted peanut butter, vanilla ice cream, and a pinch of salt. $7.25, blended to order.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Peanut Butter Shake",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "specials" },
+            "backLabel": "Back to specials",
+            "description": "Roasted peanut butter blended with vanilla ice cream, milk, and a pinch of sea salt. Thick enough to hold a straw upright, and the one drink we cannot make dairy-free.",
+            "price": "$7.25",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1553909489-cd47e0907980?auto=format&fit=crop&w=1200&q=80", "alt": "Thick milkshake in a tall glass with a paper straw" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-horchata-boba",
+      "path": "/menu/horchata-boba",
+      "metadata": {
+        "canonicalPath": "/menu/horchata-boba",
+        "title": "Horchata Boba — Good Chew",
+        "description": "Rice, cinnamon, and milk with cold tapioca pearls. $6.95 with size, sweetness, and ice chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Horchata Boba",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "specials" },
+            "backLabel": "Back to specials",
+            "description": "Rice steeped overnight with cinnamon, blended with milk, and poured over cold tapioca pearls. Sweet on its own, so we start this one at 50%.",
+            "price": "$6.95",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1200&q=80", "alt": "Creamy iced drink dusted with cinnamon in a glass" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-sparkling-hibiscus-cooler",
+      "path": "/menu/sparkling-hibiscus-cooler",
+      "metadata": {
+        "canonicalPath": "/menu/sparkling-hibiscus-cooler",
+        "title": "Sparkling Hibiscus Cooler — Good Chew",
+        "description": "Steeped hibiscus, lime, and soda water over ice. $6.25, caffeine-free, with sweetness chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Sparkling Hibiscus Cooler",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "specials" },
+            "backLabel": "Back to specials",
+            "description": "Dried hibiscus steeped and chilled, then built over ice with fresh lime and soda water. Caffeine-free and the lightest thing on the menu.",
+            "price": "$6.25",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=1200&q=80", "alt": "Deep red sparkling cooler in a glass with a lime wedge" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-vietnamese-iced-coffee",
+      "path": "/menu/vietnamese-iced-coffee",
+      "metadata": {
+        "canonicalPath": "/menu/vietnamese-iced-coffee",
+        "title": "Vietnamese Iced Coffee — Good Chew",
+        "description": "Dark-roast coffee dripped onto sweetened condensed milk over ice. $6.50 with cup size, ice, and coffee strength chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Vietnamese Iced Coffee",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "specials" },
+            "backLabel": "Back to specials",
+            "description": "Dark-roast coffee brewed through a phin onto sweetened condensed milk, then poured over a full glass of ice. Sweet, strong, and slow to finish on purpose.",
+            "price": "$6.50",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1200&q=80", "alt": "Iced Vietnamese coffee layered over condensed milk in a glass" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-ube-cream-soda",
+      "path": "/menu/ube-cream-soda",
+      "metadata": {
+        "canonicalPath": "/menu/ube-cream-soda",
+        "title": "Ube Cream Soda — Good Chew",
+        "description": "Ube syrup and soda under a slow float of cold cream. $6.95 with cup size, sweetness, and cream chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Ube Cream Soda",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "specials" },
+            "backLabel": "Back to specials",
+            "description": "Ube syrup from a jar, soda poured down the side of the glass, and a slow float of cold cream. It separates as it sits, which is half the point.",
+            "price": "$6.95",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=1200&q=80", "alt": "Purple ube cream soda with a cream float in a tall glass" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-buttermilk-crispy-chicken",
+      "path": "/menu/buttermilk-crispy-chicken",
+      "metadata": {
+        "canonicalPath": "/menu/buttermilk-crispy-chicken",
+        "title": "Buttermilk Crispy Chicken — Good Chew",
+        "description": "Overnight buttermilk brine, double dredge, fried when you order. $9.50 for two pieces, with flavour and sauce chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Buttermilk Crispy Chicken",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fried-chicken" },
+            "backLabel": "Back to fried chicken",
+            "description": "Thigh and drumstick brined overnight in buttermilk, dredged twice in seasoned flour, and fried to order. It rests for four minutes before it reaches the bag so the crust stays put.",
+            "price": "$9.50",
+            "badge": "Fried to order",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=1200&q=80", "alt": "Golden fried chicken pieces piled in a paper-lined basket" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-honey-butter-wings",
+      "path": "/menu/honey-butter-wings",
+      "metadata": {
+        "canonicalPath": "/menu/honey-butter-wings",
+        "title": "Honey Butter Wings — Good Chew",
+        "description": "Six wings tossed in honey, butter, and toasted garlic. $12.50 with portion and sauce chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Honey Butter Wings",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fried-chicken" },
+            "backLabel": "Back to fried chicken",
+            "description": "Wings fried hard, then tossed in honey, cultured butter, and garlic toasted to the edge of golden. Sticky, so we send a second napkin without being asked.",
+            "price": "$12.50",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1200&q=80", "alt": "Glazed chicken wings piled on a plate with a dip" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-gochujang-chicken-sandwich",
+      "path": "/menu/gochujang-chicken-sandwich",
+      "metadata": {
+        "canonicalPath": "/menu/gochujang-chicken-sandwich",
+        "title": "Gochujang Chicken Sandwich — Good Chew",
+        "description": "Fried thigh, gochujang glaze, pickles, and slaw in a milk bun. $11.75 with heat level and add-ons chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Gochujang Chicken Sandwich",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fried-chicken" },
+            "backLabel": "Back to fried chicken",
+            "description": "A fried thigh brushed with gochujang glaze, stacked with house pickles and cabbage slaw in a soft milk bun. The glaze is sweet first and hot second.",
+            "price": "$11.75",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=1200&q=80", "alt": "Fried chicken sandwich with pickles in a soft bun" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-five-spice-tenders",
+      "path": "/menu/five-spice-tenders",
+      "metadata": {
+        "canonicalPath": "/menu/five-spice-tenders",
+        "title": "Five-Spice Tenders — Good Chew",
+        "description": "Five tenders dusted with five-spice and white pepper. $10.25 with portion, flavour, and dip chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Five-Spice Tenders",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fried-chicken" },
+            "backLabel": "Back to fried chicken",
+            "description": "Breast tenders brined in buttermilk, fried, and dusted with five-spice and white pepper at the pass. No bone, no fuss, and the easiest thing to share.",
+            "price": "$10.25",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1200&q=80", "alt": "Chicken tenders arranged beside a small bowl of dipping sauce" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-nashville-hot-chicken",
+      "path": "/menu/nashville-hot-chicken",
+      "metadata": {
+        "canonicalPath": "/menu/nashville-hot-chicken",
+        "title": "Nashville Hot Chicken — Good Chew",
+        "description": "Buttermilk chicken brushed with cayenne and brown sugar oil. $10.75 with heat level, cut, and pickles chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Nashville Hot Chicken",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fried-chicken" },
+            "backLabel": "Back to fried chicken",
+            "description": "The same buttermilk chicken, brushed while it is still hot with cayenne, paprika, and brown sugar oil. Ask for half hot if you want the flavour without the sweat.",
+            "price": "$10.75",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1562967916-eb82221dfb92?auto=format&fit=crop&w=1200&q=80", "alt": "Buttermilk fried chicken brushed with red chilli oil on a plate" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-karaage-yuzu-mayo",
+      "path": "/menu/karaage-yuzu-mayo",
+      "metadata": {
+        "canonicalPath": "/menu/karaage-yuzu-mayo",
+        "title": "Karaage with Yuzu Mayo — Good Chew",
+        "description": "Soy and ginger marinated thigh in a rice-flour crust with yuzu mayo. $9.95 with portion and dip chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Karaage with Yuzu Mayo",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "fried-chicken" },
+            "backLabel": "Back to fried chicken",
+            "description": "Thigh marinated in soy, ginger, and sake, dredged in rice flour, then fried twice so the crust stays crisp in the box. Yuzu mayo comes on the side.",
+            "price": "$9.95",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1200&q=80", "alt": "Crisp karaage pieces beside a bowl of yuzu mayonnaise" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-shoestring-fries",
+      "path": "/menu/shoestring-fries",
+      "metadata": {
+        "canonicalPath": "/menu/shoestring-fries",
+        "title": "Shoestring Fries — Good Chew",
+        "description": "Thin-cut fries, double fried and salted at the pass. $4.75 with portion and dip chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Shoestring Fries",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "snacks" },
+            "backLabel": "Back to snacks",
+            "description": "Potatoes cut thin, blanched, then fried twice so the outside shatters and the middle stays soft. Salted at the pass, never before.",
+            "price": "$4.75",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=1200&q=80", "alt": "Shoestring fries stacked in a paper cone" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-pickled-cucumber-salad",
+      "path": "/menu/pickled-cucumber-salad",
+      "metadata": {
+        "canonicalPath": "/menu/pickled-cucumber-salad",
+        "title": "Pickled Cucumber Salad — Good Chew",
+        "description": "Rice vinegar, sesame, chilli, and cold cucumber. $4.25, made fresh each morning.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Pickled Cucumber Salad",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "snacks" },
+            "backLabel": "Back to snacks",
+            "description": "Cucumber smashed and salted, then dressed with rice vinegar, sesame oil, and chilli. Cold, sharp, and the fastest way to reset after a basket of chicken.",
+            "price": "$4.25",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1200&q=80", "alt": "Cold cucumber salad with sesame seeds in a bowl" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-corn-cheese-toast",
+      "path": "/menu/corn-cheese-toast",
+      "metadata": {
+        "canonicalPath": "/menu/corn-cheese-toast",
+        "title": "Corn Cheese Toast — Good Chew",
+        "description": "Sweetcorn, mozzarella, and spring onion on thick toast. $6.50, baked to order.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Corn Cheese Toast",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "snacks" },
+            "backLabel": "Back to snacks",
+            "description": "Thick-cut milk bread spread with a little mayonnaise, piled with sweetcorn and mozzarella, and baked until the cheese pulls. Spring onion goes on after it leaves the oven.",
+            "price": "$6.50",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=1200&q=80", "alt": "Toasted bread topped with melted cheese and sweetcorn" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-chicken-skin-chips",
+      "path": "/menu/chicken-skin-chips",
+      "metadata": {
+        "canonicalPath": "/menu/chicken-skin-chips",
+        "title": "Chicken Skin Chips — Good Chew",
+        "description": "Crisp chicken skin with house five-spice salt. $5.50, fried in small batches.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Chicken Skin Chips",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "snacks" },
+            "backLabel": "Back to snacks",
+            "description": "Skin from our own chicken, scraped, dried, and fried in small batches until it bubbles. Tossed with five-spice salt while it is still hot enough to hold the seasoning.",
+            "price": "$5.50",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80", "alt": "Crisp golden chicken skin pieces in a small bowl" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-kimchi-fried-rice",
+      "path": "/menu/kimchi-fried-rice",
+      "metadata": {
+        "canonicalPath": "/menu/kimchi-fried-rice",
+        "title": "Kimchi Fried Rice — Good Chew",
+        "description": "Aged kimchi fried with short-grain rice and topped with a fried egg. $7.50 with egg, heat, and add-ons chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Kimchi Fried Rice",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "snacks" },
+            "backLabel": "Back to snacks",
+            "description": "Aged kimchi chopped into short-grain rice with a spoon of gochujang, finished with a fried egg on top. The egg arrives whole, so mix it in yourself.",
+            "price": "$7.50",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=1200&q=80", "alt": "Kimchi fried rice topped with a fried egg and spring onion" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-chilli-oil-wontons",
+      "path": "/menu/chilli-oil-wontons",
+      "metadata": {
+        "canonicalPath": "/menu/chilli-oil-wontons",
+        "title": "Chilli Oil Wontons — Good Chew",
+        "description": "Ten pork wontons in black vinegar and house chilli oil. $7.95 with portion, heat, and peanut chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Chilli Oil Wontons",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "snacks" },
+            "backLabel": "Back to snacks",
+            "description": "Ten pork wontons in black vinegar and house chilli oil, finished with crushed peanut and spring onion. The oil is made every Monday and keeps for the week.",
+            "price": "$7.95",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=1200&q=80", "alt": "Pork wontons in red chilli oil topped with crushed peanut" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-classic-combo",
+      "path": "/menu/classic-combo",
+      "metadata": {
+        "canonicalPath": "/menu/classic-combo",
+        "title": "Classic Combo — Good Chew",
+        "description": "One regular drink, two pieces of fried chicken, and a dip for $14.50. Choose both inside the ordering service.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Classic Combo",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "combos" },
+            "backLabel": "Back to combos",
+            "description": "The order we built the shop around: one regular drink, two pieces of buttermilk chicken, and a dip. It costs less than ordering the two separately at every shop.",
+            "price": "$14.50",
+            "badge": "Best value",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=1200&q=80", "alt": "Fried chicken and a drink on a tray with a pot of dip" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-wing-and-tea-combo",
+      "path": "/menu/wing-and-tea-combo",
+      "metadata": {
+        "canonicalPath": "/menu/wing-and-tea-combo",
+        "title": "Wing and Tea Combo — Good Chew",
+        "description": "Six wings, one regular drink, and two dips for $16.50. Choose everything inside the ordering service.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Wing and Tea Combo",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "combos" },
+            "backLabel": "Back to combos",
+            "description": "Six honey butter wings, one regular drink, and two dips. Enough for two people who are not especially hungry, or one person who is.",
+            "price": "$16.50",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=1200&q=80", "alt": "Basket of fried chicken wings beside a cold drink" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-sandwich-combo",
+      "path": "/menu/sandwich-combo",
+      "metadata": {
+        "canonicalPath": "/menu/sandwich-combo",
+        "title": "Sandwich Combo — Good Chew",
+        "description": "One gochujang chicken sandwich, shoestring fries, and a regular drink for $17.25.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Sandwich Combo",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "combos" },
+            "backLabel": "Back to combos",
+            "description": "The sandwich, a portion of shoestring fries, and one regular drink. Built for a lunch that has to hold until dinner.",
+            "price": "$17.25",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=1200&q=80", "alt": "Chicken sandwich with fries and a drink on a tray" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-family-bucket",
+      "path": "/menu/family-bucket",
+      "metadata": {
+        "canonicalPath": "/menu/family-bucket",
+        "title": "Family Bucket — Good Chew",
+        "description": "Eight pieces of fried chicken and two large drinks for $34.00. Feeds four, with flavours and drinks chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Family Bucket",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "combos" },
+            "backLabel": "Back to combos",
+            "description": "Eight pieces in a lined bucket with two large drinks, packed so the crust stays off the cardboard. Two flavours are allowed, and we split them down the middle.",
+            "price": "$34.00",
+            "badge": "Feeds four",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1200&q=80", "alt": "Large bucket of fried chicken opened on a table" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-solo-lunch-combo",
+      "path": "/menu/solo-lunch-combo",
+      "metadata": {
+        "canonicalPath": "/menu/solo-lunch-combo",
+        "title": "Solo Lunch Combo — Good Chew",
+        "description": "Two pieces of chicken, steamed rice, and a regular drink, weekdays until 3pm. $12.50 with chicken style, rice, and drink chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Solo Lunch Combo",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "combos" },
+            "backLabel": "Back to combos",
+            "description": "Two pieces of buttermilk chicken, a bowl of steamed rice, pickles, and one regular drink. Served from opening until 3pm on weekdays only.",
+            "price": "$12.50",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80", "alt": "Fried chicken with rice and a cold drink on a lunch tray" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "item-matcha-snack-combo",
+      "path": "/menu/matcha-snack-combo",
+      "metadata": {
+        "canonicalPath": "/menu/matcha-snack-combo",
+        "title": "Matcha Snack Combo — Good Chew",
+        "description": "Any milk tea plus any snack, $1.50 off the pair. $11.50 with drink, snack, and milk chosen at checkout.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "item-detail",
+          "type": "menu",
+          "variant": "item",
+          "content": {
+            "name": "Matcha Snack Combo",
+            "categoryTarget": { "kind": "page", "pageId": "menu", "fragment": "combos" },
+            "backLabel": "Back to combos",
+            "description": "Pick any milk tea from the list and any snack to go with it, and the pair comes in $1.50 cheaper than the two separately. Oat milk is included at no extra charge in this combo.",
+            "price": "$11.50",
+            "image": { "kind": "image", "path": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80", "alt": "Iced matcha drink beside a plate of snacks on a tray" },
+            "orderAction": { "label": "Order Online", "target": { "kind": "external", "href": "https://order.goodchew.example.com/" } }
+          }
+        }
+      ]
+    },
+    {
+      "id": "privacy-policy",
+      "path": "/privacy-policy",
+      "metadata": {
+        "canonicalPath": "/privacy-policy",
+        "title": "Privacy Policy — Good Chew",
+        "description": "How Good Chew collects, uses, and shares personal information when you visit this site, order online, or contact one of our Seattle shops.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "legal-privacy",
+          "type": "legal",
+          "variant": "document",
+          "content": {
+            "title": "Privacy Policy",
+            "description": "What Good Chew collects when you use this website, order online, or contact one of our five Seattle shops — and what we do with it.",
+            "sections": [
+              {
+                "heading": "What this policy covers",
+                "paragraphs": [
+                  "This policy describes how Good Chew collects, uses, and shares personal information when you visit this website, place an order through our online ordering page, contact us, or follow one of our social accounts.",
+                  "It does not describe what the third-party ordering service does with the payment and order data it collects on our behalf. That service publishes its own policy at checkout."
+                ]
+              },
+              {
+                "heading": "Information we collect",
+                "paragraphs": [
+                  "We collect what a shop needs to take an order, answer a question, and keep the business running."
+                ],
+                "bullets": [
+                  "Contact details you give us: your name, phone number, and email address when you order, ask about a booking, or write to us.",
+                  "Order details: what you ordered, the shop you collected from, the time, and any notes or allergen requests you typed.",
+                  "Payment confirmation: the amount, the last four digits of the card, and the result. Full card numbers are handled by the payment provider, not by us.",
+                  "Messages: anything you send through our contact form, by email, or in a review.",
+                  "Technical data: pages visited, approximate city, browser type, and the site you arrived from, collected through the cookies described below."
+                ]
+              },
+              {
+                "heading": "How we use your information",
+                "paragraphs": [
+                  "We do not sell personal information, and we do not use it to build advertising profiles of individual guests."
+                ],
+                "bullets": [
+                  "To prepare, price, and hand over your order, and to contact you if something about it changes.",
+                  "To answer questions, resolve complaints, and process refunds or remakes.",
+                  "To keep records required for tax, accounting, and food-safety reporting.",
+                  "To understand which pages and menu items people look at so we can improve the site and the menu.",
+                  "To send offers by email or SMS only when you have asked for them. Every message includes a way to stop."
+                ]
+              },
+              {
+                "heading": "Cookies and analytics",
+                "paragraphs": [
+                  "The site uses a small number of cookies. Essential cookies keep the menu filters and any active order in place; analytics cookies count visits so we can tell which pages are useful.",
+                  "You can block or delete cookies in your browser settings. Blocking analytics cookies does not affect ordering, and we keep analytics data aggregated wherever possible."
+                ]
+              },
+              {
+                "heading": "Who we share information with",
+                "paragraphs": ["Each of these receives only the information it needs for that task."],
+                "bullets": [
+                  "The ordering and payment providers that process your transaction.",
+                  "Delivery partners, and only when you choose delivery.",
+                  "Service providers that host this website, send our email, or help us answer support messages, under contracts that limit their use of the data.",
+                  "Authorities, when the law requires it or when we need to protect our staff, guests, or property."
+                ]
+              },
+              {
+                "heading": "How long we keep information",
+                "paragraphs": [
+                  "Order records are kept for seven years to meet tax and accounting requirements. Support conversations are kept for two years. Analytics data is kept in aggregated form for 14 months.",
+                  "Records of marketing consent are kept until you unsubscribe, plus a short period afterwards so we can show that we stopped."
+                ]
+              },
+              {
+                "heading": "Your choices and rights",
+                "paragraphs": [
+                  "You can ask what personal information we hold about you, request a copy, ask us to correct it, or ask us to delete it. You can object to marketing at any time.",
+                  "Write to hello@goodchew.example.com from the address you used with us and we will respond within 30 days. We may need to confirm your identity before we act on a request.",
+                  "Washington residents may have additional rights under state privacy law, and California residents under the CCPA. We honour verified requests from either state without charge."
+                ]
+              },
+              {
+                "heading": "Children",
+                "paragraphs": [
+                  "This site and our ordering page are not directed at children under 13, and we do not knowingly collect their personal information. If you believe a child has sent us information, write to us and we will delete it."
+                ]
+              },
+              {
+                "heading": "Security",
+                "paragraphs": [
+                  "We serve the site over HTTPS, restrict staff access to order and contact records, and keep software patched. No system is completely secure, so please do not send card numbers or identity documents by email."
+                ]
+              },
+              {
+                "heading": "Changes to this policy",
+                "paragraphs": [
+                  "When we change how we handle personal information we update this page and the date at the top. Material changes are announced on this page for 30 days before they take effect."
+                ]
+              },
+              {
+                "heading": "Contact us",
+                "paragraphs": [
+                  "Questions about this policy, or a request about your information, can go to hello@goodchew.example.com or (206) 555-0142. You can also ask any shop lead in person and we will pass the request on."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "terms-conditions",
+      "path": "/terms-conditions",
+      "metadata": {
+        "canonicalPath": "/terms-conditions",
+        "title": "Terms & Conditions — Good Chew",
+        "description": "The rules that apply when you browse the Good Chew site, order food and drinks, and collect them from one of our Seattle shops.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "legal-terms",
+          "type": "legal",
+          "variant": "document",
+          "content": {
+            "title": "Terms & Conditions",
+            "description": "The rules that apply when you browse this site, order food and drinks from Good Chew, or collect them at one of our Seattle shops.",
+            "sections": [
+              {
+                "heading": "Agreement",
+                "paragraphs": [
+                  "By using goodchew.example.com or placing an order with Good Chew, you agree to these terms. If you do not agree, please do not use the site or order.",
+                  "These terms sit alongside the policy of the ordering service that handles checkout. Where the two conflict about payment, that service's terms apply."
+                ]
+              },
+              {
+                "heading": "Orders and confirmation",
+                "paragraphs": [
+                  "Adding items to your bag is not an order. An order exists once the ordering service shows a confirmation number and an estimated ready time.",
+                  "We may decline an order if an item has sold out, if the shop is at capacity, or if the details provided look incorrect. If we decline, nothing is charged."
+                ]
+              },
+              {
+                "heading": "Prices, taxes, and fees",
+                "paragraphs": [
+                  "Prices on this site are in US dollars and describe the menu at the time of writing. The prices shown by the ordering service at checkout are the ones that apply.",
+                  "Sales tax is added at checkout according to your pickup location. Any service or delivery fee is shown before you pay and is never added afterwards."
+                ]
+              },
+              {
+                "heading": "Pickup, hours, and availability",
+                "paragraphs": [
+                  "Orders are for collection at the shop you chose, during the hours posted on the Locations page. Chicken is fried to order and can run out near closing.",
+                  "If you arrive after closing we cannot hold or serve the order. Contact us the same day and we will review what happened."
+                ]
+              },
+              {
+                "heading": "Allergens and dietary needs",
+                "paragraphs": [
+                  "Our kitchen handles wheat, milk, egg, soy, sesame, peanuts, and tree nuts, so we cannot promise an allergen-free item. Menu pages list the allergens we know about.",
+                  "Tell us about an allergy in the order notes and confirm it with the shop before you eat. If an item is not safe for you, we will cancel it rather than serve it."
+                ]
+              },
+              {
+                "heading": "Cancellations, refunds, and remakes",
+                "paragraphs": [
+                  "You can cancel an order while the ordering service still shows a cancel option. Once the kitchen has started, we may not be able to stop it.",
+                  "If something is wrong with an order — a missing item, the wrong drink, or food that does not meet our standard — tell the shop or email us within 24 hours and we will remake it or refund that item. Refunds return to the original payment method, usually within five business days."
+                ]
+              },
+              {
+                "heading": "Reviews and content you send us",
+                "paragraphs": [
+                  "If you send a review, photograph, or message, you confirm it is yours to share and that it is accurate. You give us permission to publish it on this site and our social accounts, with credit where you ask for it.",
+                  "We remove content that is unlawful, misleading, or that identifies our staff or other guests without their consent."
+                ]
+              },
+              {
+                "heading": "Our content and trademarks",
+                "paragraphs": [
+                  "The text, menu descriptions, photographs, and design of this site belong to Good Chew or the licensors we credit. You may share links and short quotations, but not copy the site or the menu wholesale for commercial use.",
+                  "The Good Chew name and logo may not be used in a way that suggests a partnership or endorsement without our written permission."
+                ]
+              },
+              {
+                "heading": "Acceptable use",
+                "bullets": [
+                  "Do not attempt to access systems, accounts, or data that are not yours.",
+                  "Do not scrape the site, place automated orders, or overload the ordering service.",
+                  "Do not impersonate staff, other guests, or Good Chew itself.",
+                  "Do not submit false reviews, or payment information that belongs to someone else."
+                ]
+              },
+              {
+                "heading": "Third-party links",
+                "paragraphs": [
+                  "This site links to the ordering service and to social platforms. We do not control those services and are not responsible for their content or their handling of your data."
+                ]
+              },
+              {
+                "heading": "Disclaimers",
+                "paragraphs": [
+                  "We keep menu information, hours, and prices as accurate as we can, but they can change without notice. The site is provided as it is, without warranties beyond those the law does not allow us to exclude.",
+                  "Nothing in these terms limits rights you have under Washington consumer law."
+                ]
+              },
+              {
+                "heading": "Limitation of liability",
+                "paragraphs": [
+                  "To the extent the law allows, Good Chew is not liable for indirect or consequential losses arising from use of this site. Where we are liable for an order, our liability is limited to the value of that order."
+                ]
+              },
+              {
+                "heading": "Governing law",
+                "paragraphs": [
+                  "These terms are governed by the laws of the State of Washington, and disputes are handled in the state or federal courts sitting in King County, Washington."
+                ]
+              },
+              {
+                "heading": "Changes to these terms",
+                "paragraphs": [
+                  "We may update these terms as our menu, services, or the law change. The date at the top of this page shows the current version, and continuing to order after a change means you accept it."
+                ]
+              },
+              {
+                "heading": "Contact us",
+                "paragraphs": [
+                  "Questions about these terms can go to hello@goodchew.example.com or (206) 555-0142, or you can ask any shop lead in person."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "layout": {
+    "header": {
+      "id": "site-header",
+      "type": "nav",
+      "variant": "capsule",
+      "content": {
+        "brandName": "Good Chew",
+        "menuLabel": "Open menu",
+        "menuTitle": "Browse",
+        "links": [
+          { "label": "Home", "target": { "kind": "page", "pageId": "home" } },
+          { "label": "Menu", "target": { "kind": "page", "pageId": "menu" } },
+          { "label": "Our Story", "target": { "kind": "page", "pageId": "story" } },
+          { "label": "Locations", "target": { "kind": "page", "pageId": "locations" } }
+        ],
+        "orderAction": {
+          "label": "Order Online",
+          "target": { "kind": "external", "href": "https://order.goodchew.example.com/" }
+        }
+      }
+    },
+    "footer": {
+      "id": "site-footer",
+      "type": "footer",
+      "variant": "main",
+      "content": {
+        "brandName": "Good Chew",
+        "navTitle": "Visit",
+        "links": [
+          { "label": "Home", "target": { "kind": "page", "pageId": "home" } },
+          { "label": "Menu", "target": { "kind": "page", "pageId": "menu" } },
+          { "label": "Our Story", "target": { "kind": "page", "pageId": "story" } },
+          { "label": "Locations", "target": { "kind": "page", "pageId": "locations" } },
+          { "label": "FAQ", "target": { "kind": "page", "pageId": "faq" } }
+        ],
+        "contactTitle": "Contact",
+        "phone": "(206) 555-0142",
+        "email": "hello@goodchew.example.com",
+        "addressLines": ["1524 E Olive Way", "Seattle, WA 98102"],
+        "hoursSummary": "Daily from 11:00 · Last chicken order 30 minutes before close",
+        "socialTitle": "Follow",
+        "social": [
+          { "label": "Instagram", "target": { "kind": "external", "href": "https://www.instagram.com/" } },
+          { "label": "TikTok", "target": { "kind": "external", "href": "https://www.tiktok.com/" } },
+          { "label": "Facebook", "target": { "kind": "external", "href": "https://www.facebook.com/" } },
+          { "label": "RedNote", "target": { "kind": "external", "href": "https://www.xiaohongshu.com/" } },
+          { "label": "YouTube", "target": { "kind": "external", "href": "https://www.youtube.com/" } }
+        ],
+        "legalLinks": [
+          { "label": "Privacy Policy", "target": { "kind": "page", "pageId": "privacy-policy" } },
+          { "label": "Terms & Conditions", "target": { "kind": "page", "pageId": "terms-conditions" } }
+        ],
+        "poweredBy": {
+          "label": "Powered by Connexup",
+          "target": { "kind": "external", "href": "https://www.connexup.ai/" }
+        },
+        "copyright": "© 2026 Good Chew."
+      }
+    }
+  }
+}

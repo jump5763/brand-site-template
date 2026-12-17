@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/home.story-preview.schema.json",
+  "title": "Centered brand belief panel with scalloped edges",
+  "type": "object",
+  "required": ["titleLines", "body", "action"],
+  "additionalProperties": false,
+  "properties": {
+    "titleLines": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "Two-line centered heading above the panel.",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "body": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Short paragraph inside the wine panel describing the real inspiration behind the shop."
+    },
+    "action": {
+      "description": "Story action placed inside the panel.",
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction"
+    }
+  }
+}

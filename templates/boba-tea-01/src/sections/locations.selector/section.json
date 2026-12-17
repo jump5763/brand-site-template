@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "locations.selector",
+  "type": "locations",
+  "variant": "selector",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Branch selector with one shared map and a branch card rail",
+    "description": "One full-width Google map that recentres on whichever shop card is chosen in the arrow-paged rail beneath it. Each card carries the shop's address, week's hours, tap-to-call phone, directions, and branch-specific ordering, so the rail grows with the branch count.",
+    "useWhen": [
+      "A homepage needs to show where the shops are and let visitors pick one"
+    ],
+    "avoidWhen": [
+      "A page needs storefront photographs for each shop"
+    ],
+    "rendering": "client-island"
+  }
+}

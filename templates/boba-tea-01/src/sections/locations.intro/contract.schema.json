@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/locations.intro.schema.json",
+  "title": "Split locations introduction",
+  "type": "object",
+  "required": ["title", "intro", "media"],
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Page h1 title."
+    },
+    "intro": { "type": "string", "minLength": 1 },
+    "media": {
+      "description": "Hero photograph.",
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+    }
+  }
+}

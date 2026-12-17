@@ -1,0 +1,376 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #fffef6;
+    --foreground: #541f03;
+    --card: #fffef6;
+    --card-foreground: #541f03;
+    --popover: #ffffdf;
+    --popover-foreground: #541f03;
+    --primary: #541f03;
+    --primary-foreground: #fffef6;
+    --secondary: #99ccff;
+    --secondary-foreground: #541f03;
+    --muted: #ffffdf;
+    --muted-foreground: #6e6e73;
+    --accent: #99ccff;
+    --accent-foreground: #541f03;
+    --destructive: #b3261e;
+    --destructive-foreground: #fffef6;
+    --border: #e9dcd4;
+    --input: #d2d2d7;
+    --ring: #541f03;
+    --chart-1: #541f03;
+    --chart-2: #99ccff;
+    --chart-3: #ffffdf;
+    --chart-4: #6e6e73;
+    --chart-5: #b3261e;
+    --sidebar-background: #ffffdf;
+    --sidebar-foreground: #541f03;
+    --sidebar-primary: #541f03;
+    --sidebar-primary-foreground: #fffef6;
+    --sidebar-accent: #99ccff;
+    --sidebar-accent-foreground: #541f03;
+    --sidebar-border: #e9dcd4;
+    --sidebar-ring: #541f03;
+    --radius: 24px;
+    /* Shared layout defaults for SiteContainer and Section. */
+    --site-max-width: 1848px;
+    --site-gutter-x: 20px;
+    --section-space-y: 80px;
+    /* Stacked catalogue bands that share one background read as a single block,
+       so they use half the standard gap between categories. */
+    --section-space-y-tight: calc(var(--section-space-y) / 2);
+    /* The capsule header is always floating; content offsets by these values.
+       80px = 48px action height + two 8px insets + the header's 16px top gap. */
+    --nav-offset: 80px;
+    /* Interior page heroes: a tighter top gap than a full band, and one square
+       photograph whose height stays identical on every page. */
+    --hero-space-top: calc(var(--nav-offset) + 24px);
+    --hero-media-max: calc(100svh - var(--hero-space-top) - var(--section-space-y));
+    /* The home hero is the only full-bleed first screen: it fills the viewport
+       at every breakpoint. */
+    --hero-fill-height: 100svh;
+    /* The single action-capsule height shared by every CTA on the site. */
+    --cta-height: 48px;
+    --anchor-offset: calc(var(--nav-offset) + 16px);
+    /* Menu anchors cancel the band's own top padding so a jumped-to category
+       heading settles just below the floating header. */
+    --anchor-offset-heading: calc(var(--nav-offset) + 16px - var(--section-space-y-tight));
+  }
+
+  @media (min-width: 768px) {
+    :root {
+      --site-gutter-x: 32px;
+      /* Capsule height (48px action + two 12px insets) plus its 24px top margin. */
+      --nav-offset: 96px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    :root {
+      --site-gutter-x: 64px;
+      --section-space-y: 96px;
+    }
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    min-height: 100vh;
+    font-family: var(--font-typography, Arial, Helvetica, sans-serif);
+    font-size: 16px;
+    line-height: 1.6;
+    font-synthesis: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading, ui-serif, Georgia, serif);
+    font-weight: 400;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* One vertical rhythm for every page-body section, top and bottom. */
+  .section-band {
+    padding-block: var(--section-space-y);
+  }
+
+  /* Menu category bands sit directly on top of each other in the same brown, so
+     the standard band gap doubles up into one oversized empty stripe. */
+  .section-band-tight {
+    padding-block: var(--section-space-y-tight);
+  }
+
+  /* A band whose own surface is already full-bleed: the panel inside supplies
+     the breathing room, so the section adds no gap of its own. */
+  .section-band-flush {
+    padding-block: 0;
+  }
+
+  /* The one CTA surface: every action capsule on the site, including the
+     item-card action, is built from this class so shape, label weight, and
+     height stay identical. */
+  .cta {
+    display: inline-flex;
+    min-height: var(--cta-height);
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding-inline: 24px;
+    border-radius: 9999px;
+    font-family: var(--font-typography, Arial, Helvetica, sans-serif);
+    font-size: 16px;
+    line-height: 1;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition-property: color, background-color, border-color;
+    transition-duration: 200ms;
+  }
+
+  @media (min-width: 768px) {
+    .cta {
+      padding-inline: 32px;
+    }
+  }
+
+  /* The capsule header floats instead of owning a band of its own, so the
+     first band reserves the header height plus a tighter hero gap. Declared
+     after .section-band so this top offset wins inside the components layer. */
+  main [data-page-id] > section:first-child:not([data-nav-overlay]) {
+    padding-top: var(--hero-space-top);
+  }
+
+  .container-site {
+    width: 100%;
+    max-width: var(--site-max-width);
+    margin-inline: auto;
+    padding-inline: var(--site-gutter-x);
+  }
+
+  /* Editorial display scale: Recoleta with deliberately tight stacking. */
+
+  .t-display {
+    font-family: var(--font-heading, ui-serif, Georgia, serif);
+    font-size: 56px;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    font-weight: 400;
+  }
+
+  .t-h1 {
+    font-family: var(--font-heading, ui-serif, Georgia, serif);
+    font-size: 48px;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+    font-weight: 400;
+  }
+
+  .t-h2 {
+    font-family: var(--font-heading, ui-serif, Georgia, serif);
+    font-size: 40px;
+    line-height: 1.15;
+    letter-spacing: -0.012em;
+    font-weight: 400;
+  }
+
+  .t-h3 {
+    font-family: var(--font-heading, ui-serif, Georgia, serif);
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    font-weight: 400;
+  }
+
+  .t-h4 {
+    font-family: var(--font-heading, ui-serif, Georgia, serif);
+    font-size: 28px;
+    line-height: 1.25;
+    font-weight: 400;
+  }
+
+  .t-h5 {
+    font-family: var(--font-heading, ui-serif, Georgia, serif);
+    font-size: 22px;
+    line-height: 1.3;
+    font-weight: 400;
+  }
+
+  .t-h6 {
+    font-family: var(--font-heading, ui-serif, Georgia, serif);
+    font-size: 18px;
+    line-height: 1.6;
+    font-weight: 400;
+  }
+
+  /* Recoleta reads as a soft, single-optical-size serif. The substitute face
+     keeps its rounded terminals and steady contrast across display sizes
+     instead of switching to a sharp high-contrast display cut. */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  .t-display,
+  .t-h1,
+  .t-h2,
+  .t-h3,
+  .t-h4,
+  .t-h5,
+  .t-h6,
+  .font-heading {
+    font-variation-settings: "SOFT" 80, "WONK" 0, "opsz" 40;
+  }
+
+  .t-lead {
+    font-family: var(--font-typography, Arial, Helvetica, sans-serif);
+    font-size: 18px;
+    line-height: 1.6;
+    font-weight: 400;
+  }
+
+  .t-body {
+    font-family: var(--font-typography, Arial, Helvetica, sans-serif);
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 400;
+  }
+
+  .t-body-sm {
+    font-family: var(--font-typography, Arial, Helvetica, sans-serif);
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 400;
+  }
+
+  .t-caption {
+    font-family: var(--font-typography, Arial, Helvetica, sans-serif);
+    font-size: 12px;
+    line-height: 1.5;
+    font-weight: 400;
+  }
+
+  .t-eyebrow {
+    font-family: var(--font-typography, Arial, Helvetica, sans-serif);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .reading-measure {
+    max-width: 720px;
+  }
+
+  .tilt-left {
+    transform: rotate(-3.5deg);
+  }
+
+  .tilt-right {
+    transform: rotate(3.5deg);
+  }
+
+  @media (min-width: 768px) {
+    .t-display {
+      font-size: 80px;
+      line-height: 1;
+    }
+
+    .t-h1 {
+      font-size: 72px;
+    }
+
+    .t-h2 {
+      font-size: 56px;
+      line-height: 1.2;
+    }
+
+    .t-h3 {
+      font-size: 40px;
+    }
+
+    .t-h4 {
+      font-size: 32px;
+      line-height: 1.3;
+    }
+
+    .t-h5 {
+      font-size: 24px;
+    }
+  }
+
+  @media (min-width: 1280px) {
+    .t-display {
+      font-size: 110px;
+    }
+
+    .t-h1 {
+      font-size: 96px;
+    }
+
+    .t-h2 {
+      font-size: 64px;
+    }
+
+    .t-h3 {
+      font-size: 48px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tilt-left,
+    .tilt-right {
+      transform: none;
+    }
+  }
+}
+
+@layer utilities {
+  /* Horizontal scrollers inside capsules hide their bar. */
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}

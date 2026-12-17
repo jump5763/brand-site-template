@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/menu.item.schema.json",
+  "title": "Menu item detail",
+  "type": "object",
+  "required": [
+    "name",
+    "categoryTarget",
+    "backLabel",
+    "description",
+    "price",
+    "image",
+    "orderAction"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Item name, rendered as the page h1."
+    },
+    "categoryTarget": {
+      "description": "Back-to-category link, for example the menu page with the category anchor.",
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget"
+    },
+    "backLabel": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Label for the back-to-category link."
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "price": {
+      "type": "string",
+      "minLength": 1
+    },
+    "image": {
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+    },
+    "badge": { "type": "string" },
+    "orderAction": {
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction"
+    }
+  }
+}

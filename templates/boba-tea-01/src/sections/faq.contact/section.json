@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "faq.contact",
+  "type": "faq",
+  "variant": "contact",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Closing contact panel",
+    "description": "Cream panel closing a FAQ page with a short invitation, an email action, a tap-to-call number, and a practical note about response times.",
+    "useWhen": [
+      "Readers still need a direct route to a person after reading answers"
+    ],
+    "avoidWhen": [
+      "No verified contact details exist yet"
+    ],
+    "rendering": "server"
+  }
+}

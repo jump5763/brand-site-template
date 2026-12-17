@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "legal.document",
+  "type": "legal",
+  "variant": "document",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Sectioned legal document",
+    "description": "Centred document title and a short introduction, followed by a long policy or terms body held to a 720px reading measure where every clause group starts with its own heading and optional bullet list.",
+    "useWhen": [
+      "A privacy policy, terms of service, or similar binding document needs its own page with many clause groups"
+    ],
+    "avoidWhen": [
+      "The page holds marketing or story copy rather than policy text"
+    ],
+    "rendering": "server"
+  }
+}

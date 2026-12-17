@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/locations.directory.schema.json",
+  "title": "Full branch directory with one shared map and a branch card rail",
+  "type": "object",
+  "required": ["title", "description", "branches", "labels"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "description": { "type": "string", "minLength": 1 },
+    "branches": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "addressLines",
+          "phone",
+          "hours",
+          "mapQuery",
+          "directionsHref",
+          "orderHref"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "name": { "type": "string", "minLength": 1 },
+          "addressLines": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "phone": { "type": "string", "minLength": 1 },
+          "hours": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["days", "time"],
+              "additionalProperties": false,
+              "properties": {
+                "days": { "type": "string", "minLength": 1 },
+                "time": { "type": "string", "minLength": 1 }
+              }
+            }
+          },
+          "mapQuery": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Address or place query used by the embedded Google map."
+          },
+          "directionsHref": { "type": "string", "pattern": "^https://" },
+          "orderHref": { "type": "string", "pattern": "^https://" },
+          "orderLabel": { "type": "string" },
+          "photo": { "$ref": "https://codeforma.local/site-schema/core#/$defs/media" }
+        }
+      }
+    },
+    "labels": {
+      "type": "object",
+      "required": [
+        "carouselLabel",
+        "mapLabel",
+        "previousLabel",
+        "nextLabel",
+        "hoursLabel",
+        "directionsLabel",
+        "orderLabel"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "carouselLabel": { "type": "string", "minLength": 1 },
+        "mapLabel": { "type": "string", "minLength": 1 },
+        "previousLabel": { "type": "string", "minLength": 1 },
+        "nextLabel": { "type": "string", "minLength": 1 },
+        "hoursLabel": { "type": "string", "minLength": 1 },
+        "directionsLabel": { "type": "string", "minLength": 1 },
+        "orderLabel": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "menu.item",
+  "type": "menu",
+  "variant": "item",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Menu item detail",
+    "description": "Split hero with a square photograph and left-aligned copy carrying the back-to-category link, item name, price and badge, item description, a Dish Story paragraph, and the ordering action. Supplies the page h1.",
+    "useWhen": [
+      "A menu item needs its own detail page with its name, price, photo, and ordering action"
+    ],
+    "avoidWhen": [
+      "The item only appears inside a catalogue card"
+    ],
+    "rendering": "server"
+  }
+}

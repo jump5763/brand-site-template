@@ -1,0 +1,19 @@
+{
+  "placement": "layout.header",
+  "id": "nav.capsule",
+  "type": "nav",
+  "variant": "capsule",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Floating capsule navigation",
+    "description": "One long rounded navigation capsule with the brand mark, centered page links, an underlined order action, and a compact mobile menu.",
+    "useWhen": [
+      "The site needs one shared header for pages with a floating capsule navigation bar"
+    ],
+    "avoidWhen": [
+      "A standard full-width app bar with dropdown menus is required"
+    ],
+    "rendering": "client-island"
+  }
+}

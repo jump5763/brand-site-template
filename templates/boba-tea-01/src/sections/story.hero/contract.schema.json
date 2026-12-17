@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/story.hero.schema.json",
+  "title": "Story opening with a square photograph",
+  "type": "object",
+  "required": ["titleLines", "intro", "media"],
+  "additionalProperties": false,
+  "properties": {
+    "titleLines": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "description": "Headline lines inside the page h1.",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "intro": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Short introduction beside the headline."
+    },
+    "media": {
+      "description": "Square hero photograph.",
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+    }
+  }
+}

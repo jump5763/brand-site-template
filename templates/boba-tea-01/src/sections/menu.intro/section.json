@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "menu.intro",
+  "type": "menu",
+  "variant": "intro",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Split menu introduction",
+    "description": "Split hero with one square photograph of drinks and fried chicken beside a centred page title, short introduction, and ordering action. Supplies the page h1.",
+    "useWhen": [
+      "A catalogue page opens with a title, introduction, and ordering action"
+    ],
+    "avoidWhen": [
+      "An item detail page needs its own name, price, and options"
+    ],
+    "rendering": "server"
+  }
+}

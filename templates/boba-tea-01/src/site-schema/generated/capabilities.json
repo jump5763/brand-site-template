@@ -1,0 +1,864 @@
+[
+  {
+    "id": "faq.contact",
+    "type": "faq",
+    "variant": "contact",
+    "placement": "page",
+    "title": "Closing contact panel",
+    "description": "Cream panel closing a FAQ page with a short invitation, an email action, a tap-to-call number, and a practical note about response times.",
+    "useWhen": [
+      "Readers still need a direct route to a person after reading answers"
+    ],
+    "avoidWhen": [
+      "No verified contact details exist yet"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "body",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "email",
+        "required": true,
+        "type": "string",
+        "description": "Contact email address, rendered as a mail link."
+      },
+      {
+        "name": "phone",
+        "required": true,
+        "type": "string",
+        "description": "Contact phone number, rendered as a tap-to-call link."
+      },
+      {
+        "name": "note",
+        "required": true,
+        "type": "string",
+        "description": "Practical note about response times or current service."
+      }
+    ]
+  },
+  {
+    "id": "faq.groups",
+    "type": "faq",
+    "variant": "groups",
+    "placement": "page",
+    "title": "Grouped FAQ bands with expandable answers",
+    "description": "Deep wine page with four grouped question bands, each introduced by a serif heading and holding several independently expandable answers that stay open together.",
+    "useWhen": [
+      "Practical questions are grouped by topic and several answers may stay open"
+    ],
+    "avoidWhen": [
+      "Only three homepage questions are needed"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "groups",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "faq.intro",
+    "type": "faq",
+    "variant": "intro",
+    "placement": "page",
+    "title": "Split FAQ introduction",
+    "description": "Split hero with one square photograph beside a centred page title and short introduction. Supplies the page h1 above grouped questions.",
+    "useWhen": [
+      "A FAQ page needs a split opening with a title and introduction"
+    ],
+    "avoidWhen": [
+      "A short homepage FAQ preview with three questions is sufficient"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string",
+        "description": "Page h1 title."
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "media",
+        "required": true,
+        "description": "Hero photograph."
+      }
+    ]
+  },
+  {
+    "id": "faq.preview",
+    "type": "faq",
+    "variant": "preview",
+    "placement": "page",
+    "title": "Homepage FAQ preview",
+    "description": "Three collapsible questions with a plus and minus control on the right, plus a capsule link to the complete FAQ page.",
+    "useWhen": [
+      "A homepage should answer a few practical questions before checkout"
+    ],
+    "avoidWhen": [
+      "The full grouped FAQ page content is required"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "action",
+        "required": true,
+        "description": "Link to the complete FAQ page."
+      }
+    ]
+  },
+  {
+    "id": "footer.main",
+    "type": "footer",
+    "variant": "main",
+    "placement": "layout.footer",
+    "title": "Cream site footer",
+    "description": "Cream footer with a large wordmark, grouped site navigation, practical contact details, compact social links, and an inset copyright capsule.",
+    "useWhen": [
+      "The site needs one shared footer with navigation, contact details, social links, and a copyright line"
+    ],
+    "avoidWhen": [
+      "A minimal single-line legal bar is sufficient"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "brandName",
+        "required": true,
+        "type": "string",
+        "description": "Large wordmark shown at the left of the footer."
+      },
+      {
+        "name": "navTitle",
+        "required": true,
+        "type": "string",
+        "description": "Heading for the grouped site navigation column."
+      },
+      {
+        "name": "links",
+        "required": true,
+        "type": "array",
+        "description": "Footer navigation links, including the standalone FAQ page."
+      },
+      {
+        "name": "contactTitle",
+        "required": true,
+        "type": "string",
+        "description": "Heading for the practical contact column."
+      },
+      {
+        "name": "phone",
+        "required": true,
+        "type": "string",
+        "description": "Main phone number, rendered as a tap-to-call link."
+      },
+      {
+        "name": "email",
+        "required": true,
+        "type": "string",
+        "description": "Main email address, rendered as a mail link."
+      },
+      {
+        "name": "addressLines",
+        "required": true,
+        "type": "array",
+        "description": "Head office or first branch address lines."
+      },
+      {
+        "name": "hoursSummary",
+        "required": true,
+        "type": "string",
+        "description": "Short opening hours summary."
+      },
+      {
+        "name": "socialTitle",
+        "required": true,
+        "type": "string",
+        "description": "Heading for the social links column."
+      },
+      {
+        "name": "social",
+        "required": true,
+        "type": "array",
+        "description": "Verified social profiles."
+      },
+      {
+        "name": "copyright",
+        "required": true,
+        "type": "string",
+        "description": "Copyright line shown inside the inset wine capsule."
+      },
+      {
+        "name": "legalLinks",
+        "required": true,
+        "type": "array",
+        "description": "Policy links shown in the copyright capsule, such as Privacy Policy and Terms & Conditions."
+      },
+      {
+        "name": "poweredBy",
+        "required": true,
+        "type": "object",
+        "description": "Platform credit link rendered in the copyright capsule and opened in a new tab."
+      }
+    ]
+  },
+  {
+    "id": "home.featured",
+    "type": "home",
+    "variant": "featured",
+    "placement": "page",
+    "title": "Featured item cards in one row on a wine band",
+    "description": "Deep wine section with a large sky-blue heading, introduction, menu action, and four item cards in a single row on desktop, each stacking a framed photograph, an ivory information panel, and a full-width action capsule.",
+    "useWhen": [
+      "Four recommended menu items need promotion across signature drinks, fried chicken, and combos"
+    ],
+    "avoidWhen": [
+      "A dense catalogue of many items with category navigation is required"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string",
+        "description": "Large section heading."
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string",
+        "description": "Short introduction aligned with the heading."
+      },
+      {
+        "name": "action",
+        "required": true,
+        "description": "Section-level action, for example View Full Menu."
+      },
+      {
+        "name": "itemActionLabel",
+        "required": true,
+        "type": "string",
+        "description": "Label used on each card's capsule action."
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array",
+        "description": "Featured items, ordered left to right. Four cards sit in one row on desktop, two per row on tablet, and one per row on mobile."
+      }
+    ]
+  },
+  {
+    "id": "home.hero",
+    "type": "home",
+    "variant": "hero",
+    "placement": "page",
+    "title": "Photographic hero with oversized display headline",
+    "description": "Full-bleed lifestyle photograph with a restrained overlay, an oversized ivory serif headline, supporting copy, and one action capsule. Supplies the page h1.",
+    "useWhen": [
+      "An editorial homepage opening needs one dominant photograph and one main message"
+    ],
+    "avoidWhen": [
+      "The page needs a split introduction with practical information beside the photograph"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "headlineLines",
+        "required": true,
+        "type": "array",
+        "description": "Headline lines, each rendered on its own line inside the page h1."
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string",
+        "description": "Supporting copy placed under the headline."
+      },
+      {
+        "name": "action",
+        "required": true,
+        "description": "Primary action capsule near the lower right of the hero."
+      },
+      {
+        "name": "media",
+        "required": true,
+        "description": "Full-bleed lifestyle photograph."
+      }
+    ]
+  },
+  {
+    "id": "home.reviews",
+    "type": "home",
+    "variant": "reviews",
+    "placement": "page",
+    "title": "Six guest reviews in a scalloped card grid",
+    "description": "Wine section with a centered sky-blue heading and exactly six guest reviews laid out three by two on desktop, two columns on tablet, and one column on mobile. Cards use scalloped panels; no carousel.",
+    "useWhen": [
+      "Approved guest quotations should all be visible at once"
+    ],
+    "avoidWhen": [
+      "Many unapproved testimonials need rotating display"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "reviews",
+        "required": true,
+        "type": "array",
+        "description": "Exactly six guest reviews, all visible without carousel navigation."
+      }
+    ]
+  },
+  {
+    "id": "home.story-preview",
+    "type": "home",
+    "variant": "story-preview",
+    "placement": "page",
+    "title": "Centered brand belief panel with scalloped edges",
+    "description": "Generous cream section with a large centered heading above a level wine panel with scalloped edges, a short paragraph, and a story action.",
+    "useWhen": [
+      "A short brand-belief statement should introduce a longer story page"
+    ],
+    "avoidWhen": [
+      "Long-form editorial copy with images needs a full story layout"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "titleLines",
+        "required": true,
+        "type": "array",
+        "description": "Two-line centered heading above the panel."
+      },
+      {
+        "name": "body",
+        "required": true,
+        "type": "string",
+        "description": "Short paragraph inside the wine panel describing the real inspiration behind the shop."
+      },
+      {
+        "name": "action",
+        "required": true,
+        "description": "Story action placed inside the panel."
+      }
+    ]
+  },
+  {
+    "id": "legal.document",
+    "type": "legal",
+    "variant": "document",
+    "placement": "page",
+    "title": "Sectioned legal document",
+    "description": "Centred document title and a short introduction, followed by a long policy or terms body held to a 720px reading measure where every clause group starts with its own heading and optional bullet list.",
+    "useWhen": [
+      "A privacy policy, terms of service, or similar binding document needs its own page with many clause groups"
+    ],
+    "avoidWhen": [
+      "The page holds marketing or story copy rather than policy text"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string",
+        "description": "Document title, rendered as the page h1."
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string",
+        "description": "Short summary of the document under the title."
+      },
+      {
+        "name": "sections",
+        "required": true,
+        "type": "array",
+        "description": "Clause groups in reading order, each rendered as one heading."
+      }
+    ]
+  },
+  {
+    "id": "locations.directory",
+    "type": "locations",
+    "variant": "directory",
+    "placement": "page",
+    "title": "Branch directory with one shared map, branch facts, and photo cards",
+    "description": "One full-width Google map that recentres on whichever shop card is chosen in the arrow-paged rail beneath it. Every card carries the storefront photograph, address, week's hours, tap-to-call phone, directions, and branch-specific ordering.",
+    "useWhen": [
+      "A locations page needs practical branch details alongside the map"
+    ],
+    "avoidWhen": [
+      "A homepage only needs a compact map and branch picker"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "branches",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "labels",
+        "required": true,
+        "type": "object"
+      }
+    ]
+  },
+  {
+    "id": "locations.intro",
+    "type": "locations",
+    "variant": "intro",
+    "placement": "page",
+    "title": "Split locations introduction",
+    "description": "Split hero with one square photograph beside a centred page title and short practical introduction. Supplies the page h1 above a branch directory.",
+    "useWhen": [
+      "A locations page needs a split opening above a directory"
+    ],
+    "avoidWhen": [
+      "A page opening needs no photograph"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string",
+        "description": "Page h1 title."
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "media",
+        "required": true,
+        "description": "Hero photograph."
+      }
+    ]
+  },
+  {
+    "id": "locations.selector",
+    "type": "locations",
+    "variant": "selector",
+    "placement": "page",
+    "title": "Branch selector with one shared map and a branch card rail",
+    "description": "One full-width Google map that recentres on whichever shop card is chosen in the arrow-paged rail beneath it. Each card carries the shop's address, week's hours, tap-to-call phone, directions, and branch-specific ordering, so the rail grows with the branch count.",
+    "useWhen": [
+      "A homepage needs to show where the shops are and let visitors pick one"
+    ],
+    "avoidWhen": [
+      "A page needs storefront photographs for each shop"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "branches",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "labels",
+        "required": true,
+        "type": "object"
+      },
+      {
+        "name": "allLocations",
+        "required": true,
+        "type": "object"
+      }
+    ]
+  },
+  {
+    "id": "menu.catalog",
+    "type": "menu",
+    "variant": "catalog",
+    "placement": "page",
+    "title": "Single menu category with item cards",
+    "description": "Deep wine band for one menu category: a large serif category heading, an optional short introduction, and item cards stacking a framed photograph, price, and a capsule link to the item detail page. The Section id is the scroll anchor, so direct links such as /menu#milk-tea land on the category.",
+    "useWhen": [
+      "One menu category with several items needs its own anchor on a menu page"
+    ],
+    "avoidWhen": [
+      "The whole menu should be rendered as one continuous block"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "category",
+        "required": true,
+        "type": "object"
+      },
+      {
+        "name": "labels",
+        "required": true,
+        "type": "object"
+      }
+    ]
+  },
+  {
+    "id": "menu.categories",
+    "type": "menu",
+    "variant": "categories",
+    "placement": "page",
+    "title": "Floating category dock",
+    "description": "Floating capsule dock pinned to the bottom edge of the viewport, styled with the same border, cream tint, shadow and blur as the site header and listing menu categories as anchor links. It stays hidden on load and glides up into view only while the item list is on screen, highlights the category currently being read, and slides away again when the reader reaches the footer. Each link jumps to the matching category Section on the same page.",
+    "useWhen": [
+      "A long menu page needs in-page category navigation that shows the reader's current position without taking up room at the top of the page"
+    ],
+    "avoidWhen": [
+      "The menu fits on one screen without categories"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "navLabel",
+        "required": true,
+        "type": "string",
+        "description": "Accessible name for the category navigation."
+      },
+      {
+        "name": "categories",
+        "required": true,
+        "type": "array",
+        "description": "Category anchors, in reading order. Each id must match a category Section id on the same page."
+      }
+    ]
+  },
+  {
+    "id": "menu.intro",
+    "type": "menu",
+    "variant": "intro",
+    "placement": "page",
+    "title": "Split menu introduction",
+    "description": "Split hero with one square photograph of drinks and fried chicken beside a centred page title, short introduction, and ordering action. Supplies the page h1.",
+    "useWhen": [
+      "A catalogue page opens with a title, introduction, and ordering action"
+    ],
+    "avoidWhen": [
+      "An item detail page needs its own name, price, and options"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string",
+        "description": "Page h1 title."
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true,
+        "description": "Ordering action beside the introduction."
+      },
+      {
+        "name": "media",
+        "required": true,
+        "description": "Substantial photograph of drinks and fried chicken together."
+      }
+    ]
+  },
+  {
+    "id": "menu.item",
+    "type": "menu",
+    "variant": "item",
+    "placement": "page",
+    "title": "Menu item detail",
+    "description": "Split hero with a square photograph and left-aligned copy carrying the back-to-category link, item name, price and badge, item description, a Dish Story paragraph, and the ordering action. Supplies the page h1.",
+    "useWhen": [
+      "A menu item needs its own detail page with its name, price, photo, and ordering action"
+    ],
+    "avoidWhen": [
+      "The item only appears inside a catalogue card"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "name",
+        "required": true,
+        "type": "string",
+        "description": "Item name, rendered as the page h1."
+      },
+      {
+        "name": "categoryTarget",
+        "required": true,
+        "description": "Back-to-category link, for example the menu page with the category anchor."
+      },
+      {
+        "name": "backLabel",
+        "required": true,
+        "type": "string",
+        "description": "Label for the back-to-category link."
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "price",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "image",
+        "required": true
+      },
+      {
+        "name": "badge",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "orderAction",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "nav.capsule",
+    "type": "nav",
+    "variant": "capsule",
+    "placement": "layout.header",
+    "title": "Floating capsule navigation",
+    "description": "One long rounded navigation capsule with the brand mark, centered page links, an underlined order action, and a compact mobile menu.",
+    "useWhen": [
+      "The site needs one shared header for pages with a floating capsule navigation bar"
+    ],
+    "avoidWhen": [
+      "A standard full-width app bar with dropdown menus is required"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "brandName",
+        "required": true,
+        "type": "string",
+        "description": "Wordmark shown at the left of the capsule."
+      },
+      {
+        "name": "links",
+        "required": true,
+        "type": "array",
+        "description": "Primary page links centered in the capsule."
+      },
+      {
+        "name": "orderAction",
+        "required": true,
+        "description": "Underlined order action at the right of the capsule."
+      },
+      {
+        "name": "menuLabel",
+        "required": true,
+        "type": "string",
+        "description": "Accessible name for the mobile menu trigger."
+      },
+      {
+        "name": "menuTitle",
+        "required": true,
+        "type": "string",
+        "description": "Accessible title of the expanded mobile menu, announced to screen readers."
+      }
+    ]
+  },
+  {
+    "id": "story.editorial",
+    "type": "story",
+    "variant": "editorial",
+    "placement": "page",
+    "title": "Editorial story copy with a wide photograph",
+    "description": "Left-aligned story heading with two readable paragraphs held to a comfortable line length, followed by a wide framed photograph caption.",
+    "useWhen": [
+      "A story page needs a calm long-form reading block"
+    ],
+    "avoidWhen": [
+      "The content is a short marketing statement"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "paragraphs",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "media",
+        "required": true
+      },
+      {
+        "name": "caption",
+        "required": true,
+        "type": "string",
+        "description": "Caption shown under the wide photograph."
+      }
+    ]
+  },
+  {
+    "id": "story.hero",
+    "type": "story",
+    "variant": "hero",
+    "placement": "page",
+    "title": "Story opening with a square photograph",
+    "description": "Split hero with one square photograph beside a centred two-line headline and a short introduction. Supplies the page h1.",
+    "useWhen": [
+      "A brand story page opens with a photograph plus a short introduction"
+    ],
+    "avoidWhen": [
+      "The page needs long-form editorial copy blocks"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "titleLines",
+        "required": true,
+        "type": "array",
+        "description": "Headline lines inside the page h1."
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string",
+        "description": "Short introduction beside the headline."
+      },
+      {
+        "name": "media",
+        "required": true,
+        "description": "Square hero photograph."
+      }
+    ]
+  },
+  {
+    "id": "story.panel",
+    "type": "story",
+    "variant": "panel",
+    "placement": "page",
+    "title": "Story panel wrapped in a scalloped wine band",
+    "description": "Deep-wine band that runs to both viewport edges with scalloped top and bottom edges meeting the neighbouring sections, holding a story heading, one or two paragraphs on an ivory surface, and a framed photograph.",
+    "useWhen": [
+      "A single story idea deserves a strong graphic band inside a page"
+    ],
+    "avoidWhen": [
+      "Multiple paragraphs need a plain reading layout"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "paragraphs",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "media",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "story.team",
+    "type": "story",
+    "variant": "team",
+    "placement": "page",
+    "title": "Team portrait cards",
+    "description": "Centered section heading and introduction followed by three portrait cards on cream surfaces, each with a framed photograph, name, and role.",
+    "useWhen": [
+      "Named team members should be introduced with portraits and roles"
+    ],
+    "avoidWhen": [
+      "The brand story should stay anonymous"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "members",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  }
+]

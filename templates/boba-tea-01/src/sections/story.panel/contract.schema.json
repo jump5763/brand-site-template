@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/story.panel.schema.json",
+  "title": "Story panel wrapped in a scalloped wine band",
+  "type": "object",
+  "required": ["title", "paragraphs", "media"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "paragraphs": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "media": {
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+    }
+  }
+}

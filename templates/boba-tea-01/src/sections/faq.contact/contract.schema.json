@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/faq.contact.schema.json",
+  "title": "Closing contact panel",
+  "type": "object",
+  "required": ["title", "body", "email", "phone", "note"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "body": { "type": "string", "minLength": 1 },
+    "email": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Contact email address, rendered as a mail link."
+    },
+    "phone": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Contact phone number, rendered as a tap-to-call link."
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Practical note about response times or current service."
+    }
+  }
+}

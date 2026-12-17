@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "home.hero",
+  "type": "home",
+  "variant": "hero",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Photographic hero with oversized display headline",
+    "description": "Full-bleed lifestyle photograph with a restrained overlay, an oversized ivory serif headline, supporting copy, and one action capsule. Supplies the page h1.",
+    "useWhen": [
+      "An editorial homepage opening needs one dominant photograph and one main message"
+    ],
+    "avoidWhen": [
+      "The page needs a split introduction with practical information beside the photograph"
+    ],
+    "rendering": "server"
+  }
+}

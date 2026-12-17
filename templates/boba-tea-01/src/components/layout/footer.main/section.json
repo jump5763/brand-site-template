@@ -1,0 +1,19 @@
+{
+  "placement": "layout.footer",
+  "id": "footer.main",
+  "type": "footer",
+  "variant": "main",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Cream site footer",
+    "description": "Cream footer with a large wordmark, grouped site navigation, practical contact details, compact social links, and an inset copyright capsule.",
+    "useWhen": [
+      "The site needs one shared footer with navigation, contact details, social links, and a copyright line"
+    ],
+    "avoidWhen": [
+      "A minimal single-line legal bar is sufficient"
+    ],
+    "rendering": "server"
+  }
+}

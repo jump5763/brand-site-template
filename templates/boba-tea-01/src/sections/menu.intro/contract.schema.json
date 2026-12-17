@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/menu.intro.schema.json",
+  "title": "Split menu introduction",
+  "type": "object",
+  "required": ["title", "description", "action", "media"],
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Page h1 title."
+    },
+    "description": { "type": "string", "minLength": 1 },
+    "action": {
+      "description": "Ordering action beside the introduction.",
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction"
+    },
+    "media": {
+      "description": "Substantial photograph of drinks and fried chicken together.",
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+    }
+  }
+}

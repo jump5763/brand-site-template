@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/footer.main.schema.json",
+  "title": "Cream site footer",
+  "type": "object",
+  "required": [
+    "brandName",
+    "navTitle",
+    "links",
+    "contactTitle",
+    "phone",
+    "email",
+    "addressLines",
+    "hoursSummary",
+    "socialTitle",
+    "social",
+    "copyright",
+    "legalLinks",
+    "poweredBy"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "brandName": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Large wordmark shown at the left of the footer."
+    },
+    "navTitle": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Heading for the grouped site navigation column."
+    },
+    "links": {
+      "type": "array",
+      "minItems": 3,
+      "description": "Footer navigation links, including the standalone FAQ page.",
+      "items": {
+        "type": "object",
+        "required": ["label", "target"],
+        "additionalProperties": false,
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "target": {
+            "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget"
+          }
+        }
+      }
+    },
+    "contactTitle": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Heading for the practical contact column."
+    },
+    "phone": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Main phone number, rendered as a tap-to-call link."
+    },
+    "email": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Main email address, rendered as a mail link."
+    },
+    "addressLines": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Head office or first branch address lines.",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "hoursSummary": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Short opening hours summary."
+    },
+    "socialTitle": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Heading for the social links column."
+    },
+    "social": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Verified social profiles.",
+      "items": {
+        "type": "object",
+        "required": ["label", "target"],
+        "additionalProperties": false,
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "target": {
+            "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget"
+          }
+        }
+      }
+    },
+    "copyright": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Copyright line shown inside the inset wine capsule."
+    },
+    "legalLinks": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Policy links shown in the copyright capsule, such as Privacy Policy and Terms & Conditions.",
+      "items": {
+        "type": "object",
+        "required": ["label", "target"],
+        "additionalProperties": false,
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "target": {
+            "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget"
+          }
+        }
+      }
+    },
+    "poweredBy": {
+      "type": "object",
+      "required": ["label", "target"],
+      "additionalProperties": false,
+      "description": "Platform credit link rendered in the copyright capsule and opened in a new tab.",
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "target": {
+          "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget"
+        }
+      }
+    }
+  }
+}

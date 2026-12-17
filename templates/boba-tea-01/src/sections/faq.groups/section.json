@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "faq.groups",
+  "type": "faq",
+  "variant": "groups",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Grouped FAQ bands with expandable answers",
+    "description": "Deep wine page with four grouped question bands, each introduced by a serif heading and holding several independently expandable answers that stay open together.",
+    "useWhen": [
+      "Practical questions are grouped by topic and several answers may stay open"
+    ],
+    "avoidWhen": [
+      "Only three homepage questions are needed"
+    ],
+    "rendering": "client-island"
+  }
+}

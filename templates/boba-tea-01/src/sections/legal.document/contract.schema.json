@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/legal.document.schema.json",
+  "title": "Sectioned legal document",
+  "type": "object",
+  "required": ["id", "type", "variant", "content"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "const": "legal" },
+    "variant": { "const": "document" },
+    "content": {
+      "type": "object",
+      "title": "LegalDocumentContent",
+      "required": ["title", "description", "sections"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Document title, rendered as the page h1."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Short summary of the document under the title."
+        },
+        "sections": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Clause groups in reading order, each rendered as one heading.",
+          "items": {
+            "type": "object",
+            "required": ["heading"],
+            "additionalProperties": false,
+            "properties": {
+              "heading": { "type": "string", "minLength": 1 },
+              "paragraphs": {
+                "type": "array",
+                "minItems": 1,
+                "items": { "type": "string", "minLength": 1 }
+              },
+              "bullets": {
+                "type": "array",
+                "minItems": 1,
+                "items": { "type": "string", "minLength": 1 }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

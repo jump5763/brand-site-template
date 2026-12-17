@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/menu.categories.schema.json",
+  "title": "Sticky menu category navigation",
+  "type": "object",
+  "required": ["navLabel", "categories"],
+  "additionalProperties": false,
+  "properties": {
+    "navLabel": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Accessible name for the category navigation."
+    },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "description": "Category anchors, in reading order. Each id must match a category Section id on the same page.",
+      "items": {
+        "type": "object",
+        "required": ["id", "name"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$",
+            "description": "Anchor id of the category Section."
+          },
+          "name": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

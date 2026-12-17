@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/home.reviews.schema.json",
+  "title": "Six guest reviews in a scalloped card grid",
+  "type": "object",
+  "required": ["title", "reviews"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "description": { "type": "string" },
+    "reviews": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "description": "Exactly six guest reviews, all visible without carousel navigation.",
+      "items": {
+        "type": "object",
+        "required": ["quote", "author"],
+        "additionalProperties": false,
+        "properties": {
+          "quote": { "type": "string", "minLength": 1 },
+          "author": { "type": "string", "minLength": 1 },
+          "detail": {
+            "type": "string",
+            "description": "Optional context such as the branch visited or the order placed."
+          }
+        }
+      }
+    }
+  }
+}

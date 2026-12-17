@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "faq.intro",
+  "type": "faq",
+  "variant": "intro",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Split FAQ introduction",
+    "description": "Split hero with one square photograph beside a centred page title and short introduction. Supplies the page h1 above grouped questions.",
+    "useWhen": [
+      "A FAQ page needs a split opening with a title and introduction"
+    ],
+    "avoidWhen": [
+      "A short homepage FAQ preview with three questions is sufficient"
+    ],
+    "rendering": "server"
+  }
+}

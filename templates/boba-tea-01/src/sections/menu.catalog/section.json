@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "menu.catalog",
+  "type": "menu",
+  "variant": "catalog",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Single menu category with item cards",
+    "description": "Deep wine band for one menu category: a large serif category heading, an optional short introduction, and item cards stacking a framed photograph, price, and a capsule link to the item detail page. The Section id is the scroll anchor, so direct links such as /menu#milk-tea land on the category.",
+    "useWhen": [
+      "One menu category with several items needs its own anchor on a menu page"
+    ],
+    "avoidWhen": [
+      "The whole menu should be rendered as one continuous block"
+    ],
+    "rendering": "server"
+  }
+}

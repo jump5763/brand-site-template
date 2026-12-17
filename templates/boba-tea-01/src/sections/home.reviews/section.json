@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "home.reviews",
+  "type": "home",
+  "variant": "reviews",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Six guest reviews in a scalloped card grid",
+    "description": "Wine section with a centered sky-blue heading and exactly six guest reviews laid out three by two on desktop, two columns on tablet, and one column on mobile. Cards use scalloped panels; no carousel.",
+    "useWhen": [
+      "Approved guest quotations should all be visible at once"
+    ],
+    "avoidWhen": [
+      "Many unapproved testimonials need rotating display"
+    ],
+    "rendering": "server"
+  }
+}

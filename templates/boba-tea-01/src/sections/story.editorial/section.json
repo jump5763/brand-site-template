@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "story.editorial",
+  "type": "story",
+  "variant": "editorial",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Editorial story copy with a wide photograph",
+    "description": "Left-aligned story heading with two readable paragraphs held to a comfortable line length, followed by a wide framed photograph caption.",
+    "useWhen": [
+      "A story page needs a calm long-form reading block"
+    ],
+    "avoidWhen": [
+      "The content is a short marketing statement"
+    ],
+    "rendering": "server"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/home.hero.schema.json",
+  "title": "Photographic hero with oversized display headline",
+  "type": "object",
+  "required": ["headlineLines", "description", "action", "media"],
+  "additionalProperties": false,
+  "properties": {
+    "headlineLines": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 3,
+      "description": "Headline lines, each rendered on its own line inside the page h1.",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Supporting copy placed under the headline."
+    },
+    "action": {
+      "description": "Primary action capsule near the lower right of the hero.",
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction"
+    },
+    "media": {
+      "description": "Full-bleed lifestyle photograph.",
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+    }
+  }
+}

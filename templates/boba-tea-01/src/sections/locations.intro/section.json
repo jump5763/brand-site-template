@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "locations.intro",
+  "type": "locations",
+  "variant": "intro",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Split locations introduction",
+    "description": "Split hero with one square photograph beside a centred page title and short practical introduction. Supplies the page h1 above a branch directory.",
+    "useWhen": [
+      "A locations page needs a split opening above a directory"
+    ],
+    "avoidWhen": [
+      "A page opening needs no photograph"
+    ],
+    "rendering": "server"
+  }
+}

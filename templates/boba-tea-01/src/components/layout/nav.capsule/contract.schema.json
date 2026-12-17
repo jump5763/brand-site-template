@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/nav.capsule.schema.json",
+  "title": "Floating capsule navigation",
+  "type": "object",
+  "required": ["brandName", "links", "orderAction", "menuLabel", "menuTitle"],
+  "additionalProperties": false,
+  "properties": {
+    "brandName": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Wordmark shown at the left of the capsule."
+    },
+    "links": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6,
+      "description": "Primary page links centered in the capsule.",
+      "items": {
+        "type": "object",
+        "required": ["label", "target"],
+        "additionalProperties": false,
+        "properties": {
+          "label": { "type": "string", "minLength": 1 },
+          "target": {
+            "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget"
+          }
+        }
+      }
+    },
+    "orderAction": {
+      "description": "Underlined order action at the right of the capsule.",
+      "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction"
+    },
+    "menuLabel": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Accessible name for the mobile menu trigger."
+    },
+    "menuTitle": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Accessible title of the expanded mobile menu, announced to screen readers."
+    }
+  }
+}

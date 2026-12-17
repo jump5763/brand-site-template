@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "story.team",
+  "type": "story",
+  "variant": "team",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Team portrait cards",
+    "description": "Centered section heading and introduction followed by three portrait cards on cream surfaces, each with a framed photograph, name, and role.",
+    "useWhen": [
+      "Named team members should be introduced with portraits and roles"
+    ],
+    "avoidWhen": [
+      "The brand story should stay anonymous"
+    ],
+    "rendering": "server"
+  }
+}

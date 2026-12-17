@@ -1,0 +1,2309 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/site-schema/generated",
+  "title": "SiteDocument",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "siteId",
+    "siteUrl",
+    "theme",
+    "layout",
+    "pages"
+  ],
+  "properties": {
+    "siteId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,63}$"
+    },
+    "siteUrl": {
+      "type": "string",
+      "pattern": "^https?://[^\\s]+$",
+      "format": "uri"
+    },
+    "theme": {
+      "$ref": "#/$defs/theme"
+    },
+    "layout": {
+      "$ref": "#/$defs/layout"
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/page"
+      }
+    }
+  },
+  "$defs": {
+    "layout": {
+      "title": "SiteLayout",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "header": {
+          "$ref": "#/$defs/headerSection"
+        },
+        "footer": {
+          "$ref": "#/$defs/footerSection"
+        }
+      }
+    },
+    "pageSection": {
+      "title": "SitePageSection",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/FaqContactSection"
+        },
+        {
+          "$ref": "#/$defs/FaqGroupsSection"
+        },
+        {
+          "$ref": "#/$defs/FaqIntroSection"
+        },
+        {
+          "$ref": "#/$defs/FaqPreviewSection"
+        },
+        {
+          "$ref": "#/$defs/HomeFeaturedSection"
+        },
+        {
+          "$ref": "#/$defs/HomeHeroSection"
+        },
+        {
+          "$ref": "#/$defs/HomeReviewsSection"
+        },
+        {
+          "$ref": "#/$defs/HomeStoryPreviewSection"
+        },
+        {
+          "$ref": "#/$defs/LegalDocumentSection"
+        },
+        {
+          "$ref": "#/$defs/LocationsDirectorySection"
+        },
+        {
+          "$ref": "#/$defs/LocationsIntroSection"
+        },
+        {
+          "$ref": "#/$defs/LocationsSelectorSection"
+        },
+        {
+          "$ref": "#/$defs/MenuCatalogSection"
+        },
+        {
+          "$ref": "#/$defs/MenuCategoriesSection"
+        },
+        {
+          "$ref": "#/$defs/MenuIntroSection"
+        },
+        {
+          "$ref": "#/$defs/MenuItemSection"
+        },
+        {
+          "$ref": "#/$defs/StoryEditorialSection"
+        },
+        {
+          "$ref": "#/$defs/StoryHeroSection"
+        },
+        {
+          "$ref": "#/$defs/StoryPanelSection"
+        },
+        {
+          "$ref": "#/$defs/StoryTeamSection"
+        }
+      ]
+    },
+    "headerSection": {
+      "title": "SiteHeaderSection",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/NavCapsuleSection"
+        }
+      ]
+    },
+    "footerSection": {
+      "title": "SiteFooterSection",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/FooterMainSection"
+        }
+      ]
+    },
+    "fontName": {
+      "title": "FontName",
+      "type": "string",
+      "enum": [
+        "System Sans",
+        "System Serif",
+        "Recoleta"
+      ]
+    },
+    "theme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fonts",
+        "colors"
+      ],
+      "properties": {
+        "fonts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "heading",
+            "typography"
+          ],
+          "properties": {
+            "heading": {
+              "$ref": "#/$defs/fontName"
+            },
+            "typography": {
+              "$ref": "#/$defs/fontName"
+            }
+          }
+        },
+        "colors": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "background",
+            "foreground",
+            "card",
+            "cardForeground",
+            "popover",
+            "popoverForeground",
+            "primary",
+            "primaryForeground",
+            "secondary",
+            "secondaryForeground",
+            "muted",
+            "mutedForeground",
+            "accent",
+            "accentForeground",
+            "destructive",
+            "destructiveForeground",
+            "border",
+            "input",
+            "ring"
+          ],
+          "properties": {
+            "background": {
+              "$ref": "#/$defs/color"
+            },
+            "foreground": {
+              "$ref": "#/$defs/color"
+            },
+            "card": {
+              "$ref": "#/$defs/color"
+            },
+            "cardForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "popover": {
+              "$ref": "#/$defs/color"
+            },
+            "popoverForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "primary": {
+              "$ref": "#/$defs/color"
+            },
+            "primaryForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "secondary": {
+              "$ref": "#/$defs/color"
+            },
+            "secondaryForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "muted": {
+              "$ref": "#/$defs/color"
+            },
+            "mutedForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "accent": {
+              "$ref": "#/$defs/color"
+            },
+            "accentForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "destructive": {
+              "$ref": "#/$defs/color"
+            },
+            "destructiveForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "border": {
+              "$ref": "#/$defs/color"
+            },
+            "input": {
+              "$ref": "#/$defs/color"
+            },
+            "ring": {
+              "$ref": "#/$defs/color"
+            }
+          }
+        }
+      }
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "page": {
+      "title": "SitePage",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "path",
+        "metadata",
+        "sections"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^/"
+        },
+        "metadata": {
+          "$ref": "#/$defs/metadata"
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageSection"
+          }
+        }
+      }
+    },
+    "section": {
+      "title": "SiteSection",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/FaqContactSection"
+        },
+        {
+          "$ref": "#/$defs/FaqGroupsSection"
+        },
+        {
+          "$ref": "#/$defs/FaqIntroSection"
+        },
+        {
+          "$ref": "#/$defs/FaqPreviewSection"
+        },
+        {
+          "$ref": "#/$defs/FooterMainSection"
+        },
+        {
+          "$ref": "#/$defs/HomeFeaturedSection"
+        },
+        {
+          "$ref": "#/$defs/HomeHeroSection"
+        },
+        {
+          "$ref": "#/$defs/HomeReviewsSection"
+        },
+        {
+          "$ref": "#/$defs/HomeStoryPreviewSection"
+        },
+        {
+          "$ref": "#/$defs/LegalDocumentSection"
+        },
+        {
+          "$ref": "#/$defs/LocationsDirectorySection"
+        },
+        {
+          "$ref": "#/$defs/LocationsIntroSection"
+        },
+        {
+          "$ref": "#/$defs/LocationsSelectorSection"
+        },
+        {
+          "$ref": "#/$defs/MenuCatalogSection"
+        },
+        {
+          "$ref": "#/$defs/MenuCategoriesSection"
+        },
+        {
+          "$ref": "#/$defs/MenuIntroSection"
+        },
+        {
+          "$ref": "#/$defs/MenuItemSection"
+        },
+        {
+          "$ref": "#/$defs/NavCapsuleSection"
+        },
+        {
+          "$ref": "#/$defs/StoryEditorialSection"
+        },
+        {
+          "$ref": "#/$defs/StoryHeroSection"
+        },
+        {
+          "$ref": "#/$defs/StoryPanelSection"
+        },
+        {
+          "$ref": "#/$defs/StoryTeamSection"
+        }
+      ]
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canonicalPath",
+        "title",
+        "description"
+      ],
+      "properties": {
+        "canonicalPath": {
+          "type": "string",
+          "pattern": "^/"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string"
+        },
+        "robots": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "index",
+            "follow"
+          ],
+          "properties": {
+            "index": {
+              "type": "boolean"
+            },
+            "follow": {
+              "type": "boolean"
+            }
+          }
+        },
+        "openGraph": {
+          "type": "object"
+        },
+        "structuredData": {
+          "type": [
+            "object",
+            "array"
+          ],
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "media": {
+      "title": "SiteMedia",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "path",
+        "alt"
+      ],
+      "properties": {
+        "kind": {
+          "const": "image"
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^(\\/media\\/|https:\\/\\/)"
+        },
+        "alt": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "linkTarget": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "pageId"
+          ],
+          "properties": {
+            "kind": {
+              "const": "page"
+            },
+            "pageId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fragment": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "href"
+          ],
+          "properties": {
+            "kind": {
+              "const": "external"
+            },
+            "href": {
+              "type": "string",
+              "pattern": "^https?://"
+            }
+          }
+        }
+      ]
+    },
+    "siteAction": {
+      "title": "SiteAction",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "target"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "$ref": "#/$defs/linkTarget"
+        }
+      }
+    },
+    "FaqContactSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "faq"
+        },
+        "variant": {
+          "const": "contact"
+        },
+        "content": {
+          "title": "Closing contact panel",
+          "type": "object",
+          "required": [
+            "title",
+            "body",
+            "email",
+            "phone",
+            "note"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1
+            },
+            "email": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Contact email address, rendered as a mail link."
+            },
+            "phone": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Contact phone number, rendered as a tap-to-call link."
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Practical note about response times or current service."
+            }
+          }
+        }
+      },
+      "title": "FaqContactSection"
+    },
+    "FaqGroupsSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "faq"
+        },
+        "variant": {
+          "const": "groups"
+        },
+        "content": {
+          "title": "Grouped FAQ bands with expandable answers",
+          "type": "object",
+          "required": [
+            "groups"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "groups": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 6,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "name",
+                  "items"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": {
+                    "type": "string"
+                  },
+                  "items": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "id",
+                        "question",
+                        "answer"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "pattern": "^[a-z0-9-]+$"
+                        },
+                        "question": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "answer": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "FaqGroupsSection"
+    },
+    "FaqIntroSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "faq"
+        },
+        "variant": {
+          "const": "intro"
+        },
+        "content": {
+          "title": "Split FAQ introduction",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "media"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Page h1 title."
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "media": {
+              "description": "Hero photograph.",
+              "$ref": "#/$defs/media"
+            }
+          }
+        }
+      },
+      "title": "FaqIntroSection"
+    },
+    "FaqPreviewSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "faq"
+        },
+        "variant": {
+          "const": "preview"
+        },
+        "content": {
+          "title": "Homepage FAQ preview",
+          "type": "object",
+          "required": [
+            "title",
+            "description",
+            "items",
+            "action"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "items": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 4,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "question",
+                  "answer"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$"
+                  },
+                  "question": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "answer": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            },
+            "action": {
+              "description": "Link to the complete FAQ page.",
+              "$ref": "#/$defs/siteAction"
+            }
+          }
+        }
+      },
+      "title": "FaqPreviewSection"
+    },
+    "FooterMainSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "footer"
+        },
+        "variant": {
+          "const": "main"
+        },
+        "content": {
+          "title": "Cream site footer",
+          "type": "object",
+          "required": [
+            "brandName",
+            "navTitle",
+            "links",
+            "contactTitle",
+            "phone",
+            "email",
+            "addressLines",
+            "hoursSummary",
+            "socialTitle",
+            "social",
+            "copyright",
+            "legalLinks",
+            "poweredBy"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "brandName": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Large wordmark shown at the left of the footer."
+            },
+            "navTitle": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Heading for the grouped site navigation column."
+            },
+            "links": {
+              "type": "array",
+              "minItems": 3,
+              "description": "Footer navigation links, including the standalone FAQ page.",
+              "items": {
+                "type": "object",
+                "required": [
+                  "label",
+                  "target"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "target": {
+                    "$ref": "#/$defs/linkTarget"
+                  }
+                }
+              }
+            },
+            "contactTitle": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Heading for the practical contact column."
+            },
+            "phone": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Main phone number, rendered as a tap-to-call link."
+            },
+            "email": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Main email address, rendered as a mail link."
+            },
+            "addressLines": {
+              "type": "array",
+              "minItems": 1,
+              "description": "Head office or first branch address lines.",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "hoursSummary": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Short opening hours summary."
+            },
+            "socialTitle": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Heading for the social links column."
+            },
+            "social": {
+              "type": "array",
+              "minItems": 1,
+              "description": "Verified social profiles.",
+              "items": {
+                "type": "object",
+                "required": [
+                  "label",
+                  "target"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "target": {
+                    "$ref": "#/$defs/linkTarget"
+                  }
+                }
+              }
+            },
+            "copyright": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Copyright line shown inside the inset wine capsule."
+            },
+            "legalLinks": {
+              "type": "array",
+              "minItems": 1,
+              "description": "Policy links shown in the copyright capsule, such as Privacy Policy and Terms & Conditions.",
+              "items": {
+                "type": "object",
+                "required": [
+                  "label",
+                  "target"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "target": {
+                    "$ref": "#/$defs/linkTarget"
+                  }
+                }
+              }
+            },
+            "poweredBy": {
+              "type": "object",
+              "required": [
+                "label",
+                "target"
+              ],
+              "additionalProperties": false,
+              "description": "Platform credit link rendered in the copyright capsule and opened in a new tab.",
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "target": {
+                  "$ref": "#/$defs/linkTarget"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "FooterMainSection"
+    },
+    "HomeFeaturedSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "home"
+        },
+        "variant": {
+          "const": "featured"
+        },
+        "content": {
+          "title": "Featured item cards in one row on a wine band",
+          "type": "object",
+          "required": [
+            "title",
+            "description",
+            "action",
+            "itemActionLabel",
+            "items"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Large section heading."
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Short introduction aligned with the heading."
+            },
+            "action": {
+              "description": "Section-level action, for example View Full Menu.",
+              "$ref": "#/$defs/siteAction"
+            },
+            "itemActionLabel": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Label used on each card's capsule action."
+            },
+            "items": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 4,
+              "description": "Featured items, ordered left to right. Four cards sit in one row on desktop, two per row on tablet, and one per row on mobile.",
+              "items": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "description",
+                  "price",
+                  "image",
+                  "target"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "price": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "badge": {
+                    "type": "string",
+                    "description": "Optional short badge such as Signature or Combo."
+                  },
+                  "image": {
+                    "$ref": "#/$defs/media"
+                  },
+                  "target": {
+                    "description": "Link to the item detail page.",
+                    "$ref": "#/$defs/linkTarget"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "HomeFeaturedSection"
+    },
+    "HomeHeroSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "home"
+        },
+        "variant": {
+          "const": "hero"
+        },
+        "content": {
+          "title": "Photographic hero with oversized display headline",
+          "type": "object",
+          "required": [
+            "headlineLines",
+            "description",
+            "action",
+            "media"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "headlineLines": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 3,
+              "description": "Headline lines, each rendered on its own line inside the page h1.",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Supporting copy placed under the headline."
+            },
+            "action": {
+              "description": "Primary action capsule near the lower right of the hero.",
+              "$ref": "#/$defs/siteAction"
+            },
+            "media": {
+              "description": "Full-bleed lifestyle photograph.",
+              "$ref": "#/$defs/media"
+            }
+          }
+        }
+      },
+      "title": "HomeHeroSection"
+    },
+    "HomeReviewsSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "home"
+        },
+        "variant": {
+          "const": "reviews"
+        },
+        "content": {
+          "title": "Six guest reviews in a scalloped card grid",
+          "type": "object",
+          "required": [
+            "title",
+            "reviews"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": {
+              "type": "string"
+            },
+            "reviews": {
+              "type": "array",
+              "minItems": 6,
+              "maxItems": 6,
+              "description": "Exactly six guest reviews, all visible without carousel navigation.",
+              "items": {
+                "type": "object",
+                "required": [
+                  "quote",
+                  "author"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "quote": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "author": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "detail": {
+                    "type": "string",
+                    "description": "Optional context such as the branch visited or the order placed."
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "HomeReviewsSection"
+    },
+    "HomeStoryPreviewSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "home"
+        },
+        "variant": {
+          "const": "story-preview"
+        },
+        "content": {
+          "title": "Centered brand belief panel with scalloped edges",
+          "type": "object",
+          "required": [
+            "titleLines",
+            "body",
+            "action"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "titleLines": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Two-line centered heading above the panel.",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "body": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Short paragraph inside the wine panel describing the real inspiration behind the shop."
+            },
+            "action": {
+              "description": "Story action placed inside the panel.",
+              "$ref": "#/$defs/siteAction"
+            }
+          }
+        }
+      },
+      "title": "HomeStoryPreviewSection"
+    },
+    "LegalDocumentSection": {
+      "title": "LegalDocumentSection",
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "legal"
+        },
+        "variant": {
+          "const": "document"
+        },
+        "content": {
+          "type": "object",
+          "title": "LegalDocumentContent",
+          "required": [
+            "title",
+            "description",
+            "sections"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Document title, rendered as the page h1."
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Short summary of the document under the title."
+            },
+            "sections": {
+              "type": "array",
+              "minItems": 1,
+              "description": "Clause groups in reading order, each rendered as one heading.",
+              "items": {
+                "type": "object",
+                "required": [
+                  "heading"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "heading": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "paragraphs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "bullets": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "LocationsDirectorySection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "locations"
+        },
+        "variant": {
+          "const": "directory"
+        },
+        "content": {
+          "title": "Full branch directory with one shared map and a branch card rail",
+          "type": "object",
+          "required": [
+            "title",
+            "description",
+            "branches",
+            "labels"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "branches": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 12,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "name",
+                  "addressLines",
+                  "phone",
+                  "hours",
+                  "mapQuery",
+                  "directionsHref",
+                  "orderHref"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "addressLines": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "phone": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "hours": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "days",
+                        "time"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "days": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "time": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    }
+                  },
+                  "mapQuery": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Address or place query used by the embedded Google map."
+                  },
+                  "directionsHref": {
+                    "type": "string",
+                    "pattern": "^https://"
+                  },
+                  "orderHref": {
+                    "type": "string",
+                    "pattern": "^https://"
+                  },
+                  "orderLabel": {
+                    "type": "string"
+                  },
+                  "photo": {
+                    "$ref": "#/$defs/media"
+                  }
+                }
+              }
+            },
+            "labels": {
+              "type": "object",
+              "required": [
+                "carouselLabel",
+                "mapLabel",
+                "previousLabel",
+                "nextLabel",
+                "hoursLabel",
+                "directionsLabel",
+                "orderLabel"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "carouselLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "mapLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "previousLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "nextLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "hoursLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "directionsLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "orderLabel": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "LocationsDirectorySection"
+    },
+    "LocationsIntroSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "locations"
+        },
+        "variant": {
+          "const": "intro"
+        },
+        "content": {
+          "title": "Split locations introduction",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "media"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Page h1 title."
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "media": {
+              "description": "Hero photograph.",
+              "$ref": "#/$defs/media"
+            }
+          }
+        }
+      },
+      "title": "LocationsIntroSection"
+    },
+    "LocationsSelectorSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "locations"
+        },
+        "variant": {
+          "const": "selector"
+        },
+        "content": {
+          "title": "Branch selector with one shared map and a branch card rail",
+          "type": "object",
+          "required": [
+            "title",
+            "description",
+            "branches",
+            "labels",
+            "allLocations"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "branches": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 12,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "name",
+                  "addressLines",
+                  "phone",
+                  "hours",
+                  "mapQuery",
+                  "directionsHref",
+                  "orderHref"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "addressLines": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "phone": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "hours": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "days",
+                        "time"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "days": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "time": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    }
+                  },
+                  "mapQuery": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Address or place query used by the embedded Google map."
+                  },
+                  "directionsHref": {
+                    "type": "string",
+                    "pattern": "^https://"
+                  },
+                  "orderHref": {
+                    "type": "string",
+                    "pattern": "^https://"
+                  },
+                  "orderLabel": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "labels": {
+              "type": "object",
+              "required": [
+                "carouselLabel",
+                "mapLabel",
+                "previousLabel",
+                "nextLabel",
+                "hoursLabel",
+                "directionsLabel",
+                "orderLabel"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "carouselLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "mapLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "previousLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "nextLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "hoursLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "directionsLabel": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "orderLabel": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "allLocations": {
+              "type": "object",
+              "required": [
+                "label",
+                "target"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "target": {
+                  "$ref": "#/$defs/linkTarget"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "LocationsSelectorSection"
+    },
+    "MenuCatalogSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "menu"
+        },
+        "variant": {
+          "const": "catalog"
+        },
+        "content": {
+          "title": "One menu category with item cards",
+          "type": "object",
+          "required": [
+            "category",
+            "labels"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "category": {
+              "type": "object",
+              "required": [
+                "name",
+                "items"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "description": {
+                  "type": "string"
+                },
+                "items": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "name",
+                      "description",
+                      "price",
+                      "image",
+                      "target"
+                    ],
+                    "additionalProperties": false,
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "description": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "price": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "badge": {
+                        "type": "string"
+                      },
+                      "image": {
+                        "$ref": "#/$defs/media"
+                      },
+                      "target": {
+                        "description": "Link to the item detail page.",
+                        "$ref": "#/$defs/linkTarget"
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "labels": {
+              "type": "object",
+              "required": [
+                "itemActionLabel"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "itemActionLabel": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Label on each card's capsule action."
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "MenuCatalogSection"
+    },
+    "MenuCategoriesSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "menu"
+        },
+        "variant": {
+          "const": "categories"
+        },
+        "content": {
+          "title": "Sticky menu category navigation",
+          "type": "object",
+          "required": [
+            "navLabel",
+            "categories"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "navLabel": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Accessible name for the category navigation."
+            },
+            "categories": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "description": "Category anchors, in reading order. Each id must match a category Section id on the same page.",
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "name"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$",
+                    "description": "Anchor id of the category Section."
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "MenuCategoriesSection"
+    },
+    "MenuIntroSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "menu"
+        },
+        "variant": {
+          "const": "intro"
+        },
+        "content": {
+          "title": "Split menu introduction",
+          "type": "object",
+          "required": [
+            "title",
+            "description",
+            "action",
+            "media"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Page h1 title."
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "description": "Ordering action beside the introduction.",
+              "$ref": "#/$defs/siteAction"
+            },
+            "media": {
+              "description": "Substantial photograph of drinks and fried chicken together.",
+              "$ref": "#/$defs/media"
+            }
+          }
+        }
+      },
+      "title": "MenuIntroSection"
+    },
+    "MenuItemSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "menu"
+        },
+        "variant": {
+          "const": "item"
+        },
+        "content": {
+          "title": "Menu item detail",
+          "type": "object",
+          "required": [
+            "name",
+            "categoryTarget",
+            "backLabel",
+            "description",
+            "price",
+            "image",
+            "orderAction"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Item name, rendered as the page h1."
+            },
+            "categoryTarget": {
+              "description": "Back-to-category link, for example the menu page with the category anchor.",
+              "$ref": "#/$defs/linkTarget"
+            },
+            "backLabel": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Label for the back-to-category link."
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "price": {
+              "type": "string",
+              "minLength": 1
+            },
+            "image": {
+              "$ref": "#/$defs/media"
+            },
+            "badge": {
+              "type": "string"
+            },
+            "orderAction": {
+              "$ref": "#/$defs/siteAction"
+            }
+          }
+        }
+      },
+      "title": "MenuItemSection"
+    },
+    "NavCapsuleSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "nav"
+        },
+        "variant": {
+          "const": "capsule"
+        },
+        "content": {
+          "title": "Floating capsule navigation",
+          "type": "object",
+          "required": [
+            "brandName",
+            "links",
+            "orderAction",
+            "menuLabel",
+            "menuTitle"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "brandName": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Wordmark shown at the left of the capsule."
+            },
+            "links": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 6,
+              "description": "Primary page links centered in the capsule.",
+              "items": {
+                "type": "object",
+                "required": [
+                  "label",
+                  "target"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "target": {
+                    "$ref": "#/$defs/linkTarget"
+                  }
+                }
+              }
+            },
+            "orderAction": {
+              "description": "Underlined order action at the right of the capsule.",
+              "$ref": "#/$defs/siteAction"
+            },
+            "menuLabel": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Accessible name for the mobile menu trigger."
+            },
+            "menuTitle": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Accessible title of the expanded mobile menu, announced to screen readers."
+            }
+          }
+        }
+      },
+      "title": "NavCapsuleSection"
+    },
+    "StoryEditorialSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "story"
+        },
+        "variant": {
+          "const": "editorial"
+        },
+        "content": {
+          "title": "Editorial story copy with a wide photograph",
+          "type": "object",
+          "required": [
+            "title",
+            "paragraphs",
+            "media",
+            "caption"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "paragraphs": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 3,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "media": {
+              "$ref": "#/$defs/media"
+            },
+            "caption": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Caption shown under the wide photograph."
+            }
+          }
+        }
+      },
+      "title": "StoryEditorialSection"
+    },
+    "StoryHeroSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "story"
+        },
+        "variant": {
+          "const": "hero"
+        },
+        "content": {
+          "title": "Story opening with a square photograph",
+          "type": "object",
+          "required": [
+            "titleLines",
+            "intro",
+            "media"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "titleLines": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "description": "Headline lines inside the page h1.",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1,
+              "description": "Short introduction beside the headline."
+            },
+            "media": {
+              "description": "Square hero photograph.",
+              "$ref": "#/$defs/media"
+            }
+          }
+        }
+      },
+      "title": "StoryHeroSection"
+    },
+    "StoryPanelSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "story"
+        },
+        "variant": {
+          "const": "panel"
+        },
+        "content": {
+          "title": "Story panel wrapped in a scalloped wine band",
+          "type": "object",
+          "required": [
+            "title",
+            "paragraphs",
+            "media"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "paragraphs": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 3,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "media": {
+              "$ref": "#/$defs/media"
+            }
+          }
+        }
+      },
+      "title": "StoryPanelSection"
+    },
+    "StoryTeamSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "story"
+        },
+        "variant": {
+          "const": "team"
+        },
+        "content": {
+          "title": "Team portrait cards",
+          "type": "object",
+          "required": [
+            "title",
+            "description",
+            "members"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "members": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 3,
+              "items": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "role",
+                  "image"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "role": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "image": {
+                    "$ref": "#/$defs/media"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "StoryTeamSection"
+    }
+  }
+}

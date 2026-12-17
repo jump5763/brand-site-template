@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "home.featured",
+  "type": "home",
+  "variant": "featured",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Featured item cards in one row on a wine band",
+    "description": "Deep wine section with a large sky-blue heading, introduction, menu action, and four item cards in a single row on desktop, each stacking a framed photograph, an ivory information panel, and a full-width action capsule.",
+    "useWhen": [
+      "Four recommended menu items need promotion across signature drinks, fried chicken, and combos"
+    ],
+    "avoidWhen": [
+      "A dense catalogue of many items with category navigation is required"
+    ],
+    "rendering": "server"
+  }
+}
