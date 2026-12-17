@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "location-preview.split",
+  "type": "location-preview",
+  "variant": "split",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Location Preview",
+    "description": "Two-column band pairing a numbered location directory with a Google Maps frame. Rows show a concise hours summary, the branch phone number as a tap-to-call link, and a directions link; selecting a row focuses the map on that branch and marks the row with a non-colour label. Falls back to a readable address panel when the map cannot load.",
+    "useWhen": ["A page should preview the branches with one shared map and a concise directory"],
+    "avoidWhen": ["The directory must carry full day-by-day trading hours"],
+    "rendering": "client-island"
+  }
+}

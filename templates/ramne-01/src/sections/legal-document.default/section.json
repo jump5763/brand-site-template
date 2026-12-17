@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "legal-document.default",
+  "type": "legal-document",
+  "variant": "default",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Legal Document",
+    "description": "Readable legal page with a page-level heading, an update label, and a narrow column of clause groups separated by hairline rules.",
+    "useWhen": ["The site must publish privacy, terms, or accessibility texts that are linked from the footer"],
+    "avoidWhen": ["The page is editorial brand storytelling rather than clauses"],
+    "rendering": "server"
+  }
+}

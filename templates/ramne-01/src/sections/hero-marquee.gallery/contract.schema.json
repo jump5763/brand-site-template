@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/hero-marquee.gallery",
+  "title": "Marquee Gallery Hero",
+  "type": "object",
+  "required": ["id", "type", "variant", "content"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "const": "hero-marquee" },
+    "variant": { "const": "gallery" },
+    "content": {
+      "type": "object",
+      "required": ["intro", "items"],
+      "additionalProperties": false,
+      "properties": {
+        "eyebrow": { "type": "string", "minLength": 1 },
+        "intro": { "type": "string", "minLength": 1 },
+        "items": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "required": ["media", "size"],
+            "additionalProperties": false,
+            "properties": {
+              "media": {
+                "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+              },
+              "size": {
+                "enum": ["portrait", "square", "landscape", "panorama"]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

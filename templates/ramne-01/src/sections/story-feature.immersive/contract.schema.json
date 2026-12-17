@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/story-feature.immersive",
+  "title": "Immersive Photo Feature",
+  "type": "object",
+  "required": ["id", "type", "variant", "content"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "const": "story-feature" },
+    "variant": { "const": "immersive" },
+    "content": {
+      "type": "object",
+      "required": ["title", "image", "body", "action"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "image": {
+          "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+        },
+        "video": {
+          "type": "object",
+          "required": ["src"],
+          "additionalProperties": false,
+          "properties": {
+            "src": { "type": "string", "pattern": "^(\\/media\\/|https:\\/\\/)" },
+            "credit": { "type": "string", "minLength": 1 }
+          }
+        },
+        "body": { "type": "string", "minLength": 1 },
+        "action": {
+          "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction"
+        }
+      }
+    }
+  }
+}

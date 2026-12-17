@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/hero-split.default",
+  "title": "Split Poster Hero",
+  "type": "object",
+  "required": ["id", "type", "variant", "content"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "const": "hero-split" },
+    "variant": { "const": "default" },
+    "content": {
+      "type": "object",
+      "required": ["headline", "panelSide", "image"],
+      "additionalProperties": false,
+      "properties": {
+        "headline": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "panelSide": { "enum": ["left", "right"] },
+        "fullScreen": { "type": "boolean" },
+        "image": {
+          "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+        },
+        "posterImage": {
+          "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+        },
+        "posterCaption": { "type": "string", "minLength": 1 },
+        "posterMark": { "type": "string", "minLength": 1 },
+        "cornerLabels": {
+          "type": "array",
+          "maxItems": 2,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "panelBody": { "type": "string", "minLength": 1 },
+        "panelAction": {
+          "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction"
+        },
+        "overlay": {
+          "type": "object",
+          "required": ["intro", "action"],
+          "additionalProperties": false,
+          "properties": {
+            "intro": { "type": "string", "minLength": 1 },
+            "action": {
+              "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction"
+            }
+          }
+        }
+      }
+    }
+  }
+}

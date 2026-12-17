@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "menu-catalog.default",
+  "type": "menu-catalog",
+  "variant": "default",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Filterable Menu Catalog",
+    "description": "Menu page opener with the page h1, an underlined category switcher, and a responsive dish grid. Categories switch in place without moving the grid, keep a brick-red underline and visible keyboard focus, and scroll horizontally on phones. Each dish keeps a square photo, name, description, and aligned price, and links to its own detail page when an action is set.",
+    "useWhen": ["A menu has several categories and should stay on one scannable page"],
+    "avoidWhen": ["The menu is a short fixed set of signature dishes in one band"],
+    "rendering": "client-island"
+  }
+}

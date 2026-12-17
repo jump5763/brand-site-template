@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "faq.default",
+  "type": "faq",
+  "variant": "default",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "FAQ Ledger",
+    "description": "Question-and-answer ledger with hairline rows and plus/minus controls. Only one answer sits open at a time, triggers are keyboard operable, and an answer can carry a link to the relevant page.",
+    "useWhen": ["Visitors need practical answers about reservations, takeaway, allergens, or branch hours"],
+    "avoidWhen": ["Content is narrative rather than a set of discrete questions"],
+    "rendering": "client-island"
+  }
+}

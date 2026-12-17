@@ -1,0 +1,632 @@
+[
+  {
+    "id": "dish-detail.feature",
+    "type": "dish-detail",
+    "variant": "feature",
+    "placement": "page",
+    "title": "Dish Detail",
+    "description": "Full-screen single-dish page: the photograph holds the left half of the screen to the page edge, with a vertical rail of small thumbnails stacked in its top-left corner that swaps the main image, and stays pinned under the header while only the copy column scrolls. The right column carries a left-pointing back-to-menu link above the dish name, the category line, price, menu description, the dish story directly beneath the description, and an Order Online call to action. Stacks to photo-then-copy on phones.",
+    "useWhen": [
+      "One menu item needs its own page with several photos, a description, and a dish story",
+      "A dish page must send guests to online ordering"
+    ],
+    "avoidWhen": [
+      "The page lists many dishes in one grid",
+      "Several branches share one map and directory"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "backAction",
+        "required": true
+      },
+      {
+        "name": "categoryLabel",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "name",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "price",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "priceNote",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "story",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "gallery",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "orderAction",
+        "required": true
+      },
+      {
+        "name": "orderNote",
+        "required": true,
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "id": "editorial-story.centered",
+    "type": "editorial-story",
+    "variant": "centered",
+    "placement": "page",
+    "title": "Centered Origin Story",
+    "description": "Narrow centered narrative: a multi-line headline and a short reading column, set entirely in type with generous white space above and below.",
+    "useWhen": [
+      "A story page needs one calm narrative passage carried by text alone"
+    ],
+    "avoidWhen": [
+      "The narrative needs photographs or a two-column split"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "paragraphs",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "signature",
+        "required": false,
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "id": "faq.default",
+    "type": "faq",
+    "variant": "default",
+    "placement": "page",
+    "title": "FAQ Ledger",
+    "description": "Question-and-answer ledger with hairline rows and plus/minus controls. Only one answer sits open at a time, triggers are keyboard operable, and an answer can carry a link to the relevant page.",
+    "useWhen": [
+      "Visitors need practical answers about reservations, takeaway, allergens, or branch hours"
+    ],
+    "avoidWhen": [
+      "Content is narrative rather than a set of discrete questions"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "intro",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "feature-split.default",
+    "type": "feature-split",
+    "variant": "default",
+    "placement": "page",
+    "title": "Split Craft Feature",
+    "description": "Full-bleed brick-red message panel beside a warm-toned photograph on a straight seam, with a centered headline, short paragraph, and one transition link.",
+    "useWhen": [
+      "A craft, sourcing, or process story needs a bold graphic panel next to a single photograph"
+    ],
+    "avoidWhen": [
+      "The page opener needs a poster print and photographic overlay"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "body",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "image",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "hero-marquee.gallery",
+    "type": "hero-marquee",
+    "variant": "gallery",
+    "placement": "page",
+    "title": "Marquee Gallery Hero",
+    "description": "Centered page opener made of one short statement: a small label above a single sentence, followed by a full-bleed strip of photographs in mixed formats that drifts slowly and continuously to the left and pauses on hover. The strip loops without a seam, so every viewport is filled from the first frame.",
+    "useWhen": [
+      "A page should open with a short statement over a slowly drifting strip of photographs"
+    ],
+    "avoidWhen": [
+      "The opener needs one dominant photograph or a split poster panel with a call to action"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "eyebrow",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "hero-split.default",
+    "type": "hero-split",
+    "variant": "default",
+    "placement": "page",
+    "title": "Split Poster Hero",
+    "description": "Full-bleed page opener with a brick-red poster panel and a cinematic photograph split on a straight vertical seam. The red panel can frame a portrait print with a caption; the photo side carries a short introduction and the page's primary link. Reverses the panel side for a second opener.",
+    "useWhen": [
+      "A page should open with an editorial poster split and a photographic half"
+    ],
+    "avoidWhen": [
+      "The opener is a single centered headline over a full-width image"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "headline",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "panelSide",
+        "required": true
+      },
+      {
+        "name": "fullScreen",
+        "required": false,
+        "type": "boolean"
+      },
+      {
+        "name": "image",
+        "required": true
+      },
+      {
+        "name": "posterImage",
+        "required": false
+      },
+      {
+        "name": "posterCaption",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "posterMark",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "cornerLabels",
+        "required": false,
+        "type": "array"
+      },
+      {
+        "name": "panelBody",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "panelAction",
+        "required": false
+      },
+      {
+        "name": "overlay",
+        "required": false,
+        "type": "object"
+      }
+    ]
+  },
+  {
+    "id": "legal-document.default",
+    "type": "legal-document",
+    "variant": "default",
+    "placement": "page",
+    "title": "Legal Document",
+    "description": "Readable legal page with a page-level heading, an update label, and a narrow column of clause groups separated by hairline rules.",
+    "useWhen": [
+      "The site must publish privacy, terms, or accessibility texts that are linked from the footer"
+    ],
+    "avoidWhen": [
+      "The page is editorial brand storytelling rather than clauses"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "updatedLabel",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "blocks",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "location-directory.full",
+    "type": "location-directory",
+    "variant": "full",
+    "placement": "page",
+    "title": "Location Directory",
+    "description": "Page-opening branch directory with the page h1, region line, and a numbered five-location list carrying full addresses, day-by-day hours, phone numbers, and directions. The adjacent Google Maps frame starts fitted to all branches and follows the selected row, with an address fallback when the embed fails.",
+    "useWhen": [
+      "A page is dedicated to finding every branch of the restaurant"
+    ],
+    "avoidWhen": [
+      "A page only needs a compact branch teaser beside other content"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "regionLabel",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "map",
+        "required": true
+      },
+      {
+        "name": "locations",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "location-preview.split",
+    "type": "location-preview",
+    "variant": "split",
+    "placement": "page",
+    "title": "Location Preview",
+    "description": "Two-column band pairing a numbered location directory with a Google Maps frame. Rows show a concise hours summary, the branch phone number as a tap-to-call link, and a directions link; selecting a row focuses the map on that branch and marks the row with a non-colour label. Falls back to a readable address panel when the map cannot load.",
+    "useWhen": [
+      "A page should preview the branches with one shared map and a concise directory"
+    ],
+    "avoidWhen": [
+      "The directory must carry full day-by-day trading hours"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "initialLocationId",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "map",
+        "required": true
+      },
+      {
+        "name": "locations",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "menu-catalog.default",
+    "type": "menu-catalog",
+    "variant": "default",
+    "placement": "page",
+    "title": "Filterable Menu Catalog",
+    "description": "Menu page opener with the page h1, an underlined category switcher, and a responsive dish grid. Categories switch in place without moving the grid, keep a brick-red underline and visible keyboard focus, and scroll horizontally on phones. Each dish keeps a square photo, name, description, and aligned price, and links to its own detail page when an action is set.",
+    "useWhen": [
+      "A menu has several categories and should stay on one scannable page"
+    ],
+    "avoidWhen": [
+      "The menu is a short fixed set of signature dishes in one band"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "categories",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "photo-spread.contact-sheet",
+    "type": "photo-spread",
+    "variant": "contact-sheet",
+    "placement": "page",
+    "title": "Photo Contact Sheet",
+    "description": "Asymmetric photo spread with deliberate size contrast: a wide kitchen frame, small detail crops, and portrait shots staggered on a twelve-column grid with numbered captions.",
+    "useWhen": [
+      "A page should close with an atmospheric set of restaurant photographs"
+    ],
+    "avoidWhen": [
+      "Images are attached to specific dishes or branches that need their own captions"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "intro",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "reviews.asymmetric",
+    "type": "reviews",
+    "variant": "asymmetric",
+    "placement": "page",
+    "title": "Guest Reviews",
+    "description": "Editorial quotation wall: a narrow heading column on the left and guest quotes on the right, both aligned to the page's shared two-column split with hairline rules and monospaced attributions.",
+    "useWhen": [
+      "A page needs short guest testimonials with visible attribution"
+    ],
+    "avoidWhen": [
+      "The page needs long-form editorial narrative instead of quotes"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "signature-bowls.default",
+    "type": "signature-bowls",
+    "variant": "default",
+    "placement": "page",
+    "title": "Signature Bowls Row",
+    "description": "Editorial dish band: headline and a narrow menu link on one line, then a single row of numbered bowls with square photos, hairline vertical dividers, and aligned prices that reflows to two columns on phones. A bowl links to its detail page when an action is set.",
+    "useWhen": [
+      "A page should present a small fixed set of signature dishes in one scannable band"
+    ],
+    "avoidWhen": [
+      "A menu needs filterable categories or many items per section"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "site-footer.standard",
+    "type": "site-footer",
+    "variant": "standard",
+    "placement": "layout.footer",
+    "title": "Site Footer",
+    "description": "Charcoal closing block with four grouped link columns, an oversized paper-white wordmark that stays fully visible on phones, and a compact legal row.",
+    "useWhen": [
+      "Every page of the restaurant site needs shared navigation, contact, and legal information"
+    ],
+    "avoidWhen": [
+      "A page ends with a full-bleed conversion form that already carries contact details"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "wordmark",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "groups",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "legal",
+        "required": true,
+        "type": "object"
+      },
+      {
+        "name": "attribution",
+        "required": false,
+        "type": "object"
+      }
+    ]
+  },
+  {
+    "id": "site-header.standard",
+    "type": "site-header",
+    "variant": "standard",
+    "placement": "layout.header",
+    "title": "Site Header",
+    "description": "Slim charcoal global header with the restaurant wordmark, primary page links, and a location utility link. Underlines the current page and collapses to a labeled disclosure for all four links on small screens.",
+    "useWhen": [
+      "A multi-page restaurant site needs one persistent global navigation bar"
+    ],
+    "avoidWhen": [
+      "A page needs a local in-page jump list instead of global page links"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "wordmark",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "links",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "utility",
+        "required": true,
+        "type": "object"
+      }
+    ]
+  },
+  {
+    "id": "story-feature.immersive",
+    "type": "story-feature",
+    "variant": "immersive",
+    "placement": "page",
+    "title": "Immersive Photo Feature",
+    "description": "Full-width food photograph, or an optional silent looping background video over that same photograph, with a centered paper-white headline, a short supporting paragraph, and one transition link laid over the upper area so the dish stays visible on phones.",
+    "useWhen": [
+      "A page needs a photo-led narrative interlude between content bands"
+    ],
+    "avoidWhen": [
+      "The message needs a side-by-side text and image split"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "image",
+        "required": true
+      },
+      {
+        "name": "video",
+        "required": false,
+        "type": "object"
+      },
+      {
+        "name": "body",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      }
+    ]
+  }
+]

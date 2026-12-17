@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/site-header.standard",
+  "title": "Site Header",
+  "type": "object",
+  "required": ["id", "type", "variant", "content"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "const": "site-header" },
+    "variant": { "const": "standard" },
+    "content": {
+      "type": "object",
+      "required": ["wordmark", "links", "utility"],
+      "additionalProperties": false,
+      "properties": {
+        "wordmark": { "type": "string", "minLength": 1 },
+        "links": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["label", "target"],
+            "additionalProperties": false,
+            "properties": {
+              "label": { "type": "string", "minLength": 1 },
+              "target": {
+                "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget"
+              }
+            }
+          }
+        },
+        "utility": {
+          "type": "object",
+          "required": ["label", "target"],
+          "additionalProperties": false,
+          "properties": {
+            "label": { "type": "string", "minLength": 1 },
+            "target": {
+              "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget"
+            }
+          }
+        }
+      }
+    }
+  }
+}

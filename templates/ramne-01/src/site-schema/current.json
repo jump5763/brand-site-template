@@ -1,0 +1,2813 @@
+{
+  "siteId": "yokocho-ramen",
+  "siteUrl": "https://www.yokochoramen.com",
+  "theme": {
+    "fonts": {
+      "heading": "Roboto Mono",
+      "typography": "Inter"
+    },
+    "colors": {
+      "background": "#F2F1EF",
+      "foreground": "#1A1A1A",
+      "card": "#F2F1EF",
+      "cardForeground": "#1A1A1A",
+      "popover": "#F2F1EF",
+      "popoverForeground": "#1A1A1A",
+      "primary": "#A12E1B",
+      "primaryForeground": "#F2F1EF",
+      "secondary": "#E8DAC7",
+      "secondaryForeground": "#1A1A1A",
+      "muted": "#E8DAC7",
+      "mutedForeground": "#5F5751",
+      "accent": "#E8DAC7",
+      "accentForeground": "#1A1A1A",
+      "destructive": "#A12E1B",
+      "destructiveForeground": "#F2F1EF",
+      "border": "#D2CDCA",
+      "input": "#D2CDCA",
+      "ring": "#A12E1B"
+    }
+  },
+  "layout": {
+    "header": {
+      "id": "site-header",
+      "type": "site-header",
+      "variant": "standard",
+      "content": {
+        "wordmark": "Yokocho Ramen",
+        "links": [
+          {
+            "label": "Home",
+            "target": { "kind": "page", "pageId": "home" }
+          },
+          {
+            "label": "Menu",
+            "target": { "kind": "page", "pageId": "menu" }
+          },
+          {
+            "label": "Our Story",
+            "target": { "kind": "page", "pageId": "our-story" }
+          },
+          {
+            "label": "Locations",
+            "target": { "kind": "page", "pageId": "locations" }
+          }
+        ],
+        "utility": {
+          "label": "Order Online",
+          "target": {
+            "kind": "external",
+            "href": "https://order.yokochoramen.com"
+          }
+        }
+      }
+    },
+    "footer": {
+      "id": "site-footer",
+      "type": "site-footer",
+      "variant": "standard",
+      "content": {
+        "wordmark": "Yokocho Ramen",
+        "groups": [
+          {
+            "heading": "Navigation",
+            "side": "left",
+            "links": [
+              {
+                "label": "Home",
+                "target": { "kind": "page", "pageId": "home" }
+              },
+              {
+                "label": "Menu",
+                "target": { "kind": "page", "pageId": "menu" }
+              },
+              {
+                "label": "Our Story",
+                "target": { "kind": "page", "pageId": "our-story" }
+              },
+              {
+                "label": "Locations",
+                "target": { "kind": "page", "pageId": "locations" }
+              },
+              {
+                "label": "FAQ",
+                "target": { "kind": "page", "pageId": "faq" }
+              }
+            ]
+          },
+          {
+            "heading": "Follow Us",
+            "side": "left",
+            "links": [
+              {
+                "label": "Instagram",
+                "target": {
+                  "kind": "external",
+                  "href": "https://www.instagram.com/yokochoramen"
+                }
+              },
+              {
+                "label": "TikTok",
+                "target": {
+                  "kind": "external",
+                  "href": "https://www.tiktok.com/@yokochoramen"
+                }
+              }
+            ]
+          },
+          {
+            "heading": "Visit Us",
+            "side": "right",
+            "links": [
+              {
+                "label": "Pearl District flagship",
+                "target": {
+                  "kind": "page",
+                  "pageId": "locations",
+                  "fragment": "locations-directory"
+                }
+              },
+              {
+                "label": "All five locations",
+                "target": { "kind": "page", "pageId": "locations" }
+              },
+              {
+                "label": "Hours and directions",
+                "target": { "kind": "page", "pageId": "locations" }
+              }
+            ]
+          },
+          {
+            "heading": "Contact",
+            "side": "right",
+            "lines": ["(503) 555-0142", "hello@yokochoramen.com"]
+          }
+        ],
+        "legal": {
+          "copyright": "© 2026 Yokocho Ramen",
+          "links": [
+            {
+              "label": "Privacy Policy",
+              "target": { "kind": "page", "pageId": "privacy" }
+            },
+            {
+              "label": "Terms of Service",
+              "target": { "kind": "page", "pageId": "terms" }
+            }
+          ]
+        },
+        "attribution": {
+          "label": "Powered by Connexup",
+          "target": {
+            "kind": "external",
+            "href": "https://www.connexup.ai/"
+          }
+        }
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "metadata": {
+        "canonicalPath": "/",
+        "title": "Yokocho Ramen — Slow broth, fast hands in Portland, Oregon",
+        "description": "Five ramen counters across Portland, built around an eighteen-hour broth, a fourteen-seat counter, and a kitchen you can watch. Find a seat, a bowl, and a location near you.",
+        "robots": { "index": true, "follow": true },
+        "structuredData": {
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Restaurant",
+              "@id": "https://www.yokochoramen.com/#restaurant",
+              "name": "Yokocho Ramen",
+              "servesCuisine": ["Japanese", "Ramen"],
+              "priceRange": "$$",
+              "url": "https://www.yokochoramen.com/",
+              "telephone": "+1-503-555-0142",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "1214 NW Glisan St",
+                "addressLocality": "Portland",
+                "addressRegion": "OR",
+                "postalCode": "97209",
+                "addressCountry": "US"
+              },
+              "sameAs": ["https://www.instagram.com/yokochoramen"]
+            },
+            {
+              "@type": "Restaurant",
+              "name": "Yokocho Ramen — Pearl District",
+              "branchOf": { "@id": "https://www.yokochoramen.com/#restaurant" },
+              "url": "https://www.yokochoramen.com/locations",
+              "telephone": "+1-503-555-0142",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "1214 NW Glisan St",
+                "addressLocality": "Portland",
+                "addressRegion": "OR",
+                "postalCode": "97209",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "Restaurant",
+              "name": "Yokocho Ramen — Division",
+              "branchOf": { "@id": "https://www.yokochoramen.com/#restaurant" },
+              "url": "https://www.yokochoramen.com/locations",
+              "telephone": "+1-503-555-0168",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "3320 SE Division St",
+                "addressLocality": "Portland",
+                "addressRegion": "OR",
+                "postalCode": "97202",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "Restaurant",
+              "name": "Yokocho Ramen — Alberta",
+              "branchOf": { "@id": "https://www.yokochoramen.com/#restaurant" },
+              "url": "https://www.yokochoramen.com/locations",
+              "telephone": "+1-503-555-0175",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "1428 NE Alberta St",
+                "addressLocality": "Portland",
+                "addressRegion": "OR",
+                "postalCode": "97211",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "Restaurant",
+              "name": "Yokocho Ramen — Hawthorne",
+              "branchOf": { "@id": "https://www.yokochoramen.com/#restaurant" },
+              "url": "https://www.yokochoramen.com/locations",
+              "telephone": "+1-503-555-0181",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "4212 SE Hawthorne Blvd",
+                "addressLocality": "Portland",
+                "addressRegion": "OR",
+                "postalCode": "97215",
+                "addressCountry": "US"
+              }
+            },
+            {
+              "@type": "Restaurant",
+              "name": "Yokocho Ramen — St. Johns",
+              "branchOf": { "@id": "https://www.yokochoramen.com/#restaurant" },
+              "url": "https://www.yokochoramen.com/locations",
+              "telephone": "+1-503-555-0194",
+              "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "8412 N Lombard St",
+                "addressLocality": "Portland",
+                "addressRegion": "OR",
+                "postalCode": "97203",
+                "addressCountry": "US"
+              }
+            }
+          ]
+        }
+      },
+      "sections": [
+        {
+          "id": "home-hero",
+          "type": "hero-split",
+          "variant": "default",
+          "content": {
+            "headline": ["A BOWL OF", "COMFORT"],
+            "panelSide": "left",
+            "fullScreen": true,
+            "image": {
+              "kind": "image",
+              "path": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=80",
+              "alt": "Cooks working behind a dark wooden ramen counter",
+              "width": 1800,
+              "height": 1200
+            },
+            "posterImage": {
+              "kind": "image",
+              "path": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=80",
+              "alt": "A tonkotsu ramen bowl with chashu, nori, and a soft egg",
+              "width": 900,
+              "height": 1125
+            },
+            "posterCaption": "Yokocho Ramen / Portland, OR",
+            "posterMark": "Tonkotsu · 18-hour broth",
+            "cornerLabels": ["PORTLAND", "ALLEY"],
+            "overlay": {
+              "intro": "Yokocho means alley. We built ours around a fourteen-seat counter, a broth that simmers for eighteen hours, and a kitchen you can watch from every stool.",
+              "action": {
+                "label": "Order Online",
+                "target": { "kind": "page", "pageId": "menu" }
+              }
+            }
+          }
+        },
+        {
+          "id": "home-signature",
+          "type": "signature-bowls",
+          "variant": "default",
+          "content": {
+            "title": ["CHEF'S", "SIGNATURE", "BOWLS"],
+            "intro": "Five bowls we are known for, ladled to order at every counter. Prices include tax; noodle refills are two dollars.",
+            "action": {
+              "label": "View full menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "items": [
+              {
+                "number": "01",
+                "name": "Tonkotsu Original",
+                "description": "Pork bone broth simmered eighteen hours, thin Hakata noodles, chashu, ajitama, black garlic oil.",
+                "price": "$17",
+                "image": {
+                  "kind": "image",
+                  "path": "/media/f2eb09c3-cb0d-4388-8005-4f88372f846c-exec-ab2f6e5b-deaf-4546-bb4a-68f415d9b604.png",
+                  "alt": "Tonkotsu ramen with pork slices and scallions",
+                  "width": 900,
+                  "height": 900
+                },
+                "action": {
+                  "label": "Tonkotsu Original details",
+                  "target": { "kind": "page", "pageId": "menu-tonkotsu-original" }
+                }
+              },
+              {
+                "number": "02",
+                "name": "Shoyu",
+                "description": "Clear chicken and dashi broth, soy tare, wavy noodles, bamboo, nori, scallion.",
+                "price": "$16",
+                "image": {
+                  "kind": "image",
+                  "path": "/media/407b884b-debf-4715-809e-a1085e81a70a-exec-4f89d8fd-c5ac-4b60-890f-45ca773f8f33.png",
+                  "alt": "Shoyu ramen bowl with nori and bamboo shoots",
+                  "width": 900,
+                  "height": 900
+                },
+                "action": {
+                  "label": "Shoyu details",
+                  "target": { "kind": "page", "pageId": "menu-shoyu" }
+                }
+              },
+              {
+                "number": "03",
+                "name": "Tsukemen",
+                "description": "Thick noodles served cold for dipping in a concentrated pork and sardine broth.",
+                "price": "$19",
+                "image": {
+                  "kind": "image",
+                  "path": "/media/31e26185-d35a-4885-99d2-e3dce76a3cbc-exec-24f7f455-3de2-4fa9-8ead-a4d7757c1dbb.png",
+                  "alt": "Dipping noodles beside a small bowl of concentrated broth",
+                  "width": 900,
+                  "height": 900
+                },
+                "action": {
+                  "label": "Tsukemen details",
+                  "target": { "kind": "page", "pageId": "menu-tsukemen" }
+                }
+              },
+              {
+                "number": "04",
+                "name": "Miso Butter Corn",
+                "description": "Red miso, Sapporo-style noodles, sweet corn, cultured butter, ground pork.",
+                "price": "$18",
+                "image": {
+                  "kind": "image",
+                  "path": "/media/63e29846-0f3e-43ae-b332-eac97aafeba1-exec-b8f27987-d030-46b9-8675-57e0df526081.png",
+                  "alt": "Miso ramen topped with sweet corn and butter",
+                  "width": 900,
+                  "height": 900
+                },
+                "action": {
+                  "label": "Miso Butter Corn details",
+                  "target": { "kind": "page", "pageId": "menu-miso-butter-corn" }
+                }
+              },
+              {
+                "number": "05",
+                "name": "Spicy Tantan",
+                "description": "Sesame and chili broth, minced pork, bok choy, toasted peanuts, house chili oil.",
+                "price": "$18",
+                "image": {
+                  "kind": "image",
+                  "path": "/media/7092e904-cbb9-47a5-9d52-d92a2e6bd044-exec-641388f1-9424-4a39-a593-b942328d9996.png",
+                  "alt": "Spicy tantan ramen with chili oil and greens",
+                  "width": 900,
+                  "height": 900
+                },
+                "action": {
+                  "label": "Spicy Tantan details",
+                  "target": { "kind": "page", "pageId": "menu-spicy-tantan" }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "home-broth",
+          "type": "story-feature",
+          "variant": "immersive",
+          "content": {
+            "title": ["THE ART OF A", "PERFECT BROTH"],
+            "image": {
+              "kind": "image",
+              "path": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1800&q=80",
+              "alt": "Dark bowl of broth with noodles lifted by chopsticks",
+              "width": 1800,
+              "height": 1200
+            },
+            "body": "Bones, water, and time. We skim the pot by hand, keep the simmer below a whisper, and taste it every hour until the broth turns opaque and sweet. Nothing is rushed, and nothing is left overnight.",
+            "action": {
+              "label": "Read our story",
+              "target": { "kind": "page", "pageId": "our-story" }
+            }
+          }
+        },
+        {
+          "id": "home-locations",
+          "type": "location-preview",
+          "variant": "split",
+          "content": {
+            "title": ["FIND YOUR", "RAMEN DEN"],
+            "intro": "Five small rooms across Portland, each with its own counter, its own regulars, and the same broth. Choose a branch to see where it sits.",
+            "action": {
+              "label": "View all locations",
+              "target": { "kind": "page", "pageId": "locations" }
+            },
+            "initialLocationId": "pearl",
+            "map": {
+              "label": "Map / selected location",
+              "title": "Map of the five Yokocho Ramen branches in Portland",
+              "allLocationsQuery": "Yokocho Ramen, Portland, Oregon",
+              "allLocationsSummary": "Five counters across Portland, Oregon."
+            },
+            "locations": [
+              {
+                "id": "pearl",
+                "number": "01",
+                "name": "Pearl District",
+                "neighborhood": "13th & Glisan",
+                "flagship": true,
+                "addressLines": ["1214 NW Glisan St", "Portland, OR 97209"],
+                "hoursSummary": "Mon–Thu 11:30–22:00 · Fri–Sat 11:30–23:30 · Sun 11:30–21:00",
+                "hoursByDay": [
+                  { "day": "Monday", "hours": "11:30–22:00" },
+                  { "day": "Tuesday", "hours": "11:30–22:00" },
+                  { "day": "Wednesday", "hours": "11:30–22:00" },
+                  { "day": "Thursday", "hours": "11:30–22:00" },
+                  { "day": "Friday", "hours": "11:30–23:30" },
+                  { "day": "Saturday", "hours": "11:30–23:30" },
+                  { "day": "Sunday", "hours": "11:30–21:00" }
+                ],
+                "phone": "(503) 555-0142",
+                "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=1214+NW+Glisan+St%2C+Portland%2C+OR+97209",
+                "mapQuery": "1214 NW Glisan St, Portland, OR 97209"
+              },
+              {
+                "id": "division",
+                "number": "02",
+                "name": "Division",
+                "neighborhood": "33rd & Division",
+                "addressLines": ["3320 SE Division St", "Portland, OR 97202"],
+                "hoursSummary": "Mon–Thu 11:30–21:30 · Fri–Sat 11:30–23:00 · Sun 11:30–20:30",
+                "hoursByDay": [
+                  { "day": "Monday", "hours": "11:30–21:30" },
+                  { "day": "Tuesday", "hours": "11:30–21:30" },
+                  { "day": "Wednesday", "hours": "11:30–21:30" },
+                  { "day": "Thursday", "hours": "11:30–21:30" },
+                  { "day": "Friday", "hours": "11:30–23:00" },
+                  { "day": "Saturday", "hours": "11:30–23:00" },
+                  { "day": "Sunday", "hours": "11:30–20:30" }
+                ],
+                "phone": "(503) 555-0168",
+                "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=3320+SE+Division+St%2C+Portland%2C+OR+97202",
+                "mapQuery": "3320 SE Division St, Portland, OR 97202"
+              },
+              {
+                "id": "alberta",
+                "number": "03",
+                "name": "Alberta",
+                "neighborhood": "14th & Alberta",
+                "addressLines": ["1428 NE Alberta St", "Portland, OR 97211"],
+                "hoursSummary": "Mon–Wed 12:00–21:00 · Thu–Sat 12:00–22:30 · Sun 12:00–20:00",
+                "hoursByDay": [
+                  { "day": "Monday", "hours": "12:00–21:00" },
+                  { "day": "Tuesday", "hours": "12:00–21:00" },
+                  { "day": "Wednesday", "hours": "12:00–21:00" },
+                  { "day": "Thursday", "hours": "12:00–22:30" },
+                  { "day": "Friday", "hours": "12:00–22:30" },
+                  { "day": "Saturday", "hours": "12:00–22:30" },
+                  { "day": "Sunday", "hours": "12:00–20:00" }
+                ],
+                "phone": "(503) 555-0175",
+                "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=1428+NE+Alberta+St%2C+Portland%2C+OR+97211",
+                "mapQuery": "1428 NE Alberta St, Portland, OR 97211"
+              },
+              {
+                "id": "hawthorne",
+                "number": "04",
+                "name": "Hawthorne",
+                "neighborhood": "42nd & Hawthorne",
+                "addressLines": ["4212 SE Hawthorne Blvd", "Portland, OR 97215"],
+                "hoursSummary": "Mon–Thu 11:30–22:00 · Fri–Sat 11:30–23:00 · Sun 11:30–21:00",
+                "hoursByDay": [
+                  { "day": "Monday", "hours": "11:30–22:00" },
+                  { "day": "Tuesday", "hours": "11:30–22:00" },
+                  { "day": "Wednesday", "hours": "11:30–22:00" },
+                  { "day": "Thursday", "hours": "11:30–22:00" },
+                  { "day": "Friday", "hours": "11:30–23:00" },
+                  { "day": "Saturday", "hours": "11:30–23:00" },
+                  { "day": "Sunday", "hours": "11:30–21:00" }
+                ],
+                "phone": "(503) 555-0181",
+                "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=4212+SE+Hawthorne+Blvd%2C+Portland%2C+OR+97215",
+                "mapQuery": "4212 SE Hawthorne Blvd, Portland, OR 97215"
+              },
+              {
+                "id": "st-johns",
+                "number": "05",
+                "name": "St. Johns",
+                "neighborhood": "Lombard & Jersey",
+                "addressLines": ["8412 N Lombard St", "Portland, OR 97203"],
+                "hoursSummary": "Mon closed · Tue–Thu 12:00–21:00 · Fri–Sat 12:00–22:00 · Sun 12:00–20:00",
+                "hoursByDay": [
+                  { "day": "Monday", "hours": "Closed" },
+                  { "day": "Tuesday", "hours": "12:00–21:00" },
+                  { "day": "Wednesday", "hours": "12:00–21:00" },
+                  { "day": "Thursday", "hours": "12:00–21:00" },
+                  { "day": "Friday", "hours": "12:00–22:00" },
+                  { "day": "Saturday", "hours": "12:00–22:00" },
+                  { "day": "Sunday", "hours": "12:00–20:00" }
+                ],
+                "phone": "(503) 555-0194",
+                "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=8412+N+Lombard+St%2C+Portland%2C+OR+97203",
+                "mapQuery": "8412 N Lombard St, Portland, OR 97203"
+              }
+            ]
+          }
+        },
+        {
+          "id": "home-faq",
+          "type": "faq",
+          "variant": "default",
+          "content": {
+            "title": ["GOOD TO", "KNOW"],
+            "intro": "Counter service, no tickets, no queue app. Here is how a visit usually works.",
+            "items": [
+              {
+                "question": "Do you take reservations?",
+                "answer": "All five counters are walk-in only. Parties of six or more can call the Pearl District flagship two days ahead and we will hold the back counter for one sitting.",
+                "action": {
+                  "label": "See the flagship",
+                  "target": { "kind": "page", "pageId": "locations" }
+                }
+              },
+              {
+                "question": "Is there a vegetarian or vegan bowl?",
+                "answer": "Yes. The Veggie Shiitake bowl is built on a shiitake and kombu broth with oat milk and is vegan as served. Ask for no egg on any bowl and we will leave it out.",
+                "action": {
+                  "label": "View the menu",
+                  "target": { "kind": "page", "pageId": "menu" }
+                }
+              },
+              {
+                "question": "How do you handle allergens?",
+                "answer": "Every broth contains wheat and soy, and our noodles contain wheat. Gluten-free noodles are available for three dollars more but are cooked in the same water. Please tell the counter about nuts, shellfish, or egg allergies before you order."
+              },
+              {
+                "question": "Can I order takeaway?",
+                "answer": "Yes. Call your branch and we will pack the noodles, broth, and toppings separately so nothing steams on the way home. Last takeaway orders are thirty minutes before closing."
+              },
+              {
+                "question": "Are opening hours the same everywhere?",
+                "answer": "No. The Pearl District runs late on Fridays and Saturdays, Alberta opens at noon, and St. Johns is closed on Mondays. Each branch lists its own daily hours on the locations page.",
+                "action": {
+                  "label": "Check branch hours",
+                  "target": { "kind": "page", "pageId": "locations" }
+                }
+              },
+              {
+                "question": "How long is the wait?",
+                "answer": "We do not run a virtual queue. Weeknights are usually a ten to fifteen minute wait; Friday and Saturday between six and eight the line can reach forty minutes. The counter turns quickly, and we pour tea while you wait."
+              }
+            ]
+          }
+        },
+        {
+          "id": "home-reviews",
+          "type": "reviews",
+          "variant": "asymmetric",
+          "content": {
+            "title": ["WHAT OUR", "GUESTS SAY"],
+            "intro": "Six notes from the counter book, reprinted as written. The bowl, the room, and the people who keep coming back.",
+            "items": [
+              {
+                "attribution": "Naomi T. · Pearl District",
+                "quote": "I came for the tonkotsu and stayed for the room. Fourteen seats, one pot, and a cook who tells you exactly what is in the bowl."
+              },
+              {
+                "attribution": "Andre W. · Division",
+                "quote": "The tsukemen is the move. Cold noodles, hot dip, and a bowl of broth at the end that tastes like it took all day. Because it did."
+              },
+              {
+                "attribution": "Mika S. · Alberta",
+                "quote": "The veggie bowl is not an apology. It is the reason I walk here on Thursdays. My partner gets the spicy tantan and we split the gyoza."
+              },
+              {
+                "attribution": "Dan R. · Hawthorne",
+                "quote": "Fast, warm, and completely unpretentious. I have eaten here alone with a book at least twenty times and never felt rushed."
+              },
+              {
+                "attribution": "Priya N. · St. Johns",
+                "quote": "We came in with two kids on a rainy Tuesday and the counter made room without a word. The shoyu is clean, the eggs are perfect, and nobody hurried us out."
+              },
+              {
+                "attribution": "Elliot B. · Pearl District",
+                "quote": "I have ordered the same bowl every other week for four years. It has never once been different, and that is the highest compliment I can give a kitchen."
+              }
+            ]
+          }
+        },
+        {
+          "id": "home-photos",
+          "type": "photo-spread",
+          "variant": "contact-sheet",
+          "content": {
+            "title": ["TAKE A LOOK,", "FEEL THAT TASTE"],
+            "intro": "A contact sheet from a week at the counters: the pass, the pot, the last bowl of the night.",
+            "items": [
+              {
+                "number": "01",
+                "size": "wide",
+                "caption": "The pass, Friday service",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1500&q=80",
+                  "alt": "Warmly lit restaurant pass with plates waiting to be served",
+                  "width": 1500,
+                  "height": 1125
+                }
+              },
+              {
+                "number": "02",
+                "size": "small",
+                "caption": "Chopsticks, folded",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=80",
+                  "alt": "Chopsticks resting on a folded paper sleeve",
+                  "width": 900,
+                  "height": 900
+                }
+              },
+              {
+                "number": "03",
+                "size": "portrait",
+                "caption": "Counter stools, 6pm",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80",
+                  "alt": "Empty wooden counter stools before the evening rush",
+                  "width": 1000,
+                  "height": 1500
+                }
+              },
+              {
+                "number": "04",
+                "size": "close",
+                "caption": "Noodles, just lifted",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1100&q=80",
+                  "alt": "Close view of noodles lifted from a bowl of broth",
+                  "width": 1100,
+                  "height": 1375
+                }
+              },
+              {
+                "number": "05",
+                "size": "small",
+                "caption": "The pot, before service",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=80",
+                  "alt": "Cook skimming a large pot of broth on a kitchen range",
+                  "width": 900,
+                  "height": 900
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu",
+      "path": "/menu",
+      "metadata": {
+        "canonicalPath": "/menu",
+        "title": "Menu — Yokocho Ramen",
+        "description": "Ramen, sides, drinks, and desserts served at all five Yokocho counters: tonkotsu, shoyu, tsukemen, miso butter corn, tantan, gyoza, karaage, and black sesame soft serve.",
+        "robots": { "index": true, "follow": true },
+        "structuredData": {
+          "@context": "https://schema.org",
+          "@type": "Menu",
+          "name": "Yokocho Ramen Menu",
+          "url": "https://www.yokochoramen.com/menu",
+          "hasMenuSection": [
+            { "@type": "MenuSection", "name": "Ramen" },
+            { "@type": "MenuSection", "name": "Sides" },
+            { "@type": "MenuSection", "name": "Drinks" },
+            { "@type": "MenuSection", "name": "Desserts" }
+          ]
+        }
+      },
+      "sections": [
+        {
+          "id": "menu-catalog",
+          "type": "menu-catalog",
+          "variant": "default",
+          "content": {
+            "title": ["OUR CULINARY", "CRAFT"],
+            "intro": "Four sections, one kitchen. Noodles are cut every morning, broth is built from bones and kelp, and the toppings are made in-house. Prices include tax.",
+            "categories": [
+              {
+                "id": "ramen",
+                "label": "Ramen",
+                "items": [
+                  {
+                    "name": "Tonkotsu Original",
+                    "description": "Pork bone broth simmered eighteen hours, thin Hakata noodles, chashu, ajitama, black garlic oil.",
+                    "price": "$17",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1557872943-16a5ac26437e?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Tonkotsu ramen with pork slices and scallions",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Tonkotsu Original details",
+                      "target": { "kind": "page", "pageId": "menu-tonkotsu-original" }
+                    }
+                  },
+                  {
+                    "name": "Shoyu",
+                    "description": "Clear chicken and dashi broth, soy tare, wavy noodles, bamboo, nori, scallion.",
+                    "price": "$16",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1591814468924-caf88d1232e1?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Shoyu ramen bowl with nori and bamboo shoots",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Shoyu details",
+                      "target": { "kind": "page", "pageId": "menu-shoyu" }
+                    }
+                  },
+                  {
+                    "name": "Tsukemen",
+                    "description": "Thick noodles served cold for dipping in a concentrated pork and sardine broth.",
+                    "price": "$19",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1617093727343-374698b1b08d?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Dipping noodles beside a small bowl of concentrated broth",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Tsukemen details",
+                      "target": { "kind": "page", "pageId": "menu-tsukemen" }
+                    }
+                  },
+                  {
+                    "name": "Miso Butter Corn",
+                    "description": "Red miso, Sapporo-style noodles, sweet corn, cultured butter, ground pork.",
+                    "price": "$18",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1623341214825-9f4f963727da?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Miso ramen topped with sweet corn and butter",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Miso Butter Corn details",
+                      "target": { "kind": "page", "pageId": "menu-miso-butter-corn" }
+                    }
+                  },
+                  {
+                    "name": "Spicy Tantan",
+                    "description": "Sesame and chili broth, minced pork, bok choy, toasted peanuts, house chili oil.",
+                    "price": "$18",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Spicy tantan ramen with chili oil and greens",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Spicy Tantan details",
+                      "target": { "kind": "page", "pageId": "menu-spicy-tantan" }
+                    }
+                  },
+                  {
+                    "name": "Shio Yuzu",
+                    "description": "Salt tare, yuzu peel, chicken chashu, mitsuba, thin noodles.",
+                    "price": "$17",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Light shio ramen with citrus peel and herbs",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Shio Yuzu details",
+                      "target": { "kind": "page", "pageId": "menu-shio-yuzu" }
+                    }
+                  },
+                  {
+                    "name": "Veggie Shiitake",
+                    "description": "Shiitake and kombu broth, oat milk, mushroom confit, charred cabbage, chili thread. Vegan as served.",
+                    "price": "$17",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Vegetable noodle bowl with mushrooms and greens",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Veggie Shiitake details",
+                      "target": { "kind": "page", "pageId": "menu-veggie-shiitake" }
+                    }
+                  },
+                  {
+                    "name": "Tori Paitan",
+                    "description": "Creamy chicken broth, breast chashu, soft egg, fried shallot, black pepper.",
+                    "price": "$18",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Pale creamy chicken ramen with soft egg",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Tori Paitan details",
+                      "target": { "kind": "page", "pageId": "menu-tori-paitan" }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "sides",
+                "label": "Sides",
+                "items": [
+                  {
+                    "name": "Gyoza, five pieces",
+                    "description": "Pork and cabbage, crisp lattice, black vinegar and chili oil.",
+                    "price": "$9",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Pan-fried gyoza with crisp lattice on a plate",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Gyoza details",
+                      "target": { "kind": "page", "pageId": "menu-gyoza" }
+                    }
+                  },
+                  {
+                    "name": "Karaage",
+                    "description": "Sake-marinated chicken thigh, rice-flour crust, yuzu mayo, shaved cabbage.",
+                    "price": "$11",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Japanese fried chicken pieces with a wedge of lemon",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Karaage details",
+                      "target": { "kind": "page", "pageId": "menu-karaage" }
+                    }
+                  },
+                  {
+                    "name": "Chashu Rice Bowl",
+                    "description": "Torched pork belly, tare, scallion, soft egg, pickled ginger.",
+                    "price": "$12",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Rice bowl topped with sliced pork and a soft egg",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Chashu Rice Bowl details",
+                      "target": { "kind": "page", "pageId": "menu-chashu-rice-bowl" }
+                    }
+                  },
+                  {
+                    "name": "Cucumber Sunomono",
+                    "description": "Rice vinegar, sesame, chili thread, sea salt.",
+                    "price": "$7",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Small bowl of sliced cucumber salad with sesame",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Cucumber Sunomono details",
+                      "target": { "kind": "page", "pageId": "menu-cucumber-sunomono" }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "drinks",
+                "label": "Drinks",
+                "items": [
+                  {
+                    "name": "Ramune",
+                    "description": "Original or strawberry, marble-sealed glass bottle.",
+                    "price": "$5",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Chilled glass bottle of ramune soda",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Ramune details",
+                      "target": { "kind": "page", "pageId": "menu-ramune" }
+                    }
+                  },
+                  {
+                    "name": "Yuzu Highball",
+                    "description": "Shochu, yuzu, soda, over a single block of ice.",
+                    "price": "$9",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Two chilled highball cocktails on a bar top",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Yuzu Highball details",
+                      "target": { "kind": "page", "pageId": "menu-yuzu-highball" }
+                    }
+                  },
+                  {
+                    "name": "Cold Green Tea",
+                    "description": "Sencha, brewed strong and served over ice.",
+                    "price": "$4",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Glass of iced green tea",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Cold Green Tea details",
+                      "target": { "kind": "page", "pageId": "menu-cold-green-tea" }
+                    }
+                  },
+                  {
+                    "name": "Sapporo Draft",
+                    "description": "Twenty ounces, poured cold. Ask about the seasonal tap.",
+                    "price": "$8",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Cold glass of draft beer on a wooden bar",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Sapporo Draft details",
+                      "target": { "kind": "page", "pageId": "menu-sapporo-draft" }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "desserts",
+                "label": "Desserts",
+                "items": [
+                  {
+                    "name": "Black Sesame Soft Serve",
+                    "description": "Roasted sesame, kinako dust, one salted cracker.",
+                    "price": "$7",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Cone of dark soft serve ice cream",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Black Sesame Soft Serve details",
+                      "target": { "kind": "page", "pageId": "menu-black-sesame-soft-serve" }
+                    }
+                  },
+                  {
+                    "name": "Mochi Trio",
+                    "description": "Matcha, black sesame, and strawberry, made each morning.",
+                    "price": "$8",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Three pieces of mochi on a small plate",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Mochi Trio details",
+                      "target": { "kind": "page", "pageId": "menu-mochi-trio" }
+                    }
+                  },
+                  {
+                    "name": "Matcha Basque Cheesecake",
+                    "description": "Burnt top, soft centre, ceremonial-grade matcha.",
+                    "price": "$9",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=80",
+                      "alt": "Slice of burnt-top cheesecake on a plate",
+                      "width": 900,
+                      "height": 900
+                    },
+                    "action": {
+                      "label": "Matcha Basque Cheesecake details",
+                      "target": { "kind": "page", "pageId": "menu-matcha-basque-cheesecake" }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-tonkotsu-original",
+      "path": "/menu/tonkotsu-original",
+      "metadata": {
+        "canonicalPath": "/menu/tonkotsu-original",
+        "title": "Tonkotsu Original — Yokocho Ramen",
+        "description": "The Tonkotsu Original at Yokocho Ramen: eighteen-hour pork bone broth, thin Hakata noodles, chashu, ajitama and black garlic oil. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Ramen",
+            "name": "Tonkotsu Original",
+            "price": "$17",
+            "priceNote": "Includes tax.",
+            "description": "Pork bone broth simmered eighteen hours, thin Hakata noodles, chashu, ajitama, black garlic oil.",
+            "story": [
+              "Trotter, femur and neck bones go into the pot before we open and stay there for eighteen hours. We skim by hand, keep the simmer below a whisper, and stop when the broth turns the colour of cream and coats the back of a spoon.",
+              "Thin Hakata noodles are cut each morning and cooked for thirty seconds to order. Chashu is rolled, braised in tare and torched at the pass, the ajitama marinates overnight, and the black garlic oil goes on last so the bowl darkens as you eat it."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1557872943-16a5ac26437e?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Tonkotsu ramen with pork slices and scallions",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Dark bowl of broth with noodles lifted by chopsticks",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Cook skimming a large pot of broth on a kitchen range",
+                "width": 1000,
+                "height": 1000
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Noodles and broth travel separately so the bowl holds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-shoyu",
+      "path": "/menu/shoyu",
+      "metadata": {
+        "canonicalPath": "/menu/shoyu",
+        "title": "Shoyu — Yokocho Ramen",
+        "description": "Shoyu at Yokocho Ramen: clear chicken and dashi broth, a three-month soy tare, wavy noodles, bamboo, nori and scallion. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Ramen",
+            "name": "Shoyu",
+            "price": "$16",
+            "priceNote": "Includes tax.",
+            "description": "Clear chicken and dashi broth, soy tare, wavy noodles, bamboo, nori, scallion.",
+            "story": [
+              "Shoyu is the bowl we judge a kitchen by. Chicken and dashi are drawn slowly, then seasoned with a soy tare we age for three months in the cool room: it brings colour and salt without covering the broth.",
+              "Wavy noodles are cooked a shade firmer than the rest of the menu, then dressed with bamboo, nori and a fistful of scallion. Nothing in the bowl is there to decorate; each piece is doing work."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1591814468924-caf88d1232e1?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Shoyu ramen bowl with nori and bamboo shoots",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1100&q=80",
+                "alt": "Close view of noodles lifted from a bowl of broth",
+                "width": 1100,
+                "height": 1375
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Dark bowl of broth with noodles lifted by chopsticks",
+                "width": 1200,
+                "height": 800
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Noodles and broth travel separately so the bowl holds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-tsukemen",
+      "path": "/menu/tsukemen",
+      "metadata": {
+        "canonicalPath": "/menu/tsukemen",
+        "title": "Tsukemen — Yokocho Ramen",
+        "description": "Tsukemen at Yokocho Ramen: cold thick noodles with a reduced pork and sardine dipping broth, finished with soup wari. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Ramen",
+            "name": "Tsukemen",
+            "price": "$19",
+            "priceNote": "Includes tax.",
+            "description": "Thick noodles served cold for dipping in a concentrated pork and sardine broth.",
+            "story": [
+              "Tsukemen asks you to pay attention. The noodles are cooked, rinsed in ice water and served cold; the broth beside them is reduced with pork and sardine until it is almost a sauce, so a short dip is enough.",
+              "Eat the noodles first, then ask for soup wari: we thin the last of the dipping broth with hot dashi and hand it back as a drink. That final cup is the point of the whole order."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1617093727343-374698b1b08d?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Dipping noodles beside a small bowl of concentrated broth",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1100&q=80",
+                "alt": "Close view of noodles lifted from a bowl of broth",
+                "width": 1100,
+                "height": 1375
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Warmly lit restaurant pass with plates waiting to be served",
+                "width": 1200,
+                "height": 900
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Noodles and broth travel separately so the bowl holds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-miso-butter-corn",
+      "path": "/menu/miso-butter-corn",
+      "metadata": {
+        "canonicalPath": "/menu/miso-butter-corn",
+        "title": "Miso Butter Corn — Yokocho Ramen",
+        "description": "Miso Butter Corn at Yokocho Ramen: three blended red misos, Sapporo-style noodles, sweet corn, cultured butter and ground pork. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Ramen",
+            "name": "Miso Butter Corn",
+            "price": "$18",
+            "priceNote": "Includes tax.",
+            "description": "Red miso, Sapporo-style noodles, sweet corn, cultured butter, ground pork.",
+            "story": [
+              "Sapporo is the reference here: a red miso tare built from three blended misos, ground pork fried with ginger, and a ladle of pork broth that keeps everything savoury rather than sweet.",
+              "Sweet corn and cultured butter go in at the pass with a little of the corn milk, so the butter melts into the noodles instead of pooling on top. Stir once, from the bottom, before the first bite."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1623341214825-9f4f963727da?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Miso ramen topped with sweet corn and butter",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Dark bowl of broth with noodles lifted by chopsticks",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Cook skimming a large pot of broth on a kitchen range",
+                "width": 1000,
+                "height": 1000
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Noodles and broth travel separately so the bowl holds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-spicy-tantan",
+      "path": "/menu/spicy-tantan",
+      "metadata": {
+        "canonicalPath": "/menu/spicy-tantan",
+        "title": "Spicy Tantan — Yokocho Ramen",
+        "description": "Spicy Tantan at Yokocho Ramen: sesame and three-chili broth, minced pork, bok choy, toasted peanuts and house chili oil. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Ramen",
+            "name": "Spicy Tantan",
+            "price": "$18",
+            "priceNote": "Includes tax.",
+            "description": "Sesame and chili broth, minced pork, bok choy, toasted peanuts, house chili oil.",
+            "story": [
+              "Three chilies, toasted and ground in-house, go into a chili oil we make twice a week. Sesame paste and broth are whisked together per bowl, so the heat arrives with body rather than as a burn.",
+              "Minced pork is fried hard with fermented bean, the bok choy is blanched to the second, and the peanuts are toasted each morning. Ask for it mild and we build the bowl without chili; the sesame stays."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Spicy tantan ramen with chili oil and greens",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1100&q=80",
+                "alt": "Close view of noodles lifted from a bowl of broth",
+                "width": 1100,
+                "height": 1375
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Dark bowl of broth with noodles lifted by chopsticks",
+                "width": 1200,
+                "height": 800
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Noodles and broth travel separately so the bowl holds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-shio-yuzu",
+      "path": "/menu/shio-yuzu",
+      "metadata": {
+        "canonicalPath": "/menu/shio-yuzu",
+        "title": "Shio Yuzu — Yokocho Ramen",
+        "description": "Shio Yuzu at Yokocho Ramen: kombu and shiitake salt tare, yuzu grated to order, chicken chashu and mitsuba. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Ramen",
+            "name": "Shio Yuzu",
+            "price": "$17",
+            "priceNote": "Includes tax.",
+            "description": "Salt tare, yuzu peel, chicken chashu, mitsuba, thin noodles.",
+            "story": [
+              "Shio sounds simple and is not. Kombu and shiitake steep in cold water overnight for the tare, and the salt is seasoned with a little rice vinegar so it finishes round rather than sharp.",
+              "Yuzu peel is grated over the bowl to order, so the citrus stays bright in the first spoon and soft by the last. Chicken chashu and mitsuba keep the bowl light enough for a warm afternoon."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1526318896980-cf78c088247c?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Light shio ramen with citrus peel and herbs",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Dark bowl of broth with noodles lifted by chopsticks",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=80",
+                "alt": "A tonkotsu ramen bowl with chashu, nori, and a soft egg",
+                "width": 900,
+                "height": 1125
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Noodles and broth travel separately so the bowl holds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-veggie-shiitake",
+      "path": "/menu/veggie-shiitake",
+      "metadata": {
+        "canonicalPath": "/menu/veggie-shiitake",
+        "title": "Veggie Shiitake — Yokocho Ramen",
+        "description": "Veggie Shiitake at Yokocho Ramen: shiitake and kombu broth with oat milk, mushroom confit and charred cabbage. Vegan as served. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Ramen",
+            "name": "Veggie Shiitake",
+            "price": "$17",
+            "priceNote": "Includes tax.",
+            "description": "Shiitake and kombu broth, oat milk, mushroom confit, charred cabbage, chili thread. Vegan as served.",
+            "story": [
+              "The base is shiitake and kombu steeped overnight, then finished with oat milk for body. No dashi, no egg in the noodles, no animal fat anywhere in the bowl: vegan as served, not on request.",
+              "Mushroom confit is cooked down with shoyu and mirin, the cabbage is charred on the flat top, and a thread of chili goes on at the pass. It is the bowl our regulars order when they want something lighter."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Vegetable noodle bowl with mushrooms and greens",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Cook skimming a large pot of broth on a kitchen range",
+                "width": 1000,
+                "height": 1000
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1100&q=80",
+                "alt": "Close view of noodles lifted from a bowl of broth",
+                "width": 1100,
+                "height": 1375
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Noodles and broth travel separately so the bowl holds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-tori-paitan",
+      "path": "/menu/tori-paitan",
+      "metadata": {
+        "canonicalPath": "/menu/tori-paitan",
+        "title": "Tori Paitan — Yokocho Ramen",
+        "description": "Tori Paitan at Yokocho Ramen: chicken broth boiled eight hours, breast chashu, soft egg, fried shallot and black pepper. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Ramen",
+            "name": "Tori Paitan",
+            "price": "$18",
+            "priceNote": "Includes tax.",
+            "description": "Creamy chicken broth, breast chashu, soft egg, fried shallot, black pepper.",
+            "story": [
+              "Chicken carcasses boil hard for eight hours, which is the opposite of how we treat pork. The result is a broth the colour of cream with a clean, roasted finish rather than the sweetness of tonkotsu.",
+              "Breast chashu is cooked sous vide, sliced cold and warmed in the bowl. Fried shallot, black pepper and a soft egg go on top; this is the bowl we suggest to anyone ordering their first ramen."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Pale creamy chicken ramen with soft egg",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Dark bowl of broth with noodles lifted by chopsticks",
+                "width": 1200,
+                "height": 800
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Cooks working behind a dark wooden ramen counter",
+                "width": 1200,
+                "height": 800
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Noodles and broth travel separately so the bowl holds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-gyoza",
+      "path": "/menu/gyoza",
+      "metadata": {
+        "canonicalPath": "/menu/gyoza",
+        "title": "Gyoza, five pieces — Yokocho Ramen",
+        "description": "Gyoza at Yokocho Ramen: five hand-folded pork and cabbage dumplings with a crisp lattice, black vinegar and house chili oil. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Sides",
+            "name": "Gyoza, five pieces",
+            "price": "$9",
+            "priceNote": "Includes tax.",
+            "description": "Pork and cabbage, crisp lattice, black vinegar and chili oil.",
+            "story": [
+              "Gyoza are folded by hand each morning: pork shoulder rather than belly for texture, cabbage salted and squeezed so the filling does not water out, garlic measured in grams rather than to taste.",
+              "They go into a hot pan with a flour slurry, which steams the tops and leaves the lattice you see on the plate. We serve them with black vinegar and our own chili oil, and we never fry them in advance."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Pan-fried gyoza with crisp lattice on a plate",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Warmly lit restaurant pass with plates waiting to be served",
+                "width": 1200,
+                "height": 900
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Cook skimming a large pot of broth on a kitchen range",
+                "width": 1000,
+                "height": 1000
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Fried items are packed to stay crisp on the way."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-karaage",
+      "path": "/menu/karaage",
+      "metadata": {
+        "canonicalPath": "/menu/karaage",
+        "title": "Karaage — Yokocho Ramen",
+        "description": "Karaage at Yokocho Ramen: sake-marinated chicken thigh in a rice-flour crust, with yuzu mayo and shaved cabbage. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Sides",
+            "name": "Karaage",
+            "price": "$11",
+            "priceNote": "Includes tax.",
+            "description": "Sake-marinated chicken thigh, rice-flour crust, yuzu mayo, shaved cabbage.",
+            "story": [
+              "Thigh meat is marinated in sake, ginger and a little shoyu for an hour, then dusted with rice flour rather than wheat, which is what keeps the crust light and the dish gluten-free.",
+              "We fry twice: once at a lower temperature to cook the meat through, once hot to crisp the outside. Yuzu mayo and shaved cabbage are served cold beside it, because the contrast is the dish."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Japanese fried chicken pieces with a wedge of lemon",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Cook skimming a large pot of broth on a kitchen range",
+                "width": 1000,
+                "height": 1000
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Warmly lit restaurant pass with plates waiting to be served",
+                "width": 1200,
+                "height": 900
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Fried items are packed to stay crisp on the way."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-chashu-rice-bowl",
+      "path": "/menu/chashu-rice-bowl",
+      "metadata": {
+        "canonicalPath": "/menu/chashu-rice-bowl",
+        "title": "Chashu Rice Bowl — Yokocho Ramen",
+        "description": "Chashu Rice Bowl at Yokocho Ramen: torched pork belly over rice with tare, soft egg, scallion and pickled ginger. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Sides",
+            "name": "Chashu Rice Bowl",
+            "price": "$12",
+            "priceNote": "Includes tax.",
+            "description": "Torched pork belly, tare, scallion, soft egg, pickled ginger.",
+            "story": [
+              "It starts with the same pork belly we roll for the ramen. The roll is braised in tare for three hours, chilled, then sliced and torched to order over hot rice, so the fat renders at the last second.",
+              "A soft egg, pickled ginger and scallion finish the bowl, with a spoonful of the braising liquid over the rice. It is the order we see most often beside a small bowl of ramen."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Rice bowl topped with sliced pork and a soft egg",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Warmly lit restaurant pass with plates waiting to be served",
+                "width": 1200,
+                "height": 900
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1100&q=80",
+                "alt": "Close view of noodles lifted from a bowl of broth",
+                "width": 1100,
+                "height": 1375
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Rice bowls are packed with the tare on the side."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-cucumber-sunomono",
+      "path": "/menu/cucumber-sunomono",
+      "metadata": {
+        "canonicalPath": "/menu/cucumber-sunomono",
+        "title": "Cucumber Sunomono — Yokocho Ramen",
+        "description": "Cucumber Sunomono at Yokocho Ramen: pressed cucumber, rice vinegar, toasted sesame, chili thread and sea salt. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Sides",
+            "name": "Cucumber Sunomono",
+            "price": "$7",
+            "priceNote": "Includes tax.",
+            "description": "Rice vinegar, sesame, chili thread, sea salt.",
+            "story": [
+              "Cucumbers are sliced thin, salted for twenty minutes and pressed, which is what makes them snap rather than weep in the bowl. Rice vinegar, a little sugar and sea salt do the rest.",
+              "Sesame is toasted each morning and the chili thread goes on at the pass. It is the dish we send out first when a table orders a lot of ramen, and the one that empties fastest."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Small bowl of sliced cucumber salad with sesame",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Cook skimming a large pot of broth on a kitchen range",
+                "width": 1000,
+                "height": 1000
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Cooks working behind a dark wooden ramen counter",
+                "width": 1200,
+                "height": 800
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Cold sides are packed on ice for the trip."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-ramune",
+      "path": "/menu/ramune",
+      "metadata": {
+        "canonicalPath": "/menu/ramune",
+        "title": "Ramune — Yokocho Ramen",
+        "description": "Ramune at Yokocho Ramen: the marble-sealed glass bottle, original or strawberry, served at three degrees. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Drinks",
+            "name": "Ramune",
+            "price": "$5",
+            "priceNote": "Includes tax.",
+            "description": "Original or strawberry, marble-sealed glass bottle.",
+            "story": [
+              "The marble-sealed bottle is not a novelty here; the glass and the pressure change how the soda tastes. It arrives at three degrees, and the marble releases with a push.",
+              "Original or strawberry, served with the bottle and a glass. If you have never opened one, ask the counter and we will do it at the pass so you can watch."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Chilled glass bottle of ramune soda",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Empty wooden counter stools before the evening rush",
+                "width": 1000,
+                "height": 1500
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Warmly lit restaurant pass with plates waiting to be served",
+                "width": 1200,
+                "height": 900
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Bottles travel chilled and unopened."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-yuzu-highball",
+      "path": "/menu/yuzu-highball",
+      "metadata": {
+        "canonicalPath": "/menu/yuzu-highball",
+        "title": "Yuzu Highball — Yokocho Ramen",
+        "description": "Yuzu Highball at Yokocho Ramen: barley shochu, yuzu squeezed to order and soda over one block of ice. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Drinks",
+            "name": "Yuzu Highball",
+            "price": "$9",
+            "priceNote": "Includes tax. Served to guests over 21.",
+            "description": "Shochu, yuzu, soda, over a single block of ice.",
+            "story": [
+              "Barley shochu, fresh yuzu juice and soda, built in the glass over one large block of ice so it dilutes slowly. It sits at around eight percent, which is the point: a long drink beside a hot bowl.",
+              "Yuzu is squeezed to order and never batched, because the oils in the peel are most of the flavour. The block ice is cut for service, so the second half of the glass tastes like the first."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1470337458703-46ad1756a187?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Two chilled highball cocktails on a bar top",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Empty wooden counter stools before the evening rush",
+                "width": 1000,
+                "height": 1500
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Cooks working behind a dark wooden ramen counter",
+                "width": 1200,
+                "height": 800
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Alcohol is for collection only, with ID checked at the counter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-cold-green-tea",
+      "path": "/menu/cold-green-tea",
+      "metadata": {
+        "canonicalPath": "/menu/cold-green-tea",
+        "title": "Cold Green Tea — Yokocho Ramen",
+        "description": "Cold Green Tea at Yokocho Ramen: sencha brewed double strength, chilled fast and served unsweetened over ice. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Drinks",
+            "name": "Cold Green Tea",
+            "price": "$4",
+            "priceNote": "Includes tax.",
+            "description": "Sencha, brewed strong and served over ice.",
+            "story": [
+              "Sencha is brewed at double strength, strained and chilled quickly so it does not turn bitter. Nothing is added: no sugar, no syrup, no lemon.",
+              "It is the drink our cooks keep at the pass, and the one we recommend with tantan or chashu. Ask for it without ice if you want the tea at full strength."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1556881286-fc6915169721?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Glass of iced green tea",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Empty wooden counter stools before the evening rush",
+                "width": 1000,
+                "height": 1500
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Warmly lit restaurant pass with plates waiting to be served",
+                "width": 1200,
+                "height": 900
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Tea is packed cold and unsweetened."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-sapporo-draft",
+      "path": "/menu/sapporo-draft",
+      "metadata": {
+        "canonicalPath": "/menu/sapporo-draft",
+        "title": "Sapporo Draft — Yokocho Ramen",
+        "description": "Sapporo Draft at Yokocho Ramen: twenty ounces poured cold, plus a rotating seasonal tap. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Drinks",
+            "name": "Sapporo Draft",
+            "price": "$8",
+            "priceNote": "Includes tax. Served to guests over 21.",
+            "description": "Twenty ounces, poured cold. Ask about the seasonal tap.",
+            "story": [
+              "Twenty ounces, poured cold from a tap kept at three degrees into a chilled glass. The pour is deliberately slow, to leave a head of two fingers.",
+              "We run a second, rotating tap for two weeks at a time, usually something local and hoppy. Ask what is on it before you decide; the answer changes more often than the menu does."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1608270586620-248524c67de9?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Cold glass of draft beer on a wooden bar",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Empty wooden counter stools before the evening rush",
+                "width": 1000,
+                "height": 1500
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Cooks working behind a dark wooden ramen counter",
+                "width": 1200,
+                "height": 800
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Alcohol is for collection only, with ID checked at the counter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-black-sesame-soft-serve",
+      "path": "/menu/black-sesame-soft-serve",
+      "metadata": {
+        "canonicalPath": "/menu/black-sesame-soft-serve",
+        "title": "Black Sesame Soft Serve — Yokocho Ramen",
+        "description": "Black Sesame Soft Serve at Yokocho Ramen: roasted sesame churned each morning, kinako dust and one salted cracker. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Desserts",
+            "name": "Black Sesame Soft Serve",
+            "price": "$7",
+            "priceNote": "Includes tax.",
+            "description": "Roasted sesame, kinako dust, one salted cracker.",
+            "story": [
+              "Black sesame is roasted, ground to a paste and folded into a low-sugar base, which is why the colour is grey rather than black and the flavour finishes savoury.",
+              "Each batch is churned in the morning and served in a cone with kinako dust and one salted cracker. The cracker is not a garnish; the salt is what keeps the whole thing from tipping sweet."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Cone of dark soft serve ice cream",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Warmly lit restaurant pass with plates waiting to be served",
+                "width": 1200,
+                "height": 900
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Empty wooden counter stools before the evening rush",
+                "width": 1000,
+                "height": 1500
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Soft serve travels in a chilled pack with the cone separate."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-mochi-trio",
+      "path": "/menu/mochi-trio",
+      "metadata": {
+        "canonicalPath": "/menu/mochi-trio",
+        "title": "Mochi Trio — Yokocho Ramen",
+        "description": "Mochi Trio at Yokocho Ramen: matcha, black sesame and strawberry mochi pounded each morning, dusted with kinako. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Desserts",
+            "name": "Mochi Trio",
+            "price": "$8",
+            "priceNote": "Includes tax.",
+            "description": "Matcha, black sesame, and strawberry, made each morning.",
+            "story": [
+              "Mochi is pounded each morning in small batches: matcha, black sesame and strawberry, three very different textures from one rice. Nothing is bought in frozen and thawed.",
+              "Three pieces arrive dusted with kinako and cut so a table can share them without asking for plates. Eat them in the order the counter suggests, matcha, sesame, strawberry, which is also lightest to sweetest."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Three pieces of mochi on a small plate",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Warmly lit restaurant pass with plates waiting to be served",
+                "width": 1200,
+                "height": 900
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Empty wooden counter stools before the evening rush",
+                "width": 1000,
+                "height": 1500
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Mochi is packed the morning of collection."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-matcha-basque-cheesecake",
+      "path": "/menu/matcha-basque-cheesecake",
+      "metadata": {
+        "canonicalPath": "/menu/matcha-basque-cheesecake",
+        "title": "Matcha Basque Cheesecake — Yokocho Ramen",
+        "description": "Matcha Basque Cheesecake at Yokocho Ramen: burnt top, soft centre and ceremonial-grade matcha, baked hot and chilled overnight. Photos, dish story and online ordering.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish-detail",
+          "variant": "feature",
+          "content": {
+            "backAction": {
+              "label": "Back to menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "categoryLabel": "Desserts",
+            "name": "Matcha Basque Cheesecake",
+            "price": "$9",
+            "priceNote": "Includes tax.",
+            "description": "Burnt top, soft centre, ceremonial-grade matcha.",
+            "story": [
+              "Basque cheesecake is baked hot, at 240 degrees, until the top burns and the centre stays loose. We take it out while it still wobbles and chill it overnight before it is cut.",
+              "Ceremonial-grade matcha is sifted into the batter, so the colour holds and the bitterness balances the cream. It is served at room temperature, which is how it tastes of matcha rather than of cold."
+            ],
+            "gallery": [
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=1400&q=85",
+                "alt": "Slice of burnt-top cheesecake on a plate",
+                "width": 1400,
+                "height": 1400
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Warmly lit restaurant pass with plates waiting to be served",
+                "width": 1200,
+                "height": 900
+              },
+              {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+                "alt": "Cooks working behind a dark wooden ramen counter",
+                "width": 1200,
+                "height": 800
+              }
+            ],
+            "orderAction": {
+              "label": "Order online",
+              "target": {
+                "kind": "external",
+                "href": "https://order.yokochoramen.com"
+              }
+            },
+            "orderNote": "Pickup and delivery from all five Portland counters. Slices are cut and packed to order."
+          }
+        }
+      ]
+    },
+    {
+      "id": "our-story",
+      "path": "/our-story",
+      "metadata": {
+        "canonicalPath": "/our-story",
+        "title": "Our Story — Yokocho Ramen",
+        "description": "How a Tokyo back-alley bowl became five Portland counters: eighteen-hour broth, hand-cut noodles, and the family that still tastes every pot.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "story-hero",
+          "type": "hero-marquee",
+          "variant": "gallery",
+          "content": {
+            "eyebrow": "Tokyo, 1998 — Portland, since 2011",
+            "intro": "Kenji and Mari Sato brought a back-alley Tokyo recipe and a hand-me-down stockpot to Portland. Five counters later, the broth is still tasted every hour.",
+            "items": [
+              {
+                "size": "portrait",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+                  "alt": "Cooks working behind a dark wooden ramen counter",
+                  "width": 1200,
+                  "height": 1600
+                }
+              },
+              {
+                "size": "square",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1000&q=80",
+                  "alt": "Cook skimming a large pot of broth on a kitchen range",
+                  "width": 1000,
+                  "height": 1000
+                }
+              },
+              {
+                "size": "landscape",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80",
+                  "alt": "Warmly lit restaurant pass with plates waiting to be served",
+                  "width": 1400,
+                  "height": 1050
+                }
+              },
+              {
+                "size": "portrait",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1000&q=80",
+                  "alt": "Empty wooden counter stools before the evening rush",
+                  "width": 1000,
+                  "height": 1500
+                }
+              },
+              {
+                "size": "square",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=1000&q=80",
+                  "alt": "A tonkotsu ramen bowl with chashu, nori, and a soft egg",
+                  "width": 1000,
+                  "height": 1000
+                }
+              },
+              {
+                "size": "landscape",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=80",
+                  "alt": "Dark bowl of broth with noodles lifted by chopsticks",
+                  "width": 1400,
+                  "height": 1050
+                }
+              },
+              {
+                "size": "portrait",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1100&q=80",
+                  "alt": "Close view of noodles lifted from a bowl of broth",
+                  "width": 1100,
+                  "height": 1375
+                }
+              },
+              {
+                "size": "square",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?auto=format&fit=crop&w=900&q=80",
+                  "alt": "Pan-fried gyoza with crisp lattice on a plate",
+                  "width": 900,
+                  "height": 900
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "story-editorial",
+          "type": "editorial-story",
+          "variant": "centered",
+          "content": {
+            "title": ["A JOURNEY", "THROUGH GENERATIONS"],
+            "paragraphs": [
+              "Kenji Sato learned to make ramen in his father's eight-seat shop in Yokocho, a name that simply means alley. The work was unglamorous: scrub the pots, skim the broth, and never let the flame climb above a murmur. The shop closed in 2004, and the stockpot came with the family to Portland.",
+              "For six years the Satos cooked in other people's kitchens and ran a Sunday pop-up in a friend's bakery. When the lease on a narrow Pearl District storefront came up in 2011, they cut a fourteen-seat counter from a single slab of oak and opened with three bowls on the menu.",
+              "Mari Sato builds the noodle dough each morning and manages the dining room each evening. Their two children work the pass on weekends. Five counters later, the promise is the same: one pot, tasted every hour, and a seat where you can watch it happen.",
+              "Our menu changes with the season and with the farms we buy from, but the tonkotsu has not changed since the first night. That is the point."
+            ],
+            "signature": "— Kenji and Mari Sato, founders"
+          }
+        },
+        {
+          "id": "story-craft",
+          "type": "feature-split",
+          "variant": "default",
+          "content": {
+            "title": ["CRAFT IN EVERY", "COMPONENT"],
+            "body": "We make the tare, the chili oil, the ajitama, and the noodles in-house. The chashu is rolled and torched to order. Even the nori is toasted in the press by the register so it stays crisp until you sit down.",
+            "action": {
+              "label": "Explore the menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "image": {
+              "kind": "image",
+              "path": "/media/79912569-fede-48d2-a0b8-0d4b85509494-2149269154.jpg",
+              "alt": "Cook skimming a large pot of broth on a kitchen range",
+              "width": 1500,
+              "height": 1125
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "locations",
+      "path": "/locations",
+      "metadata": {
+        "canonicalPath": "/locations",
+        "title": "Locations — Yokocho Ramen",
+        "description": "Five Yokocho Ramen counters in Portland, Oregon: Pearl District, Division, Alberta, Hawthorne, and St. Johns. Full addresses, daily hours, phone numbers, and directions.",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "locations-directory",
+          "type": "location-directory",
+          "variant": "full",
+          "content": {
+            "title": ["FIND US"],
+            "intro": "Five counters, one broth. Choose a branch to see its address, daily hours, phone number, and directions. Walk-ins only; the counter seats everyone in turn.",
+            "regionLabel": "Portland, Oregon",
+            "map": {
+              "label": "Map / selected location",
+              "title": "Map of the five Yokocho Ramen branches in Portland",
+              "allLocationsQuery": "Yokocho Ramen, Portland, Oregon",
+              "allLocationsSummary": "Five counters across Portland, Oregon. Select a branch for directions."
+            },
+            "locations": [
+              {
+                "id": "pearl",
+                "number": "01",
+                "name": "Pearl District",
+                "neighborhood": "13th & Glisan",
+                "flagship": true,
+                "addressLines": ["1214 NW Glisan St", "Portland, OR 97209"],
+                "hoursSummary": "Mon–Thu 11:30–22:00 · Fri–Sat 11:30–23:30 · Sun 11:30–21:00",
+                "hoursByDay": [
+                  { "day": "Monday", "hours": "11:30–22:00" },
+                  { "day": "Tuesday", "hours": "11:30–22:00" },
+                  { "day": "Wednesday", "hours": "11:30–22:00" },
+                  { "day": "Thursday", "hours": "11:30–22:00" },
+                  { "day": "Friday", "hours": "11:30–23:30" },
+                  { "day": "Saturday", "hours": "11:30–23:30" },
+                  { "day": "Sunday", "hours": "11:30–21:00" }
+                ],
+                "phone": "(503) 555-0142",
+                "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=1214+NW+Glisan+St%2C+Portland%2C+OR+97209",
+                "mapQuery": "1214 NW Glisan St, Portland, OR 97209"
+              },
+              {
+                "id": "division",
+                "number": "02",
+                "name": "Division",
+                "neighborhood": "33rd & Division",
+                "addressLines": ["3320 SE Division St", "Portland, OR 97202"],
+                "hoursSummary": "Mon–Thu 11:30–21:30 · Fri–Sat 11:30–23:00 · Sun 11:30–20:30",
+                "hoursByDay": [
+                  { "day": "Monday", "hours": "11:30–21:30" },
+                  { "day": "Tuesday", "hours": "11:30–21:30" },
+                  { "day": "Wednesday", "hours": "11:30–21:30" },
+                  { "day": "Thursday", "hours": "11:30–21:30" },
+                  { "day": "Friday", "hours": "11:30–23:00" },
+                  { "day": "Saturday", "hours": "11:30–23:00" },
+                  { "day": "Sunday", "hours": "11:30–20:30" }
+                ],
+                "phone": "(503) 555-0168",
+                "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=3320+SE+Division+St%2C+Portland%2C+OR+97202",
+                "mapQuery": "3320 SE Division St, Portland, OR 97202"
+              },
+              {
+                "id": "alberta",
+                "number": "03",
+                "name": "Alberta",
+                "neighborhood": "14th & Alberta",
+                "addressLines": ["1428 NE Alberta St", "Portland, OR 97211"],
+                "hoursSummary": "Mon–Wed 12:00–21:00 · Thu–Sat 12:00–22:30 · Sun 12:00–20:00",
+                "hoursByDay": [
+                  { "day": "Monday", "hours": "12:00–21:00" },
+                  { "day": "Tuesday", "hours": "12:00–21:00" },
+                  { "day": "Wednesday", "hours": "12:00–21:00" },
+                  { "day": "Thursday", "hours": "12:00–22:30" },
+                  { "day": "Friday", "hours": "12:00–22:30" },
+                  { "day": "Saturday", "hours": "12:00–22:30" },
+                  { "day": "Sunday", "hours": "12:00–20:00" }
+                ],
+                "phone": "(503) 555-0175",
+                "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=1428+NE+Alberta+St%2C+Portland%2C+OR+97211",
+                "mapQuery": "1428 NE Alberta St, Portland, OR 97211"
+              },
+              {
+                "id": "hawthorne",
+                "number": "04",
+                "name": "Hawthorne",
+                "neighborhood": "42nd & Hawthorne",
+                "addressLines": ["4212 SE Hawthorne Blvd", "Portland, OR 97215"],
+                "hoursSummary": "Mon–Thu 11:30–22:00 · Fri–Sat 11:30–23:00 · Sun 11:30–21:00",
+                "hoursByDay": [
+                  { "day": "Monday", "hours": "11:30–22:00" },
+                  { "day": "Tuesday", "hours": "11:30–22:00" },
+                  { "day": "Wednesday", "hours": "11:30–22:00" },
+                  { "day": "Thursday", "hours": "11:30–22:00" },
+                  { "day": "Friday", "hours": "11:30–23:00" },
+                  { "day": "Saturday", "hours": "11:30–23:00" },
+                  { "day": "Sunday", "hours": "11:30–21:00" }
+                ],
+                "phone": "(503) 555-0181",
+                "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=4212+SE+Hawthorne+Blvd%2C+Portland%2C+OR+97215",
+                "mapQuery": "4212 SE Hawthorne Blvd, Portland, OR 97215"
+              },
+              {
+                "id": "st-johns",
+                "number": "05",
+                "name": "St. Johns",
+                "neighborhood": "Lombard & Jersey",
+                "addressLines": ["8412 N Lombard St", "Portland, OR 97203"],
+                "hoursSummary": "Mon closed · Tue–Thu 12:00–21:00 · Fri–Sat 12:00–22:00 · Sun 12:00–20:00",
+                "hoursByDay": [
+                  { "day": "Monday", "hours": "Closed" },
+                  { "day": "Tuesday", "hours": "12:00–21:00" },
+                  { "day": "Wednesday", "hours": "12:00–21:00" },
+                  { "day": "Thursday", "hours": "12:00–21:00" },
+                  { "day": "Friday", "hours": "12:00–22:00" },
+                  { "day": "Saturday", "hours": "12:00–22:00" },
+                  { "day": "Sunday", "hours": "12:00–20:00" }
+                ],
+                "phone": "(503) 555-0194",
+                "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=8412+N+Lombard+St%2C+Portland%2C+OR+97203",
+                "mapQuery": "8412 N Lombard St, Portland, OR 97203"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "path": "/faq",
+      "metadata": {
+        "canonicalPath": "/faq",
+        "title": "FAQ — Yokocho Ramen",
+        "description": "Answers to the questions we hear most at the counter: reservations, vegan and gluten-free bowls, allergens, takeaway, hours, wait times, parking, and gift cards at all five Portland locations.",
+        "robots": { "index": true, "follow": true },
+        "structuredData": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "url": "https://www.yokochoramen.com/faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you take reservations?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "All five counters are walk-in only. Parties of six or more can call the Pearl District flagship two days ahead and we will hold the back counter for one sitting."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is there a vegetarian or vegan bowl?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The Veggie Shiitake bowl is built on a shiitake and kombu broth with oat milk and is vegan as served. Ask for no egg on any bowl and we will leave it out."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you handle allergens?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Every broth contains wheat and soy, and our noodles contain wheat. Gluten-free noodles are available for three dollars more but are cooked in the same water. Please tell the counter about nuts, shellfish, or egg allergies before you order."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I order takeaway?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Call your branch and we will pack the noodles, broth, and toppings separately so nothing steams on the way home. Last takeaway orders are thirty minutes before closing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are opening hours the same everywhere?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. The Pearl District runs late on Fridays and Saturdays, Alberta opens at noon, and St. Johns is closed on Mondays. Each branch lists its own daily hours on the locations page."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long is the wait?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We do not run a virtual queue. Weeknights are usually a ten to fifteen minute wait; Friday and Saturday between six and eight the line can reach forty minutes. The counter turns quickly, and we pour tea while you wait."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where do I park?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pearl District and Division use paid street parking after six; Alberta and Hawthorne are metered until seven. St. Johns has a free lot behind the block on Jersey Street. Every counter sits within two blocks of a TriMet bus line."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you sell gift cards?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, at any counter in any amount, and they work at all five locations. Call the flagship before noon and we will post one to you the same week."
+              }
+            }
+          ]
+        }
+      },
+      "sections": [
+        {
+          "id": "faq-hero",
+          "type": "hero-split",
+          "variant": "default",
+          "content": {
+            "headline": ["ASKED AT", "THE COUNTER"],
+            "panelSide": "left",
+            "image": {
+              "kind": "image",
+              "path": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1800&q=80",
+              "alt": "Warm restaurant room with wooden tables and hanging lights",
+              "width": 1800,
+              "height": 1200
+            },
+            "cornerLabels": ["COUNTER", "ANSWERS"],
+            "panelBody": "Counter service, no tickets, no queue app. If your question is not here, call the branch you are visiting and someone will answer between services.",
+            "overlay": {
+              "intro": "Reservations, allergens, takeaway, hours, wait times, parking, and gift cards: the eight questions we answer most, without the phone call.",
+              "action": {
+                "label": "See the menu",
+                "target": { "kind": "page", "pageId": "menu" }
+              }
+            }
+          }
+        },
+        {
+          "id": "faq-answers",
+          "type": "faq",
+          "variant": "default",
+          "content": {
+            "title": ["GOOD TO", "KNOW"],
+            "intro": "The eight questions the counter hears most. The answers are the same ones you get from the person taking your order.",
+            "items": [
+              {
+                "question": "Do you take reservations?",
+                "answer": "All five counters are walk-in only. Parties of six or more can call the Pearl District flagship two days ahead and we will hold the back counter for one sitting.",
+                "action": {
+                  "label": "See the flagship",
+                  "target": { "kind": "page", "pageId": "locations" }
+                }
+              },
+              {
+                "question": "Is there a vegetarian or vegan bowl?",
+                "answer": "Yes. The Veggie Shiitake bowl is built on a shiitake and kombu broth with oat milk and is vegan as served. Ask for no egg on any bowl and we will leave it out.",
+                "action": {
+                  "label": "View the menu",
+                  "target": { "kind": "page", "pageId": "menu" }
+                }
+              },
+              {
+                "question": "How do you handle allergens?",
+                "answer": "Every broth contains wheat and soy, and our noodles contain wheat. Gluten-free noodles are available for three dollars more but are cooked in the same water. Please tell the counter about nuts, shellfish, or egg allergies before you order."
+              },
+              {
+                "question": "Can I order takeaway?",
+                "answer": "Yes. Call your branch and we will pack the noodles, broth, and toppings separately so nothing steams on the way home. Last takeaway orders are thirty minutes before closing."
+              },
+              {
+                "question": "Are opening hours the same everywhere?",
+                "answer": "No. The Pearl District runs late on Fridays and Saturdays, Alberta opens at noon, and St. Johns is closed on Mondays. Each branch lists its own daily hours on the locations page.",
+                "action": {
+                  "label": "Check branch hours",
+                  "target": { "kind": "page", "pageId": "locations" }
+                }
+              },
+              {
+                "question": "How long is the wait?",
+                "answer": "We do not run a virtual queue. Weeknights are usually a ten to fifteen minute wait; Friday and Saturday between six and eight the line can reach forty minutes. The counter turns quickly, and we pour tea while you wait."
+              },
+              {
+                "question": "Where do I park?",
+                "answer": "Pearl District and Division use paid street parking after six; Alberta and Hawthorne are metered until seven. St. Johns has a free lot behind the block on Jersey Street. Every counter sits within two blocks of a TriMet bus line."
+              },
+              {
+                "question": "Do you sell gift cards?",
+                "answer": "Yes, at any counter in any amount, and they work at all five locations. Call the flagship before noon and we will post one to you the same week."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "path": "/privacy",
+      "metadata": {
+        "canonicalPath": "/privacy",
+        "title": "Privacy Policy — Yokocho Ramen",
+        "description": "How Yokocho Ramen handles information collected through this website and in our restaurant locations. Sample policy text for design review.",
+        "robots": { "index": false, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "privacy-policy",
+          "type": "legal-document",
+          "variant": "default",
+          "content": {
+            "title": "PRIVACY POLICY",
+            "updatedLabel": "Last updated: January 2026",
+            "intro": "This is sample policy text for design review. A final policy should be prepared with the restaurant's lawyer before launch.",
+            "blocks": [
+              {
+                "heading": "What we collect",
+                "paragraphs": [
+                  "When you reserve the back counter, order takeaway by phone, or write to us, we record only what we need to fulfil the request: a name, a phone number, and any allergen notes you give us.",
+                  "This website does not run advertising trackers or sell visitor data. Server logs record the pages requested and the browser used, and are used only to keep the site working."
+                ]
+              },
+              {
+                "heading": "How we use it",
+                "paragraphs": [
+                  "Contact details are used to confirm a booking, prepare a takeaway order, or answer a question. Allergen notes are shared with the kitchen for the service you booked and are not kept afterwards."
+                ]
+              },
+              {
+                "heading": "Map embeds",
+                "paragraphs": [
+                  "Branch pages embed Google Maps. When the map loads, Google may receive your IP address and set its own cookies. If the map cannot load, the address, hours, and directions remain available on the page and open directly in Google Maps."
+                ]
+              },
+              {
+                "heading": "Accessibility",
+                "paragraphs": [
+                  "We aim to meet WCAG 2.2 AA on this site: every control is keyboard operable, focus is always visible, colour is never the only signal, and images carry descriptive alternative text.",
+                  "If any part of this site or one of our counters is difficult to use, call the Pearl District flagship at (503) 555-0142 and we will help directly."
+                ]
+              },
+              {
+                "heading": "Contact",
+                "paragraphs": [
+                  "Questions about this policy can go to hello@yokochoramen.com or to 1214 NW Glisan St, Portland, OR 97209."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "terms",
+      "path": "/terms",
+      "metadata": {
+        "canonicalPath": "/terms",
+        "title": "Terms of Service — Yokocho Ramen",
+        "description": "Sample terms for the Yokocho Ramen website: menu availability, pricing, takeaway orders, and reservation policy at our five Portland counters.",
+        "robots": { "index": false, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "terms-of-service",
+          "type": "legal-document",
+          "variant": "default",
+          "content": {
+            "title": "TERMS OF SERVICE",
+            "updatedLabel": "Last updated: January 2026",
+            "intro": "This is sample terms text for design review. A final version should be prepared with the restaurant's lawyer before launch.",
+            "blocks": [
+              {
+                "heading": "Menu and pricing",
+                "paragraphs": [
+                  "Menu items, prices, and trading hours change with the season and with what the kitchen can get. The website is a guide; the counter's printed menu is final. Prices shown include sales tax."
+                ]
+              },
+              {
+                "heading": "Reservations and seating",
+                "paragraphs": [
+                  "Counters are walk-in only. The back counter at the Pearl District flagship can be held for parties of six or more by phone, two days ahead, for one sitting. A held counter is released ten minutes after the booked time."
+                ]
+              },
+              {
+                "heading": "Takeaway",
+                "paragraphs": [
+                  "Takeaway orders are placed by phone at the branch where you will collect them. Noodles and broth are packed separately. Please collect within thirty minutes; we cannot hold hot food longer than that."
+                ]
+              },
+              {
+                "heading": "Allergens",
+                "paragraphs": [
+                  "Our kitchen handles wheat, egg, soy, pork, shellfish, and nuts. We cannot guarantee an allergen-free bowl. Tell the counter about any allergy before ordering and we will tell you honestly whether we can serve you safely."
+                ]
+              },
+              {
+                "heading": "Website use",
+                "paragraphs": [
+                  "Photographs, text, and the Yokocho Ramen name on this site belong to the restaurant. You are welcome to link to any page. Sample content on this prototype site is not a live offer."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

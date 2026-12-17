@@ -1,0 +1,18 @@
+{
+  "placement": "page",
+  "id": "dish-detail.feature",
+  "type": "dish-detail",
+  "variant": "feature",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Dish Detail",
+    "description": "Full-screen single-dish page: the photograph holds the left half of the screen to the page edge, with a vertical rail of small thumbnails stacked in its top-left corner that swaps the main image, and stays pinned under the header while only the copy column scrolls. The right column carries a left-pointing back-to-menu link above the dish name, the category line, price, menu description, the dish story directly beneath the description, and an Order Online call to action. Stacks to photo-then-copy on phones.",
+    "useWhen": [
+      "One menu item needs its own page with several photos, a description, and a dish story",
+      "A dish page must send guests to online ordering"
+    ],
+    "avoidWhen": ["The page lists many dishes in one grid", "Several branches share one map and directory"],
+    "rendering": "client-island"
+  }
+}

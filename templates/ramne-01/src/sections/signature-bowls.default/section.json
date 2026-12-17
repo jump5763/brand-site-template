@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "signature-bowls.default",
+  "type": "signature-bowls",
+  "variant": "default",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Signature Bowls Row",
+    "description": "Editorial dish band: headline and a narrow menu link on one line, then a single row of numbered bowls with square photos, hairline vertical dividers, and aligned prices that reflows to two columns on phones. A bowl links to its detail page when an action is set.",
+    "useWhen": ["A page should present a small fixed set of signature dishes in one scannable band"],
+    "avoidWhen": ["A menu needs filterable categories or many items per section"],
+    "rendering": "server"
+  }
+}

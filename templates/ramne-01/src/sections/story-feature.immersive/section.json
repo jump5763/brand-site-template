@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "story-feature.immersive",
+  "type": "story-feature",
+  "variant": "immersive",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Immersive Photo Feature",
+    "description": "Full-width food photograph, or an optional silent looping background video over that same photograph, with a centered paper-white headline, a short supporting paragraph, and one transition link laid over the upper area so the dish stays visible on phones.",
+    "useWhen": ["A page needs a photo-led narrative interlude between content bands"],
+    "avoidWhen": ["The message needs a side-by-side text and image split"],
+    "rendering": "server"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "placement": "layout.footer",
+  "id": "site-footer.standard",
+  "type": "site-footer",
+  "variant": "standard",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Site Footer",
+    "description": "Charcoal closing block with four grouped link columns, an oversized paper-white wordmark that stays fully visible on phones, and a compact legal row.",
+    "useWhen": ["Every page of the restaurant site needs shared navigation, contact, and legal information"],
+    "avoidWhen": ["A page ends with a full-bleed conversion form that already carries contact details"],
+    "rendering": "server"
+  }
+}

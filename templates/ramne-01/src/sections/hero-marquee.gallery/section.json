@@ -1,0 +1,19 @@
+{
+  "placement": "page",
+  "id": "hero-marquee.gallery",
+  "type": "hero-marquee",
+  "variant": "gallery",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Marquee Gallery Hero",
+    "description": "Centered page opener made of one short statement: a small label above a single sentence, followed by a full-bleed strip of photographs in mixed formats that drifts slowly and continuously to the left and pauses on hover. The strip loops without a seam, so every viewport is filled from the first frame.",
+    "useWhen": [
+      "A page should open with a short statement over a slowly drifting strip of photographs"
+    ],
+    "avoidWhen": [
+      "The opener needs one dominant photograph or a split poster panel with a call to action"
+    ],
+    "rendering": "server"
+  }
+}

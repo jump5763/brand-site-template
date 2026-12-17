@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "hero-split.default",
+  "type": "hero-split",
+  "variant": "default",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Split Poster Hero",
+    "description": "Full-bleed page opener with a brick-red poster panel and a cinematic photograph split on a straight vertical seam. The red panel can frame a portrait print with a caption; the photo side carries a short introduction and the page's primary link. Reverses the panel side for a second opener.",
+    "useWhen": ["A page should open with an editorial poster split and a photographic half"],
+    "avoidWhen": ["The opener is a single centered headline over a full-width image"],
+    "rendering": "server"
+  }
+}

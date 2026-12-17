@@ -1,0 +1,15 @@
+{
+  "placement": "layout.header",
+  "id": "site-header.standard",
+  "type": "site-header",
+  "variant": "standard",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Site Header",
+    "description": "Slim charcoal global header with the restaurant wordmark, primary page links, and a location utility link. Underlines the current page and collapses to a labeled disclosure for all four links on small screens.",
+    "useWhen": ["A multi-page restaurant site needs one persistent global navigation bar"],
+    "avoidWhen": ["A page needs a local in-page jump list instead of global page links"],
+    "rendering": "client-island"
+  }
+}

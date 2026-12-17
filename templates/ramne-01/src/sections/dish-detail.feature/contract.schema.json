@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/dish-detail.feature",
+  "title": "Single Dish Detail",
+  "type": "object",
+  "required": ["id", "type", "variant", "content"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "const": "dish-detail" },
+    "variant": { "const": "feature" },
+    "content": {
+      "type": "object",
+      "required": [
+        "backAction",
+        "categoryLabel",
+        "name",
+        "price",
+        "priceNote",
+        "description",
+        "story",
+        "gallery",
+        "orderAction",
+        "orderNote"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "backAction": {
+          "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction"
+        },
+        "categoryLabel": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "price": { "type": "string", "minLength": 1 },
+        "priceNote": { "type": "string", "minLength": 1 },
+        "description": { "type": "string", "minLength": 1 },
+        "story": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "gallery": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": {
+            "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+          }
+        },
+        "orderAction": {
+          "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction"
+        },
+        "orderNote": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

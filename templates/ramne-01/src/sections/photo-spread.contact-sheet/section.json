@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "photo-spread.contact-sheet",
+  "type": "photo-spread",
+  "variant": "contact-sheet",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Photo Contact Sheet",
+    "description": "Asymmetric photo spread with deliberate size contrast: a wide kitchen frame, small detail crops, and portrait shots staggered on a twelve-column grid with numbered captions.",
+    "useWhen": ["A page should close with an atmospheric set of restaurant photographs"],
+    "avoidWhen": ["Images are attached to specific dishes or branches that need their own captions"],
+    "rendering": "server"
+  }
+}

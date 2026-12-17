@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "reviews.asymmetric",
+  "type": "reviews",
+  "variant": "asymmetric",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Guest Reviews",
+    "description": "Editorial quotation wall: a narrow heading column on the left and guest quotes on the right, both aligned to the page's shared two-column split with hairline rules and monospaced attributions.",
+    "useWhen": ["A page needs short guest testimonials with visible attribution"],
+    "avoidWhen": ["The page needs long-form editorial narrative instead of quotes"],
+    "rendering": "server"
+  }
+}

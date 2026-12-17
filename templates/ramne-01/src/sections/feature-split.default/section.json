@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "feature-split.default",
+  "type": "feature-split",
+  "variant": "default",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Split Craft Feature",
+    "description": "Full-bleed brick-red message panel beside a warm-toned photograph on a straight seam, with a centered headline, short paragraph, and one transition link.",
+    "useWhen": ["A craft, sourcing, or process story needs a bold graphic panel next to a single photograph"],
+    "avoidWhen": ["The page opener needs a poster print and photographic overlay"],
+    "rendering": "server"
+  }
+}

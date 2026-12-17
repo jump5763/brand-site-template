@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/photo-spread.contact-sheet",
+  "title": "Photo Contact Sheet",
+  "type": "object",
+  "required": ["id", "type", "variant", "content"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "const": "photo-spread" },
+    "variant": { "const": "contact-sheet" },
+    "content": {
+      "type": "object",
+      "required": ["title", "items"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "intro": { "type": "string", "minLength": 1 },
+        "items": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["number", "media", "size"],
+            "additionalProperties": false,
+            "properties": {
+              "number": { "type": "string", "minLength": 1 },
+              "media": {
+                "$ref": "https://codeforma.local/site-schema/core#/$defs/media"
+              },
+              "caption": { "type": "string", "minLength": 1 },
+              "size": {
+                "enum": ["wide", "small", "portrait", "close", "detail"]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

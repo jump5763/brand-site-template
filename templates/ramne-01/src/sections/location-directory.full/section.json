@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "location-directory.full",
+  "type": "location-directory",
+  "variant": "full",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Location Directory",
+    "description": "Page-opening branch directory with the page h1, region line, and a numbered five-location list carrying full addresses, day-by-day hours, phone numbers, and directions. The adjacent Google Maps frame starts fitted to all branches and follows the selected row, with an address fallback when the embed fails.",
+    "useWhen": ["A page is dedicated to finding every branch of the restaurant"],
+    "avoidWhen": ["A page only needs a compact branch teaser beside other content"],
+    "rendering": "client-island"
+  }
+}

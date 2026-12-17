@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/reviews.asymmetric",
+  "title": "Guest Reviews",
+  "type": "object",
+  "required": ["id", "type", "variant", "content"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "type": { "const": "reviews" },
+    "variant": { "const": "asymmetric" },
+    "content": {
+      "type": "object",
+      "required": ["title", "intro", "items"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "intro": { "type": "string", "minLength": 1 },
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["attribution", "quote"],
+            "additionalProperties": false,
+            "properties": {
+              "attribution": { "type": "string", "minLength": 1 },
+              "quote": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "editorial-story.centered",
+  "type": "editorial-story",
+  "variant": "centered",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Centered Origin Story",
+    "description": "Narrow centered narrative: a multi-line headline and a short reading column, set entirely in type with generous white space above and below.",
+    "useWhen": ["A story page needs one calm narrative passage carried by text alone"],
+    "avoidWhen": ["The narrative needs photographs or a two-column split"],
+    "rendering": "server"
+  }
+}
