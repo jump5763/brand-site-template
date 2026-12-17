@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "locations.index",
+  "type": "locations",
+  "variant": "index",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Locations Index",
+    "description": "Print-style anchored branch directory: sticky room navigation, then one full record per room with complete hours, address, tap-to-call, directions, ordering link, accessibility and parking notes, a room photograph and a full-width map band.",
+    "useWhen": ["The site needs the canonical branch records and a full branch-finding experience"],
+    "avoidWhen": ["A compact branch preview is enough, or the page is about a single venue"],
+    "rendering": "client-island"
+  }
+}

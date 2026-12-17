@@ -1,0 +1,15 @@
+{
+  "placement": "layout.header",
+  "id": "header.compact",
+  "type": "header",
+  "variant": "compact",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Compact Sticky Header",
+    "description": "One-line sticky header with the wordmark, primary navigation, a persistent order action, and a right-side slide-in drawer for navigation below the tablet breakpoint.",
+    "useWhen": ["Every page of the site shares one site-level header"],
+    "avoidWhen": ["The navigation belongs to a single Section rather than the site shell"],
+    "rendering": "client-island"
+  }
+}

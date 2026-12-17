@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "legal.document",
+  "type": "legal",
+  "variant": "document",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Legal Document",
+    "description": "Policy and legal copy in a single narrow reading column: page title, last-updated line, a short lead paragraph, then sections of paragraphs divided by hairline rules.",
+    "useWhen": [
+      "A page publishes a privacy policy, terms of service or another legal document read top to bottom",
+      "The whole page is one document, so the Section owns the page title"
+    ],
+    "avoidWhen": [
+      "The copy needs images, cards, accordions or more than one column",
+      "The text is marketing copy or a set of questions rather than a formal document"
+    ],
+    "rendering": "server"
+  }
+}

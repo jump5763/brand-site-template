@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/reviews.grid.schema.json",
+  "title": "Guest Reviews Grid",
+  "type": "object",
+  "required": ["title", "intro", "note", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "intro": { "type": "string", "minLength": 1 },
+    "note": { "type": "string", "minLength": 1 },
+    "items": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["quote", "attribution"],
+        "additionalProperties": false,
+        "properties": {
+          "quote": { "type": "string", "minLength": 1 },
+          "attribution": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

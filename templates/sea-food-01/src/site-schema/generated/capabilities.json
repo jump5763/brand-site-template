@@ -1,0 +1,959 @@
+[
+  {
+    "id": "dish.detail",
+    "type": "dish",
+    "variant": "detail",
+    "placement": "page",
+    "title": "Dish Detail",
+    "description": "Single-dish page: large photograph, cream information panel with the dish name, description, price and variants, a dish story set under the photograph, an Order online action with its note, and three other menu dishes recommended at the foot of the page. A back link returns to the dish's menu category.",
+    "useWhen": [
+      "A dedicated page must present one menu item and keep edits in the menu board"
+    ],
+    "avoidWhen": [
+      "The page is about a whole category or the restaurant itself"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "slug",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "back",
+        "required": true
+      },
+      {
+        "name": "order",
+        "required": true
+      },
+      {
+        "name": "orderNote",
+        "required": true,
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "id": "dishes.featured",
+    "type": "dishes",
+    "variant": "featured",
+    "placement": "page",
+    "title": "Featured Dishes",
+    "description": "Section heading plus three signature dishes resolved from the menu, placed in a staggered editorial grid.",
+    "useWhen": [
+      "A page needs three signature dishes with photographs, descriptions, and links to their detail pages"
+    ],
+    "avoidWhen": [
+      "The page needs a full category list or more than three dishes"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "dishes.pair",
+    "type": "dishes",
+    "variant": "pair",
+    "placement": "page",
+    "title": "Featured Dishes",
+    "description": "Centred introduction above two or three equally weighted dish columns drawn from the menu board: the dish name, a matched-crop photograph, one sentence and a link to the dish page.",
+    "useWhen": [
+      "Two or three signature dishes deserve equal weight on a calm, open background",
+      "Each dish already has its own detail page and menu-board entry"
+    ],
+    "avoidWhen": [
+      "More than three dishes need to be shown",
+      "The dishes should be presented as an asymmetric editorial grid"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "faq.index",
+    "type": "faq",
+    "variant": "index",
+    "placement": "page",
+    "title": "FAQ Index",
+    "description": "Authoritative grouped FAQ accordion in a narrow reading column, with a closing contact panel.",
+    "useWhen": [
+      "The site needs the complete question set grouped by visiting, ordering, and dietary needs"
+    ],
+    "avoidWhen": [
+      "A page needs only a short question preview or a step-by-step process"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "groups",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "contact",
+        "required": true,
+        "type": "object"
+      }
+    ]
+  },
+  {
+    "id": "faq.preview",
+    "type": "faq",
+    "variant": "preview",
+    "placement": "page",
+    "title": "FAQ Preview",
+    "description": "Split heading and accordion quoting a few answers resolved from the FAQ index.",
+    "useWhen": [
+      "A page needs three to five frequent questions that stay identical to the FAQ index"
+    ],
+    "avoidWhen": [
+      "The page needs the complete grouped question set"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "itemIds",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "faq.split",
+    "type": "faq",
+    "variant": "split",
+    "placement": "page",
+    "title": "Centred FAQ Preview",
+    "description": "A narrow centred column with a centred heading and short introduction, an accordion of selected answers drawn from the FAQ index, and a link through to the full FAQ page beneath them.",
+    "useWhen": [
+      "A few frequent questions should preview the full FAQ page in a calm, centred block",
+      "Visitors need a route from the preview into the complete answer list",
+      "No photograph is needed beside the questions"
+    ],
+    "avoidWhen": [
+      "Every question and answer must be shown in one place",
+      "Questions are grouped by category"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "itemIds",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "allFaq",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "footer.site",
+    "type": "footer",
+    "variant": "site",
+    "placement": "layout.footer",
+    "title": "Site Footer",
+    "description": "Full-bleed closing band centred on the wordmark: the fish illustration with the ordering action beneath it, contact details on one side, site navigation on the other, and a bottom row pairing the copyright line with the legal links in a right-aligned cluster.",
+    "useWhen": [
+      "Every page shares one closing band with the wordmark at its centre",
+      "Contact details and site navigation should balance around a centred illustration"
+    ],
+    "avoidWhen": [
+      "The closing band belongs to a single Page rather than the site shell",
+      "The footer must carry long multi-column link lists, a newsletter form or a booking form"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "brandName",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "navLabel",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "image",
+        "required": true
+      },
+      {
+        "name": "details",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "links",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "note",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "legalLinks",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "header.compact",
+    "type": "header",
+    "variant": "compact",
+    "placement": "layout.header",
+    "title": "Compact Sticky Header",
+    "description": "One-line sticky header with the wordmark, primary navigation, a persistent order action, and a right-side slide-in drawer for navigation below the tablet breakpoint.",
+    "useWhen": [
+      "Every page of the site shares one site-level header"
+    ],
+    "avoidWhen": [
+      "The navigation belongs to a single Section rather than the site shell"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "brandName",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "brandTarget",
+        "required": true
+      },
+      {
+        "name": "navLabel",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "mobileNavLabel",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "toggleLabel",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "closeLabel",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "order",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "hero.editorial",
+    "type": "hero",
+    "variant": "editorial",
+    "placement": "page",
+    "title": "Editorial Hero",
+    "description": "Page-opening eyebrow, display headline, introduction, primary action, and a two-photo strip with a dominant left frame.",
+    "useWhen": [
+      "A page opens with one message, one action, and one defining pair of photographs"
+    ],
+    "avoidWhen": [
+      "The opening needs a form, a carousel, or more than two images"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "eyebrow",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "actions",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "primaryImage",
+        "required": true
+      },
+      {
+        "name": "secondaryImage",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "hero.poster",
+    "type": "hero",
+    "variant": "poster",
+    "placement": "page",
+    "title": "Poster Hero",
+    "description": "Full-bleed opening photograph with a solid poster panel set over it: a stacked uppercase display headline, the restaurant label, one brand mark illustration, a single line of copy and one primary action.",
+    "useWhen": [
+      "A page opens with one poster-like statement set over a wide photograph",
+      "The headline works as two or three short stacked lines"
+    ],
+    "avoidWhen": [
+      "The opening needs a longer introduction or a second action",
+      "The page has no photograph strong enough to run full-bleed behind the panel"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "headline",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "brandName",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "brandTagline",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "image",
+        "required": true
+      },
+      {
+        "name": "mark",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "legal.document",
+    "type": "legal",
+    "variant": "document",
+    "placement": "page",
+    "title": "Legal Document",
+    "description": "Policy and legal copy in a single narrow reading column: page title, last-updated line, a short lead paragraph, then sections of paragraphs divided by hairline rules.",
+    "useWhen": [
+      "A page publishes a privacy policy, terms of service or another legal document read top to bottom",
+      "The whole page is one document, so the Section owns the page title"
+    ],
+    "avoidWhen": [
+      "The copy needs images, cards, accordions or more than one column",
+      "The text is marketing copy or a set of questions rather than a formal document"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "updated",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "sections",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "locations.index",
+    "type": "locations",
+    "variant": "index",
+    "placement": "page",
+    "title": "Locations Index",
+    "description": "Print-style anchored branch directory: sticky room navigation, then one full record per room with complete hours, address, tap-to-call, directions, ordering link, accessibility and parking notes, a room photograph and a full-width map band.",
+    "useWhen": [
+      "The site needs the canonical branch records and a full branch-finding experience"
+    ],
+    "avoidWhen": [
+      "A compact branch preview is enough, or the page is about a single venue"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "navLabel",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "mapTitlePrefix",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "branches",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "locations.picker",
+    "type": "locations",
+    "variant": "picker",
+    "placement": "page",
+    "title": "Location Picker",
+    "description": "Opaque white surface with a branch selector and a live map panel: choosing a branch updates its address, hours, phone, directions link and map together.",
+    "useWhen": [
+      "A site has several branches and one should be inspected with practical details",
+      "The map must follow the selected branch",
+      "Branch details need practical contact, hours and directions in one place"
+    ],
+    "avoidWhen": [
+      "Branches should be listed as a full index of cards",
+      "Only one branch exists"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "mapTitlePrefix",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "branchIds",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "allLocations",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "locations.preview",
+    "type": "locations",
+    "variant": "preview",
+    "placement": "page",
+    "title": "Locations Preview",
+    "description": "Compact branch selector synchronized with address, hours, phone, directions, and a map, resolved from the locations index.",
+    "useWhen": [
+      "A page needs branch switching in a narrow band and a link to the full locations page"
+    ],
+    "avoidWhen": [
+      "The page must show complete branch records, photographs, or practical notes"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "mapTitlePrefix",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "branchIds",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "allLocations",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "menu.board",
+    "type": "menu",
+    "variant": "board",
+    "placement": "page",
+    "title": "Full Menu Board",
+    "description": "Centered title and introduction above a sticky category bar and every category of the printed menu, with dish links, descriptions, and price lines.",
+    "useWhen": [
+      "The site needs one complete menu page with in-page category navigation"
+    ],
+    "avoidWhen": [
+      "A page only needs a few featured dishes or a single dish"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "navLabel",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "categories",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "reviews.grid",
+    "type": "reviews",
+    "variant": "grid",
+    "placement": "page",
+    "title": "Guest Reviews Grid",
+    "description": "Section heading beside six short guest quotes on pale blue surfaces with attribution lines.",
+    "useWhen": [
+      "A page needs exactly six guest reviews with attributions"
+    ],
+    "avoidWhen": [
+      "Reviews need verification, carousel behavior, or a different count"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "note",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "reviews.strip",
+    "type": "reviews",
+    "variant": "strip",
+    "placement": "page",
+    "title": "Reviews Strip",
+    "description": "Pale accent band opened by an oversized repeating headline strip that loops rightwards with no seam, followed by six short guest quotes in three columns by two rows, each with attribution and an optional branch.",
+    "useWhen": [
+      "Exactly six guest quotes should stay visible without a carousel",
+      "A large repeating headline should give the section printed-poster weight"
+    ],
+    "avoidWhen": [
+      "Reviews are anonymous or unverified and need different treatment",
+      "The quote list is longer than six entries"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "note",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "story.chapters",
+    "type": "story",
+    "variant": "chapters",
+    "placement": "page",
+    "title": "Photograph Story Panel",
+    "description": "Full-width story photograph, drifting slower than the page as a parallax layer, with a centred opaque panel holding a small label, a short centred lead, and hairline-separated editorial chapter rows with the chapter title in the left half and its paragraph in the right half.",
+    "useWhen": [
+      "A story page continues after a quiet opening with one defining photograph and three or four short chapters",
+      "The photograph should move slower than the page for a parallax effect"
+    ],
+    "avoidWhen": [
+      "The copy needs an image inside each chapter, or more than four chapters",
+      "Photographs on the page should sit still instead of moving at different speeds"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "label",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "lead",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "image",
+        "required": true
+      },
+      {
+        "name": "chapters",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "story.opening",
+    "type": "story",
+    "variant": "opening",
+    "placement": "page",
+    "title": "Story Opening",
+    "description": "Tall centred opening with a small brand emblem, an oversized page title and one short introduction, with generous open space above and below.",
+    "useWhen": [
+      "A story or editorial page opens on a quiet, centred statement before any photograph"
+    ],
+    "avoidWhen": [
+      "The opening must carry a photograph, an action, or a list"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "emblem",
+        "required": true
+      },
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "id": "story.overlay",
+    "type": "story",
+    "variant": "overlay",
+    "placement": "page",
+    "title": "Story Card over a Parallax Photograph",
+    "description": "A full-screen story photograph used as the section background, drifting slower than the page as a parallax layer while a white content card laid over its bottom-left scrolls normally with the page: a small secondary photograph, the story heading, one or two short paragraphs and a link to the full story. Nothing is pinned, so the following section simply continues the page flow.",
+    "useWhen": [
+      "A wide photograph can hold a full screen with the story excerpt laid over it",
+      "The photograph should move slower than the page for a parallax effect",
+      "The story needs a short excerpt and a link to its own page"
+    ],
+    "avoidWhen": [
+      "The whole story should be readable inline",
+      "Photographs on the page should sit still instead of moving at different speeds"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "paragraphs",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "image",
+        "required": true
+      },
+      {
+        "name": "detailImage",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "story.principles",
+    "type": "story",
+    "variant": "principles",
+    "placement": "page",
+    "title": "Three Principles",
+    "description": "Centred label and statement above three equal-width bordered cards, each carrying a card title, a hairline divider, a paragraph and an optional compact pill action aligned to the bottom of the card.",
+    "useWhen": [
+      "Three comparable practices or principles need equal visual weight below a centred introduction"
+    ],
+    "avoidWhen": [
+      "There are more than three items, or the content needs photographs"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "label",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "statement",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "story.team",
+    "type": "story",
+    "variant": "team",
+    "placement": "page",
+    "title": "Kitchen Team",
+    "description": "Borderless list of the people behind the kitchen: role, name and a short note, set beside an editorial heading.",
+    "useWhen": [
+      "A story page needs to introduce three or more named people"
+    ],
+    "avoidWhen": [
+      "The content is quotations rather than people, or belongs to the page-opening hero"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "members",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "story.teaser",
+    "type": "story",
+    "variant": "teaser",
+    "placement": "page",
+    "title": "Story Teaser Band",
+    "description": "Full-width tinted band that introduces the restaurant's story with copy at the upper left and a square photograph at the lower right.",
+    "useWhen": [
+      "A page needs a quiet editorial pause that links to the story page"
+    ],
+    "avoidWhen": [
+      "The page needs the complete story, team, or multiple photographs"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "image",
+        "required": true
+      },
+      {
+        "name": "caption",
+        "required": false,
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "id": "story.timeline",
+    "type": "story",
+    "variant": "timeline",
+    "placement": "page",
+    "title": "Story Timeline",
+    "description": "Story chapter with an editorial heading, introduction and portrait photograph on the left and a hairline-separated list of time-stamped steps on the right; the left column sticks while the list scrolls on desktop.",
+    "useWhen": [
+      "A story page walks through a process or a history in a fixed order",
+      "Four to six short steps each need a time or stage label"
+    ],
+    "avoidWhen": [
+      "The page needs one paragraph of story with a single photograph",
+      "The content is a set of named people rather than steps"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "image",
+        "required": false
+      },
+      {
+        "name": "caption",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "entries",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  }
+]

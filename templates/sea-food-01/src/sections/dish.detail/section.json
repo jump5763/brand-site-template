@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "dish.detail",
+  "type": "dish",
+  "variant": "detail",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Dish Detail",
+    "description": "Single-dish page: large photograph, cream information panel with the dish name, description, price and variants, a dish story set under the photograph, an Order online action with its note, and three other menu dishes recommended at the foot of the page. A back link returns to the dish's menu category.",
+    "useWhen": ["A dedicated page must present one menu item and keep edits in the menu board"],
+    "avoidWhen": ["The page is about a whole category or the restaurant itself"],
+    "rendering": "server"
+  }
+}

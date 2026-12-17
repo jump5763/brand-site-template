@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "story.opening",
+  "type": "story",
+  "variant": "opening",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Story Opening",
+    "description": "Tall centred opening with a small brand emblem, an oversized page title and one short introduction, with generous open space above and below.",
+    "useWhen": ["A story or editorial page opens on a quiet, centred statement before any photograph"],
+    "avoidWhen": ["The opening must carry a photograph, an action, or a list"],
+    "rendering": "server"
+  }
+}

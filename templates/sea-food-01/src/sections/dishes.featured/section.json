@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "dishes.featured",
+  "type": "dishes",
+  "variant": "featured",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Featured Dishes",
+    "description": "Section heading plus three signature dishes resolved from the menu, placed in a staggered editorial grid.",
+    "useWhen": ["A page needs three signature dishes with photographs, descriptions, and links to their detail pages"],
+    "avoidWhen": ["The page needs a full category list or more than three dishes"],
+    "rendering": "server"
+  }
+}

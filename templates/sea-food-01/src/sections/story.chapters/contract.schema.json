@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/story.chapters.schema.json",
+  "title": "Photograph Story Panel",
+  "type": "object",
+  "required": ["label", "lead", "image", "chapters"],
+  "additionalProperties": false,
+  "properties": {
+    "label": { "type": "string", "minLength": 1 },
+    "lead": { "type": "string", "minLength": 1 },
+    "image": { "$ref": "https://codeforma.local/site-schema/core#/$defs/media" },
+    "chapters": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["title", "paragraph"],
+        "additionalProperties": false,
+        "properties": {
+          "title": { "type": "string", "minLength": 1 },
+          "paragraph": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

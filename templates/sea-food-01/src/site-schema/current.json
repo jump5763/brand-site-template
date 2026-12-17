@@ -1,0 +1,1979 @@
+{
+  "siteId": "salt-and-tide",
+  "siteUrl": "https://saltandtide.example.com",
+  "theme": {
+    "fonts": {
+      "heading": "Instrument Serif",
+      "typography": "Source Sans 3"
+    },
+    "colors": {
+      "background": "#FFFFFF",
+      "foreground": "#22303C",
+      "card": "#EBFAFF",
+      "cardForeground": "#22303C",
+      "popover": "#FFFFFF",
+      "popoverForeground": "#22303C",
+      "primary": "#1059A2",
+      "primaryForeground": "#FFFFFF",
+      "secondary": "#EBFAFF",
+      "secondaryForeground": "#1059A2",
+      "muted": "#FFFFFF",
+      "mutedForeground": "#55636E",
+      "accent": "#EBFAFF",
+      "accentForeground": "#1059A2",
+      "destructive": "#A3271F",
+      "destructiveForeground": "#FFFFFF",
+      "border": "#C9D8E5",
+      "input": "#8FA9BE",
+      "ring": "#1059A2"
+    }
+  },
+  "layout": {
+    "header": {
+      "id": "site-header",
+      "type": "header",
+      "variant": "compact",
+      "content": {
+        "brandName": "Salt & Tide",
+        "brandTarget": { "kind": "page", "pageId": "home" },
+        "navLabel": "Primary",
+        "mobileNavLabel": "Primary, compact",
+        "toggleLabel": "Open navigation",
+        "closeLabel": "Close navigation",
+        "items": [
+          { "id": "home", "label": "Home", "target": { "kind": "page", "pageId": "home" } },
+          { "id": "menu", "label": "Menu", "target": { "kind": "page", "pageId": "menu" } },
+          { "id": "our-story", "label": "Our Story", "target": { "kind": "page", "pageId": "story" } },
+          { "id": "locations", "label": "Locations", "target": { "kind": "page", "pageId": "locations" } }
+        ],
+        "order": {
+          "label": "Order Online",
+          "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+        }
+      }
+    },
+    "footer": {
+      "id": "site-footer",
+      "type": "footer",
+      "variant": "site",
+      "content": {
+        "brandName": "Salt & Tide",
+        "navLabel": "Footer",
+        "image": {
+          "kind": "image",
+          "path": "/media/salt-and-tide-fish.png",
+          "alt": ""
+        },
+        "details": [
+          {
+            "title": "Hours at Fort Point",
+            "lines": ["Tue – Thu, 12pm – 9pm", "Fri – Sat, 12pm – 10pm", "Sun, 12pm – 8pm", "Closed Mondays"]
+          },
+          {
+            "title": "Find us",
+            "lines": ["312 Congress Street", "Fort Point, Boston, MA 02210", "(617) 555-0143"]
+          }
+        ],
+        "action": { "label": "Order online", "target": { "kind": "external", "href": "https://order.saltandtide.example.com" } },
+        "links": [
+          { "label": "Home", "target": { "kind": "page", "pageId": "home" } },
+          { "label": "Menu", "target": { "kind": "page", "pageId": "menu" } },
+          { "label": "Our Story", "target": { "kind": "page", "pageId": "story" } },
+          { "label": "Locations", "target": { "kind": "page", "pageId": "locations" } },
+          { "label": "FAQ", "target": { "kind": "page", "pageId": "faq" } }
+        ],
+        "note": "© 2026 Salt & Tide. All rights reserved.",
+        "legalLinks": [
+          { "label": "Privacy Policy", "target": { "kind": "page", "pageId": "privacy-policy" } },
+          { "label": "Terms of Service", "target": { "kind": "page", "pageId": "terms-of-service" } },
+          { "label": "Powered by Connexup", "target": { "kind": "external", "href": "https://www.connexup.ai/" } }
+        ]
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "metadata": {
+        "title": "Salt & Tide — Seafood from the Fort Point waterfront",
+        "description": "Oysters shucked to order, day-boat fish cooked over oak, and a short coastal wine list at Salt & Tide, Fort Point, Boston.",
+        "canonicalPath": "/",
+        "robots": { "index": true, "follow": true },
+        "structuredData": {
+          "@context": "https://schema.org",
+          "@type": "Restaurant",
+          "name": "Salt & Tide",
+          "url": "https://saltandtide.example.com/",
+          "description": "Seafood room in Fort Point, Boston: oysters shucked to order, day-boat fish over oak, and three sister rooms along the coast.",
+          "servesCuisine": "Seafood",
+          "priceRange": "$$$",
+          "telephone": "+1-617-555-0143",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "312 Congress Street",
+            "addressLocality": "Boston",
+            "addressRegion": "MA",
+            "postalCode": "02210",
+            "addressCountry": "US"
+          }
+        }
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "type": "hero",
+          "variant": "poster",
+          "content": {
+            "headline": ["Seafood", "Worth", "Sharing"],
+            "brandName": "Salt & Tide",
+            "brandTagline": "Seafood Restaurant",
+            "description": "Start with something from the raw bar, then pass the plates.",
+            "action": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "image": {
+              "kind": "image",
+              "path": "/media/0c6ae0b7-1858-4d89-afe7-c99a3f41d4b3-mike-bergmann-tHjXXy1kk_Q-unsplash.jpg",
+              "alt": "A table of shared seafood plates and glasses, mid-meal"
+            },
+            "mark": {
+              "kind": "image",
+              "path": "/media/salt-and-tide-seagull.png",
+              "alt": ""
+            }
+          }
+        },
+        {
+          "id": "featured-dishes",
+          "type": "dishes",
+          "variant": "pair",
+          "content": {
+            "title": "From the Menu",
+            "intro": "Three plates that stay on the list all season. The rest is written each morning after the boats unload.",
+            "action": {
+              "label": "Explore the full menu",
+              "target": { "kind": "page", "pageId": "menu" }
+            },
+            "items": [
+              { "slug": "oysters-half-dozen" },
+              { "slug": "whole-roasted-branzino" },
+              { "slug": "seared-scallops" }
+            ]
+          }
+        },
+        {
+          "id": "story-teaser",
+          "type": "story",
+          "variant": "overlay",
+          "content": {
+            "title": "Our Story",
+            "paragraphs": [
+              "Before there was a dining room, there was a marble counter, four stools, and a hand-lettered board of whatever came off the boat that morning.",
+              "The counter is still there, and so is the board. We buy whole fish from day boats, cook it over oak, and write the list around what the water gives us."
+            ],
+            "action": { "label": "Read our story", "target": { "kind": "page", "pageId": "story" } },
+            "image": {
+              "kind": "image",
+              "path": "/media/abf93da7-8725-4507-a2d5-66c6918b0e4b-natalie-sum-PyM76hk-M34-unsplash.jpg",
+              "alt": "A table of shared seafood plates and glasses, mid-meal"
+            },
+            "detailImage": {
+              "kind": "image",
+              "path": "/media/8538dd97-90df-431d-8fa0-ec87ac190c08-haberdoedas-fc5plQ3u-lk-unsplash.jpg",
+              "alt": "The bar at the Salt & Tide room, lit for the evening service"
+            }
+          }
+        },
+        {
+          "id": "locations-preview",
+          "type": "locations",
+          "variant": "picker",
+          "content": {
+            "title": "Find a Salt & Tide",
+            "intro": "Four rooms, four kitchens, one fish list. Choose the room you are heading to for hours, the phone number and directions.",
+            "mapTitlePrefix": "Map of",
+            "branchIds": ["fort-point", "old-port", "providence", "nantucket"],
+            "allLocations": {
+              "label": "View all locations",
+              "target": { "kind": "page", "pageId": "locations" }
+            }
+          }
+        },
+        {
+          "id": "faq-preview",
+          "type": "faq",
+          "variant": "split",
+          "content": {
+            "title": "Good to Know",
+            "intro": "The questions the host stand answers most often. The full list covers ordering, gift cards and dietary needs.",
+            "itemIds": ["walk-ins", "reservations", "pickup-delivery", "allergens"],
+            "allFaq": { "label": "View all questions", "target": { "kind": "page", "pageId": "faq" } }
+          }
+        },
+        {
+          "id": "reviews",
+          "type": "reviews",
+          "variant": "strip",
+          "content": {
+            "title": "What our guests say",
+            "note": "Guest quotes are placeholder copy written for this demonstration site. Replace each one with an approved review from your booking or review platform before launch.",
+            "items": [
+              {
+                "quote": "The oysters were the coldest, cleanest I have had in Boston, and the room never once felt rushed.",
+                "attribution": "Guest review",
+                "branch": "Fort Point"
+              },
+              {
+                "quote": "We came for one plate of scallops and stayed for the whole wine list.",
+                "attribution": "Guest review",
+                "branch": "Old Port"
+              },
+              {
+                "quote": "The branzino arrives whole, head on, and the server tells you exactly where to start.",
+                "attribution": "Guest review",
+                "branch": "College Hill"
+              },
+              {
+                "quote": "We booked the raw bar for a birthday. They shucked in front of us and never moved us along.",
+                "attribution": "Guest review",
+                "branch": "Straight Wharf"
+              },
+              {
+                "quote": "Best lobster roll in the city, and the griddled milk bun is the whole reason.",
+                "attribution": "Guest review",
+                "branch": "Fort Point"
+              },
+              {
+                "quote": "Market price felt honest here, and the halibut was worth the ticket.",
+                "attribution": "Guest review",
+                "branch": "Old Port"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu",
+      "path": "/menu",
+      "metadata": {
+        "title": "Menu — Salt & Tide",
+        "description": "The full Salt & Tide menu: raw bar, small plates, seafood mains, sides, desserts and drinks, written each morning after the boats unload.",
+        "canonicalPath": "/menu",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "menu",
+          "type": "menu",
+          "variant": "board",
+          "content": {
+            "title": "The menu",
+            "intro": "Written each morning after the boats unload. Dishes change with the catch, so a few lines are priced by weight and marked market price.",
+            "navLabel": "Menu categories",
+            "categories": [
+              {
+                "id": "raw-bar",
+                "name": "Raw Bar",
+                "intro": "Shucked to order at the cold counter. Ask for the day's list before you decide.",
+                "items": [
+                  {
+                    "slug": "oysters-half-dozen",
+                    "name": "Half Dozen Oysters",
+                    "description": "Six East Coast oysters shucked to order, with red wine mignonette and lemon.",
+                    "story": "The oysters are chosen from whatever the day boats land, then opened behind the cold counter as the order comes in. Mignonette and lemon are all they need, and the shucker will name the beds if asked.",
+                    "variants": [
+                      { "label": "Half dozen", "price": "$21" },
+                      { "label": "Dozen", "price": "$38" }
+                    ],
+                    "image": {
+                      "kind": "image",
+                      "path": "/media/7598469f-03fa-4c44-9a3f-69d72989d313-maya-katkova-fm2K_Nmm4Iw-unsplash.jpg",
+                      "alt": "Oysters on crushed ice with lemon wedges"
+                    },
+                    "ingredients": ["East Coast oysters", "red wine mignonette", "lemon"],
+                    "dietary": ["Gluten-free"],
+                    "allergens": ["Mollusks", "Sulfites"]
+                  },
+                  {
+                    "slug": "tuna-crudo",
+                    "name": "Yellowfin Tuna Crudo",
+                    "description": "Line-caught tuna, blood orange, pink peppercorn and olive oil.",
+                    "story": "Yellowfin arrives whole and is cut to order, so the plate keeps the grain of the fish rather than a pressed edge. Blood orange and pink peppercorn cut through the oil without hiding the flesh.",
+                    "price": "$19",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Sliced raw fish plated with citrus and herbs"
+                    },
+                    "ingredients": ["yellowfin tuna", "blood orange", "pink peppercorn", "olive oil"],
+                    "dietary": ["Gluten-free", "Dairy-free"],
+                    "allergens": ["Fish"]
+                  },
+                  {
+                    "slug": "shrimp-cocktail",
+                    "name": "Chilled Shrimp Cocktail",
+                    "description": "Poached Gulf shrimp, horseradish cocktail sauce and shaved celery.",
+                    "story": "Gulf shrimp are poached gently and chilled before service, which keeps them sweet and firm enough to hold the sauce. Horseradish is grated fresh each afternoon, and shaved celery goes on top for crunch.",
+                    "price": "$17",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Plated seafood with herbs and lemon"
+                    },
+                    "ingredients": ["Gulf shrimp", "horseradish", "tomato", "celery"],
+                    "dietary": ["Dairy-free"],
+                    "allergens": ["Crustaceans"]
+                  },
+                  {
+                    "slug": "razor-clam-ceviche",
+                    "name": "Razor Clam Ceviche",
+                    "description": "Razor clams cured in lime with red onion, chili and coriander.",
+                    "story": "Razor clams are opened and sliced the same morning they reach the kitchen, then cured briefly so the texture stays firm. Lime, chili and coriander do the rest of the work, with nothing creamy in the way.",
+                    "price": "$18",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Cured shellfish with citrus and herbs"
+                    },
+                    "ingredients": ["razor clams", "lime", "red onion", "chili", "coriander"],
+                    "dietary": ["Gluten-free", "Dairy-free"],
+                    "allergens": ["Mollusks"]
+                  },
+                  {
+                    "slug": "bay-scallop-crudo",
+                    "name": "Bay Scallop Crudo",
+                    "description": "Sweet bay scallops, pink grapefruit, chive oil and flaked salt.",
+                    "story": "Bay scallops are sweet enough to serve raw, so the kitchen keeps the plate spare. Pink grapefruit, chive oil and a little flaked salt give the shellfish a bright edge instead of coating it.",
+                    "price": "$19",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Sliced raw scallops with citrus"
+                    },
+                    "ingredients": ["bay scallops", "grapefruit", "chive", "olive oil", "sea salt"],
+                    "dietary": ["Gluten-free", "Dairy-free"],
+                    "allergens": ["Mollusks"]
+                  }
+                ]
+              },
+              {
+                "id": "small-plates",
+                "name": "Small Plates",
+                "intro": "Plates for the middle of the table. Two or three per person is a good start.",
+                "items": [
+                  {
+                    "slug": "clam-chowder",
+                    "name": "New England Clam Chowder",
+                    "description": "Cherrystone clams, smoked pork, potato and thyme.",
+                    "story": "Cherrystone clams are steamed for their brine, which becomes the base of the pot along with smoked pork and thyme. It is built in small batches through the afternoon and finished with cream at the pass.",
+                    "price": "$14",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Creamy chowder in a shallow bowl"
+                    },
+                    "ingredients": ["Cherrystone clams", "smoked pork", "potato", "thyme", "cream"],
+                    "allergens": ["Mollusks", "Milk", "Gluten"]
+                  },
+                  {
+                    "slug": "grilled-octopus",
+                    "name": "Grilled Octopus",
+                    "description": "Charred over oak with smoked paprika, crushed potato and salsa verde.",
+                    "story": "Octopus is braised until tender, then finished over oak so the edges catch and crisp. Crushed potato, smoked paprika and salsa verde sit underneath to take up what comes off the grill.",
+                    "price": "$18",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Charred seafood plate with greens"
+                    },
+                    "ingredients": ["octopus", "potato", "smoked paprika", "parsley", "capers"],
+                    "dietary": ["Gluten-free"],
+                    "allergens": ["Mollusks"]
+                  },
+                  {
+                    "slug": "cod-croquettes",
+                    "name": "Salt Cod Croquettes",
+                    "description": "Three croquettes with saffron aioli and pickled lemon.",
+                    "story": "Salt cod is soaked back to condition, folded with potato, then fried to order so the crust stays thin. Saffron aioli and pickled lemon give the croquettes something sharp to lean against.",
+                    "price": "$12",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Golden fried croquettes with a small bowl of aioli"
+                    },
+                    "ingredients": ["salt cod", "potato", "saffron", "lemon", "egg"],
+                    "allergens": ["Fish", "Gluten", "Egg"]
+                  },
+                  {
+                    "slug": "crispy-smelts",
+                    "name": "Crispy Smelts",
+                    "description": "Six whole smelts in a cornmeal crust with lemon and tartar sauce.",
+                    "story": "Smelts are cleaned in the morning and rolled in cornmeal just before they meet the oil, which keeps the coating light. They are served whole, with lemon and tartar sauce for dipping.",
+                    "price": "$14",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Crisp fried fish with lemon wedges"
+                    },
+                    "ingredients": ["smelts", "cornmeal", "egg", "lemon", "capers"],
+                    "allergens": ["Fish", "Egg", "Gluten"]
+                  },
+                  {
+                    "slug": "mussels-marinieres",
+                    "name": "Mussels Marinières",
+                    "description": "Prince Edward Island mussels steamed in white wine with shallot and parsley.",
+                    "story": "Island mussels are purged and checked one by one before they go into the pot with shallot and white wine. The broth stays lean rather than creamy, which is why a slice of grilled bread is worth adding.",
+                    "price": "$17",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Mussels in a shallow bowl of broth"
+                    },
+                    "ingredients": ["mussels", "white wine", "shallot", "parsley", "butter"],
+                    "dietary": ["Gluten-free"],
+                    "allergens": ["Mollusks", "Milk", "Sulfites"]
+                  }
+                ]
+              },
+              {
+                "id": "seafood-mains",
+                "name": "Seafood Mains",
+                "intro": "Whole fish and shellfish from the wood-fired oven and the plancha.",
+                "items": [
+                  {
+                    "slug": "whole-roasted-branzino",
+                    "name": "Whole Roasted Branzino",
+                    "description": "A one-pound branzino baked over oak with fennel, lemon and olive oil.",
+                    "story": "Branzino is bought by weight and roasted whole over oak with fennel, lemon and olive oil in the cavity. The fish is left on the bone, which keeps the flesh wet and the collar worth picking at.",
+                    "marketPrice": true,
+                    "image": {
+                      "kind": "image",
+                      "path": "/media/359f0516-6c98-4581-842f-732949ee012a-alex-teixeira-N8-bMqUMS8g-unsplash.jpg",
+                      "alt": "Whole roasted fish with lemon and herbs on a plate"
+                    },
+                    "ingredients": ["branzino", "fennel", "lemon", "olive oil", "sea salt"],
+                    "dietary": ["Gluten-free", "Dairy-free"],
+                    "allergens": ["Fish"]
+                  },
+                  {
+                    "slug": "maine-lobster-roll",
+                    "name": "Maine Lobster Roll",
+                    "description": "Warm knuckle and claw meat, drawn butter, on a griddled milk bun, with salt potatoes.",
+                    "story": "Lobster is steamed and picked in house, so the roll uses knuckle and claw meat rather than a shredded mix. Butter is drawn for dipping, the bun is griddled, and salt potatoes come on the side.",
+                    "variants": [
+                      { "label": "Single roll", "price": "$28" },
+                      { "label": "Double roll", "price": "$42" }
+                    ],
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1553621042-f6e147245754?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Lobster roll on a griddled bun with a side of potatoes"
+                    },
+                    "ingredients": ["Maine lobster", "butter", "milk bun", "chive", "potato"],
+                    "allergens": ["Crustaceans", "Milk", "Gluten", "Egg"]
+                  },
+                  {
+                    "slug": "seared-scallops",
+                    "name": "Seared Diver Scallops",
+                    "description": "Four dry-packed scallops with corn purée, brown butter and chives.",
+                    "story": "Diver scallops are dry-packed, which means no solution and a hard sear in a hot pan. Corn purée and brown butter follow them onto the plate, with chives cut at the last moment.",
+                    "price": "$34",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Seared scallops on a pale purée"
+                    },
+                    "ingredients": ["diver scallops", "corn", "butter", "chive", "lemon"],
+                    "dietary": ["Gluten-free"],
+                    "allergens": ["Mollusks", "Milk"]
+                  },
+                  {
+                    "slug": "atlantic-halibut",
+                    "name": "Atlantic Halibut",
+                    "description": "Thick-cut halibut roasted on the bone with cockles and sea beans.",
+                    "story": "Halibut is cut thick on the bone and roasted so the centre stays glassy while the outside browns. Cockles and sea beans bring brine and green crunch, and the pan juices are spooned over the top.",
+                    "marketPrice": true,
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Roasted white fish fillet with shellfish and greens"
+                    },
+                    "ingredients": ["halibut", "cockles", "sea beans", "butter", "vermouth"],
+                    "dietary": ["Gluten-free"],
+                    "allergens": ["Fish", "Mollusks", "Milk"]
+                  },
+                  {
+                    "slug": "wood-grilled-swordfish",
+                    "name": "Wood-Grilled Swordfish",
+                    "description": "Center-cut swordfish with romesco, charred lemon and sea beans.",
+                    "story": "Swordfish is cut from the centre of the loin and grilled over oak, where the fat bastes the flesh as it cooks. Romesco, charred lemon and sea beans carry the smoke without burying the fish.",
+                    "price": "$36",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Grilled fish steak with sauce and greens"
+                    },
+                    "ingredients": ["swordfish", "romesco", "lemon", "sea beans", "olive oil"],
+                    "dietary": ["Gluten-free"],
+                    "allergens": ["Fish", "Tree nuts", "Milk"]
+                  }
+                ]
+              },
+              {
+                "id": "sides",
+                "name": "Sides",
+                "intro": "For the table, not for the plate.",
+                "items": [
+                  {
+                    "slug": "charred-broccolini",
+                    "name": "Charred Broccolini",
+                    "description": "Wood oven, garlic, chili and lemon.",
+                    "story": "Broccolini goes into the wood oven hot enough to blister the stalks before they soften all the way through. Garlic, chili and lemon are tossed in at the end, so the plate keeps its bite.",
+                    "price": "$9",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Charred green vegetables on a plate"
+                    },
+                    "ingredients": ["broccolini", "garlic", "chili", "lemon", "olive oil"],
+                    "dietary": ["Vegan", "Gluten-free"],
+                    "allergens": []
+                  },
+                  {
+                    "slug": "salt-baked-potatoes",
+                    "name": "Salt-Baked Potatoes",
+                    "description": "Crushed with cultured butter, chive and flaked salt.",
+                    "story": "Potatoes are baked in a salt crust, then crushed while they are still hot so the flesh stays uneven and open. Cultured butter is folded through at the pass, with chive and a last pinch of flaked salt.",
+                    "price": "$8",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Bowl of crushed potatoes with herbs"
+                    },
+                    "ingredients": ["potato", "cultured butter", "chive", "sea salt"],
+                    "dietary": ["Vegetarian", "Gluten-free"],
+                    "allergens": ["Milk"]
+                  },
+                  {
+                    "slug": "grilled-sourdough",
+                    "name": "Grilled Sourdough",
+                    "description": "Two slices from the wood oven with seaweed butter.",
+                    "story": "The starter is kept going in the kitchen and the loaf is sliced thick before it goes into the wood oven. Seaweed butter melts into the char, which is why two slices rarely cover the table.",
+                    "price": "$6",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Sliced sourdough bread with butter"
+                    },
+                    "ingredients": ["sourdough", "cultured butter", "dulse"],
+                    "dietary": ["Vegetarian"],
+                    "allergens": ["Gluten", "Milk"]
+                  },
+                  {
+                    "slug": "little-gem-salad",
+                    "name": "Little Gem Salad",
+                    "description": "Buttermilk dressing, radish, dill and toasted breadcrumbs.",
+                    "story": "Little gem lettuce is separated, washed cold and kept crisp until the plate is called. Buttermilk dressing, radish, dill and toasted breadcrumbs give it enough weight to sit beside grilled fish.",
+                    "price": "$10",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Green salad with radish and herbs"
+                    },
+                    "ingredients": ["little gem lettuce", "buttermilk", "radish", "dill", "breadcrumbs"],
+                    "dietary": ["Vegetarian"],
+                    "allergens": ["Milk", "Gluten"]
+                  },
+                  {
+                    "slug": "wood-oven-carrots",
+                    "name": "Wood Oven Carrots",
+                    "description": "Roasted with honey, cumin and whipped ricotta.",
+                    "story": "Carrots are roasted whole in the wood oven until the sugars catch, then finished with honey and cumin. Whipped ricotta and marjoram go underneath, which keeps the sweetness in balance.",
+                    "price": "$10",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Roasted carrots on a plate"
+                    },
+                    "ingredients": ["carrots", "honey", "cumin", "ricotta", "marjoram"],
+                    "dietary": ["Vegetarian", "Gluten-free"],
+                    "allergens": ["Milk"]
+                  }
+                ]
+              },
+              {
+                "id": "desserts",
+                "name": "Desserts",
+                "intro": "Made each afternoon. The list is short on purpose.",
+                "items": [
+                  {
+                    "slug": "lemon-buttermilk-pie",
+                    "name": "Lemon Buttermilk Pie",
+                    "description": "Cold cream, candied lemon and a short crust.",
+                    "story": "The custard is baked low and chilled overnight so the slice cuts clean and stays cold on the plate. Candied lemon and a short crust keep it sharp enough to close out a rich meal.",
+                    "price": "$11",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Slice of pale custard pie with cream"
+                    },
+                    "ingredients": ["buttermilk", "lemon", "egg", "wheat flour", "cream"],
+                    "dietary": ["Vegetarian"],
+                    "allergens": ["Gluten", "Milk", "Egg"]
+                  },
+                  {
+                    "slug": "dark-chocolate-tart",
+                    "name": "Dark Chocolate Tart",
+                    "description": "Seventy percent chocolate, olive oil and flaked salt.",
+                    "story": "Chocolate at seventy percent is set with olive oil rather than cream, which gives the tart a dense, silky centre. Flaked salt goes on while it is still warm and stays visible on the surface.",
+                    "price": "$12",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Dark chocolate tart dusted with salt"
+                    },
+                    "ingredients": ["dark chocolate", "olive oil", "egg", "wheat flour", "sea salt"],
+                    "dietary": ["Vegetarian"],
+                    "allergens": ["Gluten", "Milk", "Egg"]
+                  },
+                  {
+                    "slug": "affogato",
+                    "name": "Affogato",
+                    "description": "Vanilla gelato, a double espresso and amaretti on the side.",
+                    "story": "Vanilla gelato is churned in house and scooped to order, so it holds long enough to take the coffee. The espresso is pulled at the bar and poured at the table, with amaretti alongside.",
+                    "price": "$9",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Coffee poured over a glass of gelato"
+                    },
+                    "ingredients": ["vanilla gelato", "espresso", "amaretti", "milk"],
+                    "dietary": ["Vegetarian"],
+                    "allergens": ["Milk", "Gluten", "Egg"]
+                  },
+                  {
+                    "slug": "salted-caramel-pudding",
+                    "name": "Salted Caramel Pudding",
+                    "description": "Burnt sugar custard, flaked salt and a spoon of whipped cream.",
+                    "story": "Sugar is taken past amber before the cream goes in, which gives the custard its bitter edge. It sets in small moulds each afternoon and is served cold with whipped cream and flaked salt.",
+                    "price": "$10",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Custard pudding with cream and caramel"
+                    },
+                    "ingredients": ["sugar", "cream", "egg", "butter", "sea salt"],
+                    "dietary": ["Vegetarian", "Gluten-free"],
+                    "allergens": ["Milk", "Egg"]
+                  }
+                ]
+              },
+              {
+                "id": "drinks",
+                "name": "Drinks",
+                "intro": "A short coastal wine list, beer on draft and low-ABV spritzes.",
+                "items": [
+                  {
+                    "slug": "house-picpoul",
+                    "name": "Picpoul de Pinet, House White",
+                    "description": "Crisp Languedoc white, poured by the glass or the bottle.",
+                    "story": "Picpoul de Pinet is grown close to the Mediterranean, and its salt and citrus suit the raw bar. It is poured by the glass or opened by the bottle, and the rest of the list follows that same idea.",
+                    "variants": [
+                      { "label": "Glass", "price": "$12" },
+                      { "label": "Bottle", "price": "$48" }
+                    ],
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Glass of white wine on a bar top"
+                    },
+                    "ingredients": ["Picpoul de Pinet"],
+                    "dietary": ["Vegan"],
+                    "allergens": ["Sulfites"]
+                  },
+                  {
+                    "slug": "harbor-lager",
+                    "name": "Harbor Lager, Draft",
+                    "description": "Bright, dry pilsner brewed eight miles from the dining room.",
+                    "story": "The lager comes from a brewery a few miles inland and is served cold and dry, with a hop bite that clears the palate. It sits on draft beside the wine list rather than in place of it.",
+                    "price": "$8",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Draft beer in a stemmed glass"
+                    },
+                    "ingredients": ["barley", "hops", "water", "yeast"],
+                    "dietary": ["Vegan"],
+                    "allergens": ["Gluten"]
+                  },
+                  {
+                    "slug": "rhubarb-spritz",
+                    "name": "Rhubarb Spritz",
+                    "description": "Rhubarb cordial, prosecco, soda and grapefruit.",
+                    "story": "Rhubarb is cooked down into a cordial each week and topped with prosecco, soda and grapefruit. It is low in alcohol and sharp enough to open a meal or to finish one.",
+                    "price": "$13",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Pink spritz in a wine glass"
+                    },
+                    "ingredients": ["rhubarb cordial", "prosecco", "soda", "grapefruit"],
+                    "dietary": ["Vegan", "Gluten-free"],
+                    "allergens": ["Sulfites"]
+                  },
+                  {
+                    "slug": "coastal-negroni",
+                    "name": "Coastal Negroni",
+                    "description": "Barrel-aged gin, bitter orange, sweet vermouth and grapefruit peel.",
+                    "story": "The gin is aged in barrel before it meets bitter orange and sweet vermouth, which rounds off the usual edges. Grapefruit peel is expressed over the top, and the drink is stirred rather than shaken.",
+                    "price": "$15",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Amber cocktail in a tumbler with a citrus peel"
+                    },
+                    "ingredients": ["gin", "bitter orange", "sweet vermouth", "grapefruit peel"],
+                    "dietary": ["Vegan", "Gluten-free"],
+                    "allergens": ["Sulfites"]
+                  },
+                  {
+                    "slug": "grapefruit-rosemary-soda",
+                    "name": "Grapefruit Rosemary Soda",
+                    "description": "Pressed grapefruit, rosemary syrup and soda over ice.",
+                    "story": "Grapefruit is pressed to order and shaken with rosemary syrup that the bar steeps in advance. Soda and ice finish it, giving a drink with the bitterness of the raw bar and no alcohol.",
+                    "price": "$6",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80",
+                      "alt": "Pale soda in a glass with citrus and rosemary"
+                    },
+                    "ingredients": ["grapefruit", "rosemary", "sugar", "soda water"],
+                    "dietary": ["Vegan", "Gluten-free"],
+                    "allergens": []
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "story",
+      "path": "/our-story",
+      "metadata": {
+        "title": "Our Story — Salt & Tide",
+        "description": "From a four-stool fish counter to four waterfront rooms: how Salt & Tide buys, cooks and serves day-boat fish.",
+        "canonicalPath": "/our-story",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "story-opening",
+          "type": "story",
+          "variant": "opening",
+          "content": {
+            "emblem": { "kind": "image", "path": "/media/salt-and-tide-seagull.png", "alt": "" },
+            "title": "Our Story",
+            "intro": "We started with four stools, a marble counter and whatever the day boats brought in. The water still writes the menu; we just have more seats at the table now."
+          }
+        },
+        {
+          "id": "story-chapters",
+          "type": "story",
+          "variant": "chapters",
+          "content": {
+            "label": "How it started",
+            "lead": "Before the dining room, there was a fish counter with a hand-lettered board. Four rooms later, the same six o'clock alarm still starts the day.",
+            "image": {
+              "kind": "image",
+              "path": "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=2400&q=80",
+              "alt": "The pass between the kitchen and the dining room during prep"
+            },
+            "chapters": [
+              { "title": "The first counter", "paragraph": "Nadia Hale took the lease at 312 Congress Street in 2014 and built the room around the marble slab already in it. Four stools, a chalkboard, and one rule: nothing on the board unless it had come off a boat that morning." },
+              { "title": "Finding our flavor", "paragraph": "The oak oven came second. Whole fish over wood, frames into stock, trim into chowder and croquettes: the kitchen learned to use the whole delivery, which is why the list stays short and the prices stay honest." },
+              { "title": "Growing, room by room", "paragraph": "Priya Raman breaks down every delivery; Marcus Lee runs the pass. Portland, Providence and Nantucket cook from the same list, so the scallops taste the same on Wharf Street as they do in Fort Point." }
+            ]
+          }
+        },
+        {
+          "id": "story-principles",
+          "type": "story",
+          "variant": "principles",
+          "content": {
+            "label": "What goes into every plate",
+            "statement": "Three things we do not work around: the boats, the fire, and the people at the door.",
+            "items": [
+              {
+                "title": "The morning buy",
+                "description": "Our buyer walks the fish pier before the market opens, four days a week, and buys only what has been landed. If the halibut runs small, the kitchen cooks something else that night.",
+                "action": { "label": "Read the menu", "target": { "kind": "page", "pageId": "menu" } }
+              },
+              {
+                "title": "Oak and charcoal",
+                "description": "Whole fish is roasted over oak in the wood oven or finished on the plancha at the pass. Smoke, salt and a hot pan do most of the work, and the sauces are built from the trim so nothing from the delivery is wasted."
+              },
+              {
+                "title": "The room at the door",
+                "description": "Half of every room is held for walk-ins and the raw bar is always first come. Plates are split without asking, and the host stand will tell you honestly how long the wait is.",
+                "action": { "label": "Find your room", "target": { "kind": "page", "pageId": "locations" } }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "locations",
+      "path": "/locations",
+      "metadata": {
+        "title": "Locations — Salt & Tide",
+        "description": "Four Salt & Tide rooms: Fort Point in Boston, the Old Port in Portland, Providence, and Nantucket. Hours, parking and directions for each.",
+        "canonicalPath": "/locations",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "locations",
+          "type": "locations",
+          "variant": "index",
+          "content": {
+            "title": "Our locations",
+            "intro": "Same fish list, four kitchens, four different views. Choose a room for hours, parking, access notes and directions.",
+            "navLabel": "Rooms",
+            "mapTitlePrefix": "Map of",
+            "branches": [
+              {
+                "id": "fort-point",
+                "name": "Fort Point",
+                "city": "Boston, MA",
+                "addressLines": ["312 Congress Street", "Boston, MA 02210"],
+                "phone": "(617) 555-0143",
+                "phoneHref": "tel:+16175550143",
+                "hours": [
+                  { "label": "Tue – Thu", "value": "12pm – 9pm" },
+                  { "label": "Fri – Sat", "value": "12pm – 10pm" },
+                  { "label": "Sun", "value": "12pm – 8pm" },
+                  { "label": "Mon", "value": "Closed" }
+                ],
+                "directionsHref": "https://www.google.com/maps/search/?api=1&query=Salt+and+Tide+312+Congress+Street+Boston+MA",
+                "mapQuery": "312 Congress Street, Boston, MA 02210",
+                "photo": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80",
+                  "alt": "Dining room at the Fort Point room with tables set for service"
+                },
+                "accessibility": "Step-free entrance on Congress Street and an accessible restroom on the ground floor.",
+                "parking": "Metered street parking after 6pm; the 25 Drydock Avenue garage is a four-minute walk.",
+                "orderHref": "https://order.saltandtide.example.com"
+              },
+              {
+                "id": "old-port",
+                "name": "Old Port",
+                "city": "Portland, ME",
+                "addressLines": ["48 Wharf Street", "Portland, ME 04101"],
+                "phone": "(207) 555-0188",
+                "phoneHref": "tel:+12075550188",
+                "hours": [
+                  { "label": "Wed – Thu", "value": "4pm – 9pm" },
+                  { "label": "Fri – Sat", "value": "12pm – 10pm" },
+                  { "label": "Sun", "value": "12pm – 8pm" },
+                  { "label": "Mon – Tue", "value": "Closed" }
+                ],
+                "directionsHref": "https://www.google.com/maps/search/?api=1&query=Salt+and+Tide+48+Wharf+Street+Portland+ME",
+                "mapQuery": "48 Wharf Street, Portland, ME 04101",
+                "photo": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1400&q=80",
+                  "alt": "Old Port dining room with a long bar and pendant lights"
+                },
+                "accessibility": "Level entry from Wharf Street; the dining room, bar and restrooms are all on one floor.",
+                "parking": "Fore Street garage, three minutes on foot. Street parking is free after 7pm.",
+                "orderHref": "https://order.saltandtide.example.com"
+              },
+              {
+                "id": "providence",
+                "name": "College Hill",
+                "city": "Providence, RI",
+                "addressLines": ["9 Waterman Street", "Providence, RI 02906"],
+                "phone": "(401) 555-0164",
+                "phoneHref": "tel:+14015550164",
+                "hours": [
+                  { "label": "Tue – Thu", "value": "5pm – 9pm" },
+                  { "label": "Fri – Sat", "value": "12pm – 10pm" },
+                  { "label": "Sun", "value": "12pm – 8pm" },
+                  { "label": "Mon", "value": "Closed" }
+                ],
+                "directionsHref": "https://www.google.com/maps/search/?api=1&query=Salt+and+Tide+9+Waterman+Street+Providence+RI",
+                "mapQuery": "9 Waterman Street, Providence, RI 02906",
+                "photo": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1400&q=80",
+                  "alt": "Warm-lit dining room of the College Hill room"
+                },
+                "accessibility": "Ramp at the Waterman Street entrance and an accessible restroom on the dining floor.",
+                "parking": "Valet from 5pm Thursday to Sunday; the Brown Street lot is a five-minute walk.",
+                "orderHref": "https://order.saltandtide.example.com"
+              },
+              {
+                "id": "nantucket",
+                "name": "Straight Wharf",
+                "city": "Nantucket, MA",
+                "addressLines": ["12 Straight Wharf", "Nantucket, MA 02554"],
+                "phone": "(508) 555-0127",
+                "phoneHref": "tel:+15085550127",
+                "hours": [
+                  { "label": "Tue – Sun", "value": "12pm – 9pm" },
+                  { "label": "Dock bar", "value": "12pm – 8pm" },
+                  { "label": "Mon", "value": "Closed" }
+                ],
+                "directionsHref": "https://www.google.com/maps/search/?api=1&query=Salt+and+Tide+12+Straight+Wharf+Nantucket+MA",
+                "mapQuery": "12 Straight Wharf, Nantucket, MA 02554",
+                "photo": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=1400&q=80",
+                  "alt": "Oysters and chilled plates at the straight wharf counter"
+                },
+                "accessibility": "Wharf-level entrance from the ferry landing; the dock bar is reached by a short timber ramp.",
+                "parking": "No guest parking on the wharf. Bicycle racks are beside the ferry terminal.",
+                "orderHref": "https://order.saltandtide.example.com"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "path": "/faq",
+      "metadata": {
+        "title": "FAQ — Salt & Tide",
+        "description": "Answers on walk-ins, bookings, ordering, market prices and dietary needs at Salt & Tide.",
+        "canonicalPath": "/faq",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "faq",
+          "type": "faq",
+          "variant": "index",
+          "content": {
+            "title": "Questions, answered",
+            "intro": "The host stand answers these most often. If your question is not here, call the Fort Point room and we will find the answer.",
+            "groups": [
+              {
+                "id": "visiting",
+                "name": "Visiting",
+                "items": [
+                  {
+                    "id": "walk-ins",
+                    "question": "Do you take walk-ins?",
+                    "answer": "Yes. Half of every room is held back for walk-ins, and the raw bar is always first come, first served. Weeknights before 6pm is the easiest time to get a table.",
+                    "link": { "label": "See rooms and hours", "target": { "kind": "page", "pageId": "locations" } }
+                  },
+                  {
+                    "id": "reservations",
+                    "question": "How far ahead can I book?",
+                    "answer": "Tables open thirty days ahead at 10am. Parties of six or more are booked by phone so the kitchen can plan the fish."
+                  },
+                  {
+                    "id": "hours",
+                    "question": "When are you open?",
+                    "answer": "Noon to late, Tuesday to Sunday, in Boston and Nantucket. Portland opens at four on Wednesdays and Thursdays. Every room is closed on Mondays."
+                  }
+                ]
+              },
+              {
+                "id": "ordering",
+                "name": "Ordering",
+                "items": [
+                  {
+                    "id": "pickup-delivery",
+                    "question": "Can I order for pickup or delivery?",
+                    "answer": "Yes. The full menu travels for pickup, and delivery covers three miles around each room. Fried and grilled dishes are packed to finish at home.",
+                    "link": { "label": "Start an order", "target": { "kind": "external", "href": "https://order.saltandtide.example.com" } }
+                  },
+                  {
+                    "id": "market-price",
+                    "question": "What does market price mean?",
+                    "answer": "Whole fish and lobster are priced by weight each morning, so the ticket is printed when you order. The server will always quote the day's price before you commit.",
+                    "link": { "label": "Read the menu", "target": { "kind": "page", "pageId": "menu", "fragment": "menu" } }
+                  },
+                  {
+                    "id": "gift-cards",
+                    "question": "Do you sell gift cards?",
+                    "answer": "Gift cards are available in any amount at the host stand or by phone, and they work in all four rooms."
+                  }
+                ]
+              },
+              {
+                "id": "dietary",
+                "name": "Dietary needs",
+                "items": [
+                  {
+                    "id": "allergens",
+                    "question": "How do you handle allergies?",
+                    "answer": "Tell us when you book or order. Shellfish is handled throughout the room, so we cannot promise a shellfish-free kitchen, but a server will walk you through what is safe.",
+                    "link": { "label": "Read the menu", "target": { "kind": "page", "pageId": "menu", "fragment": "menu" } }
+                  },
+                  {
+                    "id": "gluten-free",
+                    "question": "Are there gluten-free options?",
+                    "answer": "Most of the raw bar and every grilled main is gluten-free, and we keep separate fry oil. The chowder and the rolls are not."
+                  },
+                  {
+                    "id": "children",
+                    "question": "Are children welcome?",
+                    "answer": "Yes. High chairs are at every room, the kitchen will split plates, and the raw bar will shuck a single oyster for anyone curious."
+                  }
+                ]
+              }
+            ],
+            "contact": {
+              "title": "Still unsure?",
+              "body": "Call the Fort Point host stand and we will talk you through the menu, the rooms or a booking.",
+              "phone": "(617) 555-0143",
+              "phoneHref": "tel:+16175550143"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-oysters-half-dozen",
+      "path": "/menu/oysters-half-dozen",
+      "metadata": {
+        "title": "Half Dozen Oysters — Salt & Tide",
+        "description": "Six East Coast oysters shucked to order with red wine mignonette and lemon, from the Salt & Tide raw bar.",
+        "canonicalPath": "/menu/oysters-half-dozen",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "oysters-half-dozen",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Oysters travel on ice and are shucked when you order."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-tuna-crudo",
+      "path": "/menu/tuna-crudo",
+      "metadata": {
+        "title": "Yellowfin Tuna Crudo — Salt & Tide",
+        "description": "Line-caught yellowfin with blood orange, pink peppercorn and olive oil from the Salt & Tide raw bar.",
+        "canonicalPath": "/menu/tuna-crudo",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "tuna-crudo",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Raw plates are packed to serve the moment they arrive."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-shrimp-cocktail",
+      "path": "/menu/shrimp-cocktail",
+      "metadata": {
+        "title": "Chilled Shrimp Cocktail — Salt & Tide",
+        "description": "Poached Gulf shrimp with horseradish cocktail sauce and shaved celery, served cold from the raw bar.",
+        "canonicalPath": "/menu/shrimp-cocktail",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "shrimp-cocktail",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Shellfish travels on ice and is dressed when you order."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-razor-clam-ceviche",
+      "path": "/menu/razor-clam-ceviche",
+      "metadata": {
+        "title": "Razor Clam Ceviche — Salt & Tide",
+        "description": "Razor clams cured in lime with red onion, chili and coriander, shucked at the Salt & Tide raw counter.",
+        "canonicalPath": "/menu/razor-clam-ceviche",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "razor-clam-ceviche",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Ceviche is packed cold with the citrus on the side."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-bay-scallop-crudo",
+      "path": "/menu/bay-scallop-crudo",
+      "metadata": {
+        "title": "Bay Scallop Crudo — Salt & Tide",
+        "description": "Sweet bay scallops with pink grapefruit, chive oil and flaked salt from the Salt & Tide raw bar.",
+        "canonicalPath": "/menu/bay-scallop-crudo",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "bay-scallop-crudo",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Raw plates are packed to serve the moment they arrive."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-clam-chowder",
+      "path": "/menu/clam-chowder",
+      "metadata": {
+        "title": "New England Clam Chowder — Salt & Tide",
+        "description": "Cherrystone clams, smoked pork, potato and thyme, finished with cream in the Salt & Tide kitchen.",
+        "canonicalPath": "/menu/clam-chowder",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "clam-chowder",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Chowder is packed hot with the garnish on the side."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-grilled-octopus",
+      "path": "/menu/grilled-octopus",
+      "metadata": {
+        "title": "Grilled Octopus — Salt & Tide",
+        "description": "Octopus charred over oak with smoked paprika, crushed potato and salsa verde.",
+        "canonicalPath": "/menu/grilled-octopus",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "grilled-octopus",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Grilled plates are packed to finish in a hot pan at home."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-cod-croquettes",
+      "path": "/menu/cod-croquettes",
+      "metadata": {
+        "title": "Salt Cod Croquettes — Salt & Tide",
+        "description": "Three salt cod croquettes with saffron aioli and pickled lemon from the Salt & Tide small plates list.",
+        "canonicalPath": "/menu/cod-croquettes",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "cod-croquettes",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Croquettes are fried to order and packed with the aioli separately."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-crispy-smelts",
+      "path": "/menu/crispy-smelts",
+      "metadata": {
+        "title": "Crispy Smelts — Salt & Tide",
+        "description": "Whole smelts fried in a cornmeal crust with lemon and tartar sauce, from the Salt & Tide small plates.",
+        "canonicalPath": "/menu/crispy-smelts",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "crispy-smelts",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Fried plates are packed to finish crisp at home."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-mussels-marinieres",
+      "path": "/menu/mussels-marinieres",
+      "metadata": {
+        "title": "Mussels Marinières — Salt & Tide",
+        "description": "Prince Edward Island mussels steamed in white wine with shallot, parsley and butter, from the Salt & Tide small plates.",
+        "canonicalPath": "/menu/mussels-marinieres",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "mussels-marinieres",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Mussels travel in their broth and are best eaten straight away."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-whole-roasted-branzino",
+      "path": "/menu/whole-roasted-branzino",
+      "metadata": {
+        "title": "Whole Roasted Branzino — Salt & Tide",
+        "description": "A one-pound branzino baked over oak with fennel, lemon and olive oil, priced by weight each morning.",
+        "canonicalPath": "/menu/whole-roasted-branzino",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "whole-roasted-branzino",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Market price is quoted by weight when you order. Whole fish are roasted to order."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-maine-lobster-roll",
+      "path": "/menu/maine-lobster-roll",
+      "metadata": {
+        "title": "Maine Lobster Roll — Salt & Tide",
+        "description": "Warm Maine lobster with drawn butter on a griddled milk bun, served with salt potatoes.",
+        "canonicalPath": "/menu/maine-lobster-roll",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "maine-lobster-roll",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. The bun is griddled at the last moment and packed warm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-seared-scallops",
+      "path": "/menu/seared-scallops",
+      "metadata": {
+        "title": "Seared Diver Scallops — Salt & Tide",
+        "description": "Four dry-packed diver scallops with corn purée, brown butter and chives.",
+        "canonicalPath": "/menu/seared-scallops",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "seared-scallops",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Scallops are seared to order and packed with the purée separately."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-atlantic-halibut",
+      "path": "/menu/atlantic-halibut",
+      "metadata": {
+        "title": "Atlantic Halibut — Salt & Tide",
+        "description": "Thick-cut halibut roasted on the bone with cockles and sea beans, priced by weight.",
+        "canonicalPath": "/menu/atlantic-halibut",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "atlantic-halibut",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Market price is quoted by weight when you order. Halibut is roasted on the bone to order."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-wood-grilled-swordfish",
+      "path": "/menu/wood-grilled-swordfish",
+      "metadata": {
+        "title": "Wood-Grilled Swordfish — Salt & Tide",
+        "description": "Center-cut swordfish grilled over oak with romesco, charred lemon and sea beans, from the Salt & Tide wood oven.",
+        "canonicalPath": "/menu/wood-grilled-swordfish",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "wood-grilled-swordfish",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Grilled fish is packed with the sauce separate."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-charred-broccolini",
+      "path": "/menu/charred-broccolini",
+      "metadata": {
+        "title": "Charred Broccolini — Salt & Tide",
+        "description": "Broccolini from the wood oven with garlic, chili and lemon.",
+        "canonicalPath": "/menu/charred-broccolini",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "charred-broccolini",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Sides travel in the same bag as the mains."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-salt-baked-potatoes",
+      "path": "/menu/salt-baked-potatoes",
+      "metadata": {
+        "title": "Salt-Baked Potatoes — Salt & Tide",
+        "description": "Potatoes baked in salt and crushed with cultured butter, chive and flaked salt.",
+        "canonicalPath": "/menu/salt-baked-potatoes",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "salt-baked-potatoes",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Sides travel in the same bag as the mains."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-grilled-sourdough",
+      "path": "/menu/grilled-sourdough",
+      "metadata": {
+        "title": "Grilled Sourdough — Salt & Tide",
+        "description": "Two slices of sourdough from the wood oven with seaweed butter.",
+        "canonicalPath": "/menu/grilled-sourdough",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "grilled-sourdough",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Bread is grilled to order and packed with the butter separately."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-little-gem-salad",
+      "path": "/menu/little-gem-salad",
+      "metadata": {
+        "title": "Little Gem Salad — Salt & Tide",
+        "description": "Little gem lettuce with buttermilk dressing, radish, dill and toasted breadcrumbs, from the Salt & Tide sides.",
+        "canonicalPath": "/menu/little-gem-salad",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "little-gem-salad",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Dressings travel on the side."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-wood-oven-carrots",
+      "path": "/menu/wood-oven-carrots",
+      "metadata": {
+        "title": "Wood Oven Carrots — Salt & Tide",
+        "description": "Carrots roasted in the wood oven with honey, cumin and whipped ricotta, from the Salt & Tide sides.",
+        "canonicalPath": "/menu/wood-oven-carrots",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "wood-oven-carrots",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Sides are packed hot and hold well."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-lemon-buttermilk-pie",
+      "path": "/menu/lemon-buttermilk-pie",
+      "metadata": {
+        "title": "Lemon Buttermilk Pie — Salt & Tide",
+        "description": "Cold buttermilk custard pie with candied lemon and a short crust.",
+        "canonicalPath": "/menu/lemon-buttermilk-pie",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "lemon-buttermilk-pie",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Desserts are packed cold with the cream on the side."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-dark-chocolate-tart",
+      "path": "/menu/dark-chocolate-tart",
+      "metadata": {
+        "title": "Dark Chocolate Tart — Salt & Tide",
+        "description": "Seventy percent chocolate tart with olive oil and flaked salt.",
+        "canonicalPath": "/menu/dark-chocolate-tart",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "dark-chocolate-tart",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Desserts are packed cold with the cream on the side."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-affogato",
+      "path": "/menu/affogato",
+      "metadata": {
+        "title": "Affogato — Salt & Tide",
+        "description": "Vanilla gelato with a double espresso poured at the table, amaretti on the side.",
+        "canonicalPath": "/menu/affogato",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "affogato",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Gelato and espresso are packed separately so you can pour at home."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-salted-caramel-pudding",
+      "path": "/menu/salted-caramel-pudding",
+      "metadata": {
+        "title": "Salted Caramel Pudding — Salt & Tide",
+        "description": "Burnt sugar custard with flaked salt and whipped cream, made each afternoon at Salt & Tide.",
+        "canonicalPath": "/menu/salted-caramel-pudding",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "salted-caramel-pudding",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Cold desserts travel in an insulated bag."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-house-picpoul",
+      "path": "/menu/house-picpoul",
+      "metadata": {
+        "title": "Picpoul de Pinet, House White — Salt & Tide",
+        "description": "Crisp Languedoc white poured by the glass or the bottle at Salt & Tide.",
+        "canonicalPath": "/menu/house-picpoul",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "house-picpoul",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Bottle sales are for guests aged twenty-one and over. Identification is checked at pickup."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-harbor-lager",
+      "path": "/menu/harbor-lager",
+      "metadata": {
+        "title": "Harbor Lager, Draft — Salt & Tide",
+        "description": "Bright, dry pilsner brewed eight miles from the Fort Point dining room.",
+        "canonicalPath": "/menu/harbor-lager",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "harbor-lager",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Draft beer is for guests aged twenty-one and over. Identification is checked at pickup."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-rhubarb-spritz",
+      "path": "/menu/rhubarb-spritz",
+      "metadata": {
+        "title": "Rhubarb Spritz — Salt & Tide",
+        "description": "Rhubarb cordial, prosecco, soda and grapefruit over ice.",
+        "canonicalPath": "/menu/rhubarb-spritz",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "rhubarb-spritz",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Spritzes are for guests aged twenty-one and over. Identification is checked at pickup."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-coastal-negroni",
+      "path": "/menu/coastal-negroni",
+      "metadata": {
+        "title": "Coastal Negroni — Salt & Tide",
+        "description": "Barrel-aged gin, bitter orange and sweet vermouth with grapefruit peel, from the Salt & Tide bar.",
+        "canonicalPath": "/menu/coastal-negroni",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "coastal-negroni",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Cocktails travel bottled, with ice and peel packed separately."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dish-grapefruit-rosemary-soda",
+      "path": "/menu/grapefruit-rosemary-soda",
+      "metadata": {
+        "title": "Grapefruit Rosemary Soda — Salt & Tide",
+        "description": "Pressed grapefruit, rosemary syrup and soda over ice, the no-alcohol pour at Salt & Tide.",
+        "canonicalPath": "/menu/grapefruit-rosemary-soda",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "dish-detail",
+          "type": "dish",
+          "variant": "detail",
+          "content": {
+            "slug": "grapefruit-rosemary-soda",
+            "back": { "label": "Back to the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "order": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://order.saltandtide.example.com" }
+            },
+            "orderNote": "Pickup and delivery from noon. Soda travels bottled and is poured over ice at home."
+          }
+        }
+      ]
+    },
+    {
+      "id": "privacy-policy",
+      "path": "/privacy-policy",
+      "metadata": {
+        "title": "Privacy Policy — Salt & Tide",
+        "description": "How Salt & Tide collects, uses and protects the details you share when you book a table, order for pickup, or join the mailing list.",
+        "canonicalPath": "/privacy-policy",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "privacy-policy",
+          "type": "legal",
+          "variant": "document",
+          "content": {
+            "title": "Privacy Policy",
+            "updated": "Last updated 12 May 2026",
+            "intro": "Salt & Tide keeps the details you share with us small and purposeful: a name on a booking, an address for a delivery, an email address for the mailing list. This policy explains what we collect, why we keep it, and how to ask us to change or delete it.",
+            "sections": [
+              {
+                "id": "what-we-collect",
+                "heading": "What we collect",
+                "paragraphs": [
+                  "When you book a table, order for pickup or delivery, buy a gift card, or join the mailing list, we collect the details you give us: your name, phone number, email address, and any note you add about an allergy, a celebration or access needs.",
+                  "The website also records a small amount of technical information, such as the pages you visit and the kind of device you are using, so the host stand can see which parts of the site visitors actually need."
+                ]
+              },
+              {
+                "id": "bookings-and-orders",
+                "heading": "Bookings, orders and table service",
+                "paragraphs": [
+                  "Reservation details are used to hold your table at the Fort Point room or one of our sister rooms, to confirm the booking by email or text, and to plan the fish for parties of six or more.",
+                  "Order details, including the dishes, the pickup or delivery time and the address, are passed to the kitchen and to the driver who handles the drop-off. We keep the ticket so we can answer questions about an order after the fact."
+                ]
+              },
+              {
+                "id": "payment-details",
+                "heading": "Payment details",
+                "paragraphs": [
+                  "Card payments are processed by our payment provider. Salt & Tide does not store your full card number, security code or bank details at any point.",
+                  "We do keep a record of the amount, the date and the last four digits of the card so that refunds, chargebacks and gift card balances can be reconciled properly."
+                ]
+              },
+              {
+                "id": "mailing-list",
+                "heading": "The mailing list",
+                "paragraphs": [
+                  "If you join the mailing list on the site or at the host stand, we keep your email address and the date you signed up, and we use them to send occasional notes about new menus, oyster specials and events in the rooms.",
+                  "Every message carries an unsubscribe link, and you can also ask any host to remove you. We do not sell or rent the list to anyone."
+                ]
+              },
+              {
+                "id": "cookies-and-analytics",
+                "heading": "Cookies and analytics",
+                "paragraphs": [
+                  "The site sets a small number of cookies to keep your session working and to measure how pages are used. Analytics figures are aggregated and are not used to identify you as an individual.",
+                  "You can clear or block cookies in your browser at any time. Blocking them may stop the reservation and ordering pages from working as they should."
+                ]
+              },
+              {
+                "id": "who-we-share-with",
+                "heading": "Who we share details with",
+                "paragraphs": [
+                  "We share only what a provider needs to do its job: the reservation platform that holds our book, the payment processor, the delivery partners who cover the three miles around each room, and the service that sends our email.",
+                  "We may also disclose details where the law requires it, or where it is necessary to protect the safety of guests and staff. We do not sell guest information to anyone."
+                ]
+              },
+              {
+                "id": "retention-and-rights",
+                "heading": "How long we keep details, and your rights",
+                "paragraphs": [
+                  "Reservation and order records are kept for three years so that repeat visits, refunds and tax questions can be answered. Mailing list details stay until you unsubscribe or ask us to stop.",
+                  "You can ask what we hold about you, ask for a copy, ask us to correct it, or ask us to delete it. Write to privacy@saltandtide.example.com and we will respond within thirty days."
+                ]
+              },
+              {
+                "id": "children-changes-contact",
+                "heading": "Children, policy changes and contact",
+                "paragraphs": [
+                  "We do not knowingly collect details from children under thirteen. Bookings that include younger guests are made by an adult, and any note about a child's allergy is held with that booking only.",
+                  "When this policy changes we update the date at the top of the page, and we mention anything significant in the next mailing.",
+                  "Questions about privacy can go to privacy@saltandtide.example.com, by phone on (617) 555-0143, or by post to Salt & Tide, 312 Congress Street, Fort Point, Boston, MA 02210."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "terms-of-service",
+      "path": "/terms-of-service",
+      "metadata": {
+        "title": "Terms of Service — Salt & Tide",
+        "description": "The terms that apply when you book a table, order for pickup or delivery, or use the Salt & Tide website.",
+        "canonicalPath": "/terms-of-service",
+        "robots": { "index": true, "follow": true }
+      },
+      "sections": [
+        {
+          "id": "terms-of-service",
+          "type": "legal",
+          "variant": "document",
+          "content": {
+            "title": "Terms of Service",
+            "updated": "Last updated 12 May 2026",
+            "intro": "These terms cover the bookings, orders and visits arranged through the Salt & Tide website, and the way the site itself may be used. By booking a table or placing an order you accept them.",
+            "sections": [
+              {
+                "id": "site-and-bookings",
+                "heading": "These terms, the site and your booking",
+                "paragraphs": [
+                  "By using saltandtide.example.com, booking a table, or ordering for pickup or delivery, you agree to these terms. The site and the four rooms are run by Salt & Tide, 312 Congress Street, Fort Point, Boston, MA 02210.",
+                  "Bookings open thirty days ahead and are held for fifteen minutes past the reserved time. Tables of six or more are booked by phone so the kitchen can buy the fish, and no booking stands until it has been confirmed."
+                ]
+              },
+              {
+                "id": "cancellations-and-no-shows",
+                "heading": "Cancellations and no-shows",
+                "paragraphs": [
+                  "Cancel or move a booking through the confirmation email, or by calling the room, at least twenty-four hours ahead so the table can go back to the walk-in list.",
+                  "For a party of six or more cancelled later than that, or a party that does not arrive, we may charge a per-guest fee to the card held with the booking. The amount is quoted to you when you book, and any fee covers only the food bought for that table."
+                ]
+              },
+              {
+                "id": "pickup-and-delivery",
+                "heading": "Pickup, delivery and where we deliver",
+                "paragraphs": [
+                  "The full menu travels for pickup from each room, and delivery covers three miles around Fort Point, the Old Port, College Hill and Straight Wharf.",
+                  "Times quoted online are estimates built around the kitchen's service. Fried and grilled plates are packed to be finished at home, raw bar dishes should be eaten as soon as they arrive, and you should call the room if an order has not reached you within twenty minutes of the quoted time."
+                ]
+              },
+              {
+                "id": "prices-and-market-price",
+                "heading": "Prices and market price",
+                "paragraphs": [
+                  "Menu prices show what the room charges for that dish today. Whole fish and lobster are priced by weight each morning, so a market-price dish is quoted by your server before you commit and shown at checkout when you order online.",
+                  "Online orders are paid for when you place them. Gratuity is left to your discretion and is shown separately before you confirm the order."
+                ]
+              },
+              {
+                "id": "allergies-and-dietary-needs",
+                "heading": "Allergies and dietary needs",
+                "paragraphs": [
+                  "Shellfish, fish, butter and flour are handled throughout all four kitchens, and the raw bar shares a counter with the rest of the room. We cannot promise a shellfish-free or gluten-free environment, and we cannot guarantee that any dish is free of traces.",
+                  "Tell us about an allergy when you book or order, and speak to the host or your server before you eat. The menu marks the allergens we know about, but that list changes with the day's deliveries."
+                ]
+              },
+              {
+                "id": "alcohol-and-gift-cards",
+                "heading": "Alcohol and gift cards",
+                "paragraphs": [
+                  "Wine, beer and cocktails are served only to guests aged twenty-one and over, and identification is checked for every alcohol order, including bottles and spritzes collected at pickup.",
+                  "Gift cards can be bought at the host stand or by phone in any amount, work across all four rooms and do not expire. A lost card cannot be replaced without proof of the original purchase, and cards cannot be exchanged for cash."
+                ]
+              },
+              {
+                "id": "site-content-and-liability",
+                "heading": "Site content and limits on liability",
+                "paragraphs": [
+                  "The text, menus, photography and mark on this site belong to Salt & Tide and may not be copied for commercial use without written permission. Photographs are used under licence from Unsplash.",
+                  "We work to keep hours, prices and menus current, but the kitchen rewrites the list daily and a room may close for a private event. To the extent the law allows, we are not liable for indirect losses arising from use of this site, and nothing here limits liability for food safety or injury where the law does not allow it to be limited."
+                ]
+              },
+              {
+                "id": "law-changes-contact",
+                "heading": "Massachusetts law, changes and contact",
+                "paragraphs": [
+                  "These terms are governed by the laws of the Commonwealth of Massachusetts, and any dispute will be heard in the state or federal courts sitting in Suffolk County.",
+                  "We may update these terms; the date at the top of the page shows the version in force, and a booking or order placed after a change is covered by the new terms.",
+                  "Questions about these terms can go to legal@saltandtide.example.com, by phone on (617) 555-0143, or by post to Salt & Tide, 312 Congress Street, Fort Point, Boston, MA 02210."
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

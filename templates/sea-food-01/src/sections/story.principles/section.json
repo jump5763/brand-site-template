@@ -1,0 +1,17 @@
+{
+  "placement": "page",
+  "id": "story.principles",
+  "type": "story",
+  "variant": "principles",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Three Principles",
+    "description": "Centred label and statement above three equal-width bordered cards, each carrying a card title, a hairline divider, a paragraph and an optional compact pill action aligned to the bottom of the card.",
+    "useWhen": [
+      "Three comparable practices or principles need equal visual weight below a centred introduction"
+    ],
+    "avoidWhen": ["There are more than three items, or the content needs photographs"],
+    "rendering": "server"
+  }
+}

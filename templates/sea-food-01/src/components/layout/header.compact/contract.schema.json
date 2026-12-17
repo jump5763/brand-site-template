@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/header.compact.schema.json",
+  "title": "Compact Site Header",
+  "type": "object",
+  "required": [
+    "brandName",
+    "brandTarget",
+    "navLabel",
+    "mobileNavLabel",
+    "toggleLabel",
+    "closeLabel",
+    "items",
+    "order"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "brandName": { "type": "string", "minLength": 1 },
+    "brandTarget": { "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget" },
+    "navLabel": { "type": "string", "minLength": 1 },
+    "mobileNavLabel": { "type": "string", "minLength": 1 },
+    "toggleLabel": { "type": "string", "minLength": 1 },
+    "closeLabel": { "type": "string", "minLength": 1 },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "target"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "label": { "type": "string", "minLength": 1 },
+          "target": { "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget" }
+        }
+      }
+    },
+    "order": { "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction" }
+  }
+}

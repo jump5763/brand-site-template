@@ -1,0 +1,21 @@
+{
+  "placement": "layout.footer",
+  "id": "footer.site",
+  "type": "footer",
+  "variant": "site",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Site Footer",
+    "description": "Full-bleed closing band centred on the wordmark: the fish illustration with the ordering action beneath it, contact details on one side, site navigation on the other, and a bottom row pairing the copyright line with the legal links in a right-aligned cluster.",
+    "useWhen": [
+      "Every page shares one closing band with the wordmark at its centre",
+      "Contact details and site navigation should balance around a centred illustration"
+    ],
+    "avoidWhen": [
+      "The closing band belongs to a single Page rather than the site shell",
+      "The footer must carry long multi-column link lists, a newsletter form or a booking form"
+    ],
+    "rendering": "server"
+  }
+}

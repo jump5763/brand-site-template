@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "dishes.pair",
+  "type": "dishes",
+  "variant": "pair",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Featured Dishes",
+    "description": "Centred introduction above two or three equally weighted dish columns drawn from the menu board: the dish name, a matched-crop photograph, one sentence and a link to the dish page.",
+    "useWhen": [
+      "Two or three signature dishes deserve equal weight on a calm, open background",
+      "Each dish already has its own detail page and menu-board entry"
+    ],
+    "avoidWhen": [
+      "More than three dishes need to be shown",
+      "The dishes should be presented as an asymmetric editorial grid"
+    ],
+    "rendering": "server"
+  }
+}

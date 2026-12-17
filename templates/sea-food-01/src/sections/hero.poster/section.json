@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "hero.poster",
+  "type": "hero",
+  "variant": "poster",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Poster Hero",
+    "description": "Full-bleed opening photograph with a solid poster panel set over it: a stacked uppercase display headline, the restaurant label, one brand mark illustration, a single line of copy and one primary action.",
+    "useWhen": [
+      "A page opens with one poster-like statement set over a wide photograph",
+      "The headline works as two or three short stacked lines"
+    ],
+    "avoidWhen": [
+      "The opening needs a longer introduction or a second action",
+      "The page has no photograph strong enough to run full-bleed behind the panel"
+    ],
+    "rendering": "server"
+  }
+}

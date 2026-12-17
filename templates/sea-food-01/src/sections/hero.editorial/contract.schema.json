@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/hero.editorial.schema.json",
+  "title": "Editorial Hero",
+  "type": "object",
+  "required": ["title", "description", "actions", "primaryImage", "secondaryImage"],
+  "additionalProperties": false,
+  "properties": {
+    "eyebrow": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "description": { "type": "string", "minLength": 1 },
+    "actions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2,
+      "items": { "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction" }
+    },
+    "primaryImage": { "$ref": "https://codeforma.local/site-schema/core#/$defs/media" },
+    "secondaryImage": { "$ref": "https://codeforma.local/site-schema/core#/$defs/media" }
+  }
+}

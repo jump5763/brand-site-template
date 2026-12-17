@@ -1,0 +1,22 @@
+{
+  "placement": "page",
+  "id": "locations.picker",
+  "type": "locations",
+  "variant": "picker",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Location Picker",
+    "description": "Opaque white surface with a branch selector and a live map panel: choosing a branch updates its address, hours, phone, directions link and map together.",
+    "useWhen": [
+      "A site has several branches and one should be inspected with practical details",
+      "The map must follow the selected branch",
+      "Branch details need practical contact, hours and directions in one place"
+    ],
+    "avoidWhen": [
+      "Branches should be listed as a full index of cards",
+      "Only one branch exists"
+    ],
+    "rendering": "client-island"
+  }
+}

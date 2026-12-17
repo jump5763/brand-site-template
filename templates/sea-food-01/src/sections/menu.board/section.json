@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "menu.board",
+  "type": "menu",
+  "variant": "board",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Full Menu Board",
+    "description": "Centered title and introduction above a sticky category bar and every category of the printed menu, with dish links, descriptions, and price lines.",
+    "useWhen": ["The site needs one complete menu page with in-page category navigation"],
+    "avoidWhen": ["A page only needs a few featured dishes or a single dish"],
+    "rendering": "client-island"
+  }
+}

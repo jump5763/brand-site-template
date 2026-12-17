@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/faq.split.schema.json",
+  "title": "FAQ Preview",
+  "type": "object",
+  "required": ["title", "intro", "itemIds", "allFaq"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "intro": { "type": "string", "minLength": 1 },
+    "itemIds": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 4,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "allFaq": { "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction" }
+  }
+}

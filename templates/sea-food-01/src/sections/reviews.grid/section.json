@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "reviews.grid",
+  "type": "reviews",
+  "variant": "grid",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Guest Reviews Grid",
+    "description": "Section heading beside six short guest quotes on pale blue surfaces with attribution lines.",
+    "useWhen": ["A page needs exactly six guest reviews with attributions"],
+    "avoidWhen": ["Reviews need verification, carousel behavior, or a different count"],
+    "rendering": "server"
+  }
+}

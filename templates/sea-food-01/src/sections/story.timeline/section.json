@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "story.timeline",
+  "type": "story",
+  "variant": "timeline",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Story Timeline",
+    "description": "Story chapter with an editorial heading, introduction and portrait photograph on the left and a hairline-separated list of time-stamped steps on the right; the left column sticks while the list scrolls on desktop.",
+    "useWhen": [
+      "A story page walks through a process or a history in a fixed order",
+      "Four to six short steps each need a time or stage label"
+    ],
+    "avoidWhen": [
+      "The page needs one paragraph of story with a single photograph",
+      "The content is a set of named people rather than steps"
+    ],
+    "rendering": "server"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/menu.board.schema.json",
+  "title": "Full Menu Board",
+  "type": "object",
+  "required": ["title", "intro", "navLabel", "categories"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "intro": { "type": "string", "minLength": 1 },
+    "navLabel": { "type": "string", "minLength": 1 },
+    "categories": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "items"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "name": { "type": "string", "minLength": 1 },
+          "intro": { "type": "string" },
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["slug", "name", "description", "story", "image"],
+              "additionalProperties": false,
+              "properties": {
+                "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+                "name": { "type": "string", "minLength": 1 },
+                "description": { "type": "string", "minLength": 1 },
+                "story": { "type": "string", "minLength": 1 },
+                "price": { "type": "string", "minLength": 1 },
+                "marketPrice": { "type": "boolean" },
+                "variants": {
+                  "type": "array",
+                  "minItems": 2,
+                  "items": {
+                    "type": "object",
+                    "required": ["label", "price"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "label": { "type": "string", "minLength": 1 },
+                      "price": { "type": "string", "minLength": 1 }
+                    }
+                  }
+                },
+                "image": { "$ref": "https://codeforma.local/site-schema/core#/$defs/media" },
+                "ingredients": {
+                  "type": "array",
+                  "items": { "type": "string", "minLength": 1 }
+                },
+                "dietary": {
+                  "type": "array",
+                  "items": { "type": "string", "minLength": 1 }
+                },
+                "allergens": {
+                  "type": "array",
+                  "items": { "type": "string", "minLength": 1 }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "reviews.strip",
+  "type": "reviews",
+  "variant": "strip",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Reviews Strip",
+    "description": "Pale accent band opened by an oversized repeating headline strip that loops rightwards with no seam, followed by six short guest quotes in three columns by two rows, each with attribution and an optional branch.",
+    "useWhen": [
+      "Exactly six guest quotes should stay visible without a carousel",
+      "A large repeating headline should give the section printed-poster weight"
+    ],
+    "avoidWhen": [
+      "Reviews are anonymous or unverified and need different treatment",
+      "The quote list is longer than six entries"
+    ],
+    "rendering": "server"
+  }
+}

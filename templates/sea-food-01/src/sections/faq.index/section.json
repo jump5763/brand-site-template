@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "faq.index",
+  "type": "faq",
+  "variant": "index",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "FAQ Index",
+    "description": "Authoritative grouped FAQ accordion in a narrow reading column, with a closing contact panel.",
+    "useWhen": ["The site needs the complete question set grouped by visiting, ordering, and dietary needs"],
+    "avoidWhen": ["A page needs only a short question preview or a step-by-step process"],
+    "rendering": "client-island"
+  }
+}

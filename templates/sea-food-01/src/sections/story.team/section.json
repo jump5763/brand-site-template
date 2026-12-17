@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "story.team",
+  "type": "story",
+  "variant": "team",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Kitchen Team",
+    "description": "Borderless list of the people behind the kitchen: role, name and a short note, set beside an editorial heading.",
+    "useWhen": ["A story page needs to introduce three or more named people"],
+    "avoidWhen": ["The content is quotations rather than people, or belongs to the page-opening hero"],
+    "rendering": "server"
+  }
+}

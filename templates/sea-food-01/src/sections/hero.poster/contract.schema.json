@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/hero.poster.schema.json",
+  "title": "Poster Hero",
+  "type": "object",
+  "required": [
+    "headline",
+    "brandName",
+    "brandTagline",
+    "description",
+    "action",
+    "image",
+    "mark"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "headline": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 3,
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "brandName": { "type": "string", "minLength": 1 },
+    "brandTagline": { "type": "string", "minLength": 1 },
+    "description": { "type": "string", "minLength": 1 },
+    "action": { "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction" },
+    "image": { "$ref": "https://codeforma.local/site-schema/core#/$defs/media" },
+    "mark": { "$ref": "https://codeforma.local/site-schema/core#/$defs/media" }
+  }
+}

@@ -1,0 +1,2378 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/site-schema/generated",
+  "title": "SiteDocument",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "siteId",
+    "siteUrl",
+    "theme",
+    "layout",
+    "pages"
+  ],
+  "properties": {
+    "siteId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]{1,63}$"
+    },
+    "siteUrl": {
+      "type": "string",
+      "pattern": "^https?://[^\\s]+$",
+      "format": "uri"
+    },
+    "theme": {
+      "$ref": "#/$defs/theme"
+    },
+    "layout": {
+      "$ref": "#/$defs/layout"
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/page"
+      }
+    }
+  },
+  "$defs": {
+    "layout": {
+      "title": "SiteLayout",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "header": {
+          "$ref": "#/$defs/headerSection"
+        },
+        "footer": {
+          "$ref": "#/$defs/footerSection"
+        }
+      }
+    },
+    "pageSection": {
+      "title": "SitePageSection",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/DishDetailSection"
+        },
+        {
+          "$ref": "#/$defs/DishesFeaturedSection"
+        },
+        {
+          "$ref": "#/$defs/DishesPairSection"
+        },
+        {
+          "$ref": "#/$defs/FaqIndexSection"
+        },
+        {
+          "$ref": "#/$defs/FaqPreviewSection"
+        },
+        {
+          "$ref": "#/$defs/FaqSplitSection"
+        },
+        {
+          "$ref": "#/$defs/HeroEditorialSection"
+        },
+        {
+          "$ref": "#/$defs/HeroPosterSection"
+        },
+        {
+          "$ref": "#/$defs/LegalDocumentSection"
+        },
+        {
+          "$ref": "#/$defs/LocationsIndexSection"
+        },
+        {
+          "$ref": "#/$defs/LocationsPickerSection"
+        },
+        {
+          "$ref": "#/$defs/LocationsPreviewSection"
+        },
+        {
+          "$ref": "#/$defs/MenuBoardSection"
+        },
+        {
+          "$ref": "#/$defs/ReviewsGridSection"
+        },
+        {
+          "$ref": "#/$defs/ReviewsStripSection"
+        },
+        {
+          "$ref": "#/$defs/StoryChaptersSection"
+        },
+        {
+          "$ref": "#/$defs/StoryOpeningSection"
+        },
+        {
+          "$ref": "#/$defs/StoryOverlaySection"
+        },
+        {
+          "$ref": "#/$defs/StoryPrinciplesSection"
+        },
+        {
+          "$ref": "#/$defs/StoryTeamSection"
+        },
+        {
+          "$ref": "#/$defs/StoryTeaserSection"
+        },
+        {
+          "$ref": "#/$defs/StoryTimelineSection"
+        }
+      ]
+    },
+    "headerSection": {
+      "title": "SiteHeaderSection",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/HeaderCompactSection"
+        }
+      ]
+    },
+    "footerSection": {
+      "title": "SiteFooterSection",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/FooterSiteSection"
+        }
+      ]
+    },
+    "fontName": {
+      "title": "FontName",
+      "type": "string",
+      "enum": [
+        "Instrument Serif",
+        "Source Sans 3"
+      ]
+    },
+    "theme": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "fonts",
+        "colors"
+      ],
+      "properties": {
+        "fonts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "heading",
+            "typography"
+          ],
+          "properties": {
+            "heading": {
+              "$ref": "#/$defs/fontName"
+            },
+            "typography": {
+              "$ref": "#/$defs/fontName"
+            }
+          }
+        },
+        "colors": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "background",
+            "foreground",
+            "card",
+            "cardForeground",
+            "popover",
+            "popoverForeground",
+            "primary",
+            "primaryForeground",
+            "secondary",
+            "secondaryForeground",
+            "muted",
+            "mutedForeground",
+            "accent",
+            "accentForeground",
+            "destructive",
+            "destructiveForeground",
+            "border",
+            "input",
+            "ring"
+          ],
+          "properties": {
+            "background": {
+              "$ref": "#/$defs/color"
+            },
+            "foreground": {
+              "$ref": "#/$defs/color"
+            },
+            "card": {
+              "$ref": "#/$defs/color"
+            },
+            "cardForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "popover": {
+              "$ref": "#/$defs/color"
+            },
+            "popoverForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "primary": {
+              "$ref": "#/$defs/color"
+            },
+            "primaryForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "secondary": {
+              "$ref": "#/$defs/color"
+            },
+            "secondaryForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "muted": {
+              "$ref": "#/$defs/color"
+            },
+            "mutedForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "accent": {
+              "$ref": "#/$defs/color"
+            },
+            "accentForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "destructive": {
+              "$ref": "#/$defs/color"
+            },
+            "destructiveForeground": {
+              "$ref": "#/$defs/color"
+            },
+            "border": {
+              "$ref": "#/$defs/color"
+            },
+            "input": {
+              "$ref": "#/$defs/color"
+            },
+            "ring": {
+              "$ref": "#/$defs/color"
+            }
+          }
+        }
+      }
+    },
+    "color": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "page": {
+      "title": "SitePage",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "path",
+        "metadata",
+        "sections"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^/"
+        },
+        "metadata": {
+          "$ref": "#/$defs/metadata"
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/pageSection"
+          }
+        }
+      }
+    },
+    "section": {
+      "title": "SiteSection",
+      "oneOf": [
+        {
+          "$ref": "#/$defs/DishDetailSection"
+        },
+        {
+          "$ref": "#/$defs/DishesFeaturedSection"
+        },
+        {
+          "$ref": "#/$defs/DishesPairSection"
+        },
+        {
+          "$ref": "#/$defs/FaqIndexSection"
+        },
+        {
+          "$ref": "#/$defs/FaqPreviewSection"
+        },
+        {
+          "$ref": "#/$defs/FaqSplitSection"
+        },
+        {
+          "$ref": "#/$defs/FooterSiteSection"
+        },
+        {
+          "$ref": "#/$defs/HeaderCompactSection"
+        },
+        {
+          "$ref": "#/$defs/HeroEditorialSection"
+        },
+        {
+          "$ref": "#/$defs/HeroPosterSection"
+        },
+        {
+          "$ref": "#/$defs/LegalDocumentSection"
+        },
+        {
+          "$ref": "#/$defs/LocationsIndexSection"
+        },
+        {
+          "$ref": "#/$defs/LocationsPickerSection"
+        },
+        {
+          "$ref": "#/$defs/LocationsPreviewSection"
+        },
+        {
+          "$ref": "#/$defs/MenuBoardSection"
+        },
+        {
+          "$ref": "#/$defs/ReviewsGridSection"
+        },
+        {
+          "$ref": "#/$defs/ReviewsStripSection"
+        },
+        {
+          "$ref": "#/$defs/StoryChaptersSection"
+        },
+        {
+          "$ref": "#/$defs/StoryOpeningSection"
+        },
+        {
+          "$ref": "#/$defs/StoryOverlaySection"
+        },
+        {
+          "$ref": "#/$defs/StoryPrinciplesSection"
+        },
+        {
+          "$ref": "#/$defs/StoryTeamSection"
+        },
+        {
+          "$ref": "#/$defs/StoryTeaserSection"
+        },
+        {
+          "$ref": "#/$defs/StoryTimelineSection"
+        }
+      ]
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "canonicalPath",
+        "title",
+        "description"
+      ],
+      "properties": {
+        "canonicalPath": {
+          "type": "string",
+          "pattern": "^/"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string"
+        },
+        "robots": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "index",
+            "follow"
+          ],
+          "properties": {
+            "index": {
+              "type": "boolean"
+            },
+            "follow": {
+              "type": "boolean"
+            }
+          }
+        },
+        "openGraph": {
+          "type": "object"
+        },
+        "structuredData": {
+          "type": [
+            "object",
+            "array"
+          ],
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "media": {
+      "title": "SiteMedia",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "path",
+        "alt"
+      ],
+      "properties": {
+        "kind": {
+          "const": "image"
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^(\\/media\\/|https:\\/\\/)"
+        },
+        "alt": {
+          "type": "string"
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "linkTarget": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "pageId"
+          ],
+          "properties": {
+            "kind": {
+              "const": "page"
+            },
+            "pageId": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fragment": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "href"
+          ],
+          "properties": {
+            "kind": {
+              "const": "external"
+            },
+            "href": {
+              "type": "string",
+              "pattern": "^https?://"
+            }
+          }
+        }
+      ]
+    },
+    "siteAction": {
+      "title": "SiteAction",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "target"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "$ref": "#/$defs/linkTarget"
+        }
+      }
+    },
+    "DishDetailSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "dish"
+        },
+        "variant": {
+          "const": "detail"
+        },
+        "content": {
+          "title": "Dish Detail",
+          "type": "object",
+          "required": [
+            "slug",
+            "back",
+            "order",
+            "orderNote"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "slug": {
+              "type": "string",
+              "pattern": "^[a-z0-9-]+$"
+            },
+            "back": {
+              "$ref": "#/$defs/siteAction"
+            },
+            "order": {
+              "$ref": "#/$defs/siteAction"
+            },
+            "orderNote": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "title": "DishDetailSection"
+    },
+    "DishesFeaturedSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "dishes"
+        },
+        "variant": {
+          "const": "featured"
+        },
+        "content": {
+          "title": "Featured Dishes",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "action",
+            "items"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "$ref": "#/$defs/siteAction"
+            },
+            "items": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "object",
+                "required": [
+                  "slug"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "slug": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "DishesFeaturedSection"
+    },
+    "DishesPairSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "dishes"
+        },
+        "variant": {
+          "const": "pair"
+        },
+        "content": {
+          "title": "Featured Dishes",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "action",
+            "items"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "$ref": "#/$defs/siteAction"
+            },
+            "items": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 3,
+              "items": {
+                "type": "object",
+                "required": [
+                  "slug"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "slug": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "DishesPairSection"
+    },
+    "FaqIndexSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "faq"
+        },
+        "variant": {
+          "const": "index"
+        },
+        "content": {
+          "title": "FAQ Index",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "groups",
+            "contact"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "groups": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "name",
+                  "items"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "items": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "id",
+                        "question",
+                        "answer"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "id": {
+                          "type": "string",
+                          "pattern": "^[a-z0-9-]+$"
+                        },
+                        "question": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "answer": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "link": {
+                          "$ref": "#/$defs/siteAction"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "contact": {
+              "type": "object",
+              "required": [
+                "title",
+                "body",
+                "phone",
+                "phoneHref"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "body": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "phone": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "phoneHref": {
+                  "type": "string",
+                  "pattern": "^tel:\\+"
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "FaqIndexSection"
+    },
+    "FaqPreviewSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "faq"
+        },
+        "variant": {
+          "const": "preview"
+        },
+        "content": {
+          "title": "FAQ Preview",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "itemIds"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "itemIds": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 5,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      },
+      "title": "FaqPreviewSection"
+    },
+    "FaqSplitSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "faq"
+        },
+        "variant": {
+          "const": "split"
+        },
+        "content": {
+          "title": "FAQ Preview",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "itemIds",
+            "allFaq"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "itemIds": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 4,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "allFaq": {
+              "$ref": "#/$defs/siteAction"
+            }
+          }
+        }
+      },
+      "title": "FaqSplitSection"
+    },
+    "FooterSiteSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "footer"
+        },
+        "variant": {
+          "const": "site"
+        },
+        "content": {
+          "title": "Site Footer",
+          "type": "object",
+          "required": [
+            "brandName",
+            "navLabel",
+            "image",
+            "details",
+            "action",
+            "links",
+            "legalLinks",
+            "note"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "brandName": {
+              "type": "string",
+              "minLength": 1
+            },
+            "navLabel": {
+              "type": "string",
+              "minLength": 1
+            },
+            "image": {
+              "$ref": "#/$defs/media"
+            },
+            "details": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "lines"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "lines": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            },
+            "action": {
+              "$ref": "#/$defs/siteAction"
+            },
+            "links": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "label",
+                  "target"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "target": {
+                    "$ref": "#/$defs/linkTarget"
+                  }
+                }
+              }
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "legalLinks": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "label",
+                  "target"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "target": {
+                    "$ref": "#/$defs/linkTarget"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "FooterSiteSection"
+    },
+    "HeaderCompactSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "header"
+        },
+        "variant": {
+          "const": "compact"
+        },
+        "content": {
+          "title": "Compact Site Header",
+          "type": "object",
+          "required": [
+            "brandName",
+            "brandTarget",
+            "navLabel",
+            "mobileNavLabel",
+            "toggleLabel",
+            "closeLabel",
+            "items",
+            "order"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "brandName": {
+              "type": "string",
+              "minLength": 1
+            },
+            "brandTarget": {
+              "$ref": "#/$defs/linkTarget"
+            },
+            "navLabel": {
+              "type": "string",
+              "minLength": 1
+            },
+            "mobileNavLabel": {
+              "type": "string",
+              "minLength": 1
+            },
+            "toggleLabel": {
+              "type": "string",
+              "minLength": 1
+            },
+            "closeLabel": {
+              "type": "string",
+              "minLength": 1
+            },
+            "items": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "label",
+                  "target"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$"
+                  },
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "target": {
+                    "$ref": "#/$defs/linkTarget"
+                  }
+                }
+              }
+            },
+            "order": {
+              "$ref": "#/$defs/siteAction"
+            }
+          }
+        }
+      },
+      "title": "HeaderCompactSection"
+    },
+    "HeroEditorialSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "hero"
+        },
+        "variant": {
+          "const": "editorial"
+        },
+        "content": {
+          "title": "Editorial Hero",
+          "type": "object",
+          "required": [
+            "title",
+            "description",
+            "actions",
+            "primaryImage",
+            "secondaryImage"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "eyebrow": {
+              "type": "string",
+              "minLength": 1
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "actions": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 2,
+              "items": {
+                "$ref": "#/$defs/siteAction"
+              }
+            },
+            "primaryImage": {
+              "$ref": "#/$defs/media"
+            },
+            "secondaryImage": {
+              "$ref": "#/$defs/media"
+            }
+          }
+        }
+      },
+      "title": "HeroEditorialSection"
+    },
+    "HeroPosterSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "hero"
+        },
+        "variant": {
+          "const": "poster"
+        },
+        "content": {
+          "title": "Poster Hero",
+          "type": "object",
+          "required": [
+            "headline",
+            "brandName",
+            "brandTagline",
+            "description",
+            "action",
+            "image",
+            "mark"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "headline": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 3,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "brandName": {
+              "type": "string",
+              "minLength": 1
+            },
+            "brandTagline": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "$ref": "#/$defs/siteAction"
+            },
+            "image": {
+              "$ref": "#/$defs/media"
+            },
+            "mark": {
+              "$ref": "#/$defs/media"
+            }
+          }
+        }
+      },
+      "title": "HeroPosterSection"
+    },
+    "LegalDocumentSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "legal"
+        },
+        "variant": {
+          "const": "document"
+        },
+        "content": {
+          "title": "Legal Document",
+          "type": "object",
+          "required": [
+            "title",
+            "updated",
+            "intro",
+            "sections"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "updated": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sections": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "heading",
+                  "paragraphs"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$"
+                  },
+                  "heading": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "paragraphs": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "LegalDocumentSection"
+    },
+    "LocationsIndexSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "locations"
+        },
+        "variant": {
+          "const": "index"
+        },
+        "content": {
+          "title": "Locations Index",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "navLabel",
+            "mapTitlePrefix",
+            "branches"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "navLabel": {
+              "type": "string",
+              "minLength": 1
+            },
+            "mapTitlePrefix": {
+              "type": "string",
+              "minLength": 1
+            },
+            "branches": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "name",
+                  "city",
+                  "addressLines",
+                  "phone",
+                  "phoneHref",
+                  "hours",
+                  "directionsHref",
+                  "mapQuery",
+                  "photo",
+                  "accessibility",
+                  "parking",
+                  "orderHref"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "city": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "addressLines": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  },
+                  "phone": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "phoneHref": {
+                    "type": "string",
+                    "pattern": "^tel:\\+"
+                  },
+                  "hours": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "label",
+                        "value"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "label": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "value": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    }
+                  },
+                  "directionsHref": {
+                    "type": "string",
+                    "pattern": "^https://"
+                  },
+                  "mapQuery": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "photo": {
+                    "$ref": "#/$defs/media"
+                  },
+                  "accessibility": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "parking": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "orderHref": {
+                    "type": "string",
+                    "pattern": "^https://"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "LocationsIndexSection"
+    },
+    "LocationsPickerSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "locations"
+        },
+        "variant": {
+          "const": "picker"
+        },
+        "content": {
+          "title": "Location Picker",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "mapTitlePrefix",
+            "branchIds",
+            "allLocations"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "mapTitlePrefix": {
+              "type": "string",
+              "minLength": 1
+            },
+            "branchIds": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "allLocations": {
+              "$ref": "#/$defs/siteAction"
+            }
+          }
+        }
+      },
+      "title": "LocationsPickerSection"
+    },
+    "LocationsPreviewSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "locations"
+        },
+        "variant": {
+          "const": "preview"
+        },
+        "content": {
+          "title": "Locations Preview",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "mapTitlePrefix",
+            "branchIds",
+            "allLocations"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "mapTitlePrefix": {
+              "type": "string",
+              "minLength": 1
+            },
+            "branchIds": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "allLocations": {
+              "$ref": "#/$defs/siteAction"
+            }
+          }
+        }
+      },
+      "title": "LocationsPreviewSection"
+    },
+    "MenuBoardSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "menu"
+        },
+        "variant": {
+          "const": "board"
+        },
+        "content": {
+          "title": "Full Menu Board",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "navLabel",
+            "categories"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "navLabel": {
+              "type": "string",
+              "minLength": 1
+            },
+            "categories": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "name",
+                  "items"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "intro": {
+                    "type": "string"
+                  },
+                  "items": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "slug",
+                        "name",
+                        "description",
+                        "story",
+                        "image"
+                      ],
+                      "additionalProperties": false,
+                      "properties": {
+                        "slug": {
+                          "type": "string",
+                          "pattern": "^[a-z0-9-]+$"
+                        },
+                        "name": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "description": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "story": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "price": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "marketPrice": {
+                          "type": "boolean"
+                        },
+                        "variants": {
+                          "type": "array",
+                          "minItems": 2,
+                          "items": {
+                            "type": "object",
+                            "required": [
+                              "label",
+                              "price"
+                            ],
+                            "additionalProperties": false,
+                            "properties": {
+                              "label": {
+                                "type": "string",
+                                "minLength": 1
+                              },
+                              "price": {
+                                "type": "string",
+                                "minLength": 1
+                              }
+                            }
+                          }
+                        },
+                        "image": {
+                          "$ref": "#/$defs/media"
+                        },
+                        "ingredients": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "dietary": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        },
+                        "allergens": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "minLength": 1
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "MenuBoardSection"
+    },
+    "ReviewsGridSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "reviews"
+        },
+        "variant": {
+          "const": "grid"
+        },
+        "content": {
+          "title": "Guest Reviews Grid",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "note",
+            "items"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "items": {
+              "type": "array",
+              "minItems": 6,
+              "maxItems": 6,
+              "items": {
+                "type": "object",
+                "required": [
+                  "quote",
+                  "attribution"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "quote": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "attribution": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "ReviewsGridSection"
+    },
+    "ReviewsStripSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "reviews"
+        },
+        "variant": {
+          "const": "strip"
+        },
+        "content": {
+          "title": "Reviews Strip",
+          "type": "object",
+          "required": [
+            "title",
+            "note",
+            "items"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "note": {
+              "type": "string",
+              "minLength": 1
+            },
+            "items": {
+              "type": "array",
+              "minItems": 6,
+              "maxItems": 6,
+              "items": {
+                "type": "object",
+                "required": [
+                  "quote",
+                  "attribution"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "quote": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "attribution": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "branch": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "ReviewsStripSection"
+    },
+    "StoryChaptersSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "story"
+        },
+        "variant": {
+          "const": "chapters"
+        },
+        "content": {
+          "title": "Photograph Story Panel",
+          "type": "object",
+          "required": [
+            "label",
+            "lead",
+            "image",
+            "chapters"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "lead": {
+              "type": "string",
+              "minLength": 1
+            },
+            "image": {
+              "$ref": "#/$defs/media"
+            },
+            "chapters": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 4,
+              "items": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "paragraph"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "paragraph": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "StoryChaptersSection"
+    },
+    "StoryOpeningSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "story"
+        },
+        "variant": {
+          "const": "opening"
+        },
+        "content": {
+          "title": "Story Opening",
+          "type": "object",
+          "required": [
+            "emblem",
+            "title",
+            "intro"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "emblem": {
+              "$ref": "#/$defs/media"
+            },
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      },
+      "title": "StoryOpeningSection"
+    },
+    "StoryOverlaySection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "story"
+        },
+        "variant": {
+          "const": "overlay"
+        },
+        "content": {
+          "title": "Story Overlay",
+          "type": "object",
+          "required": [
+            "title",
+            "paragraphs",
+            "action",
+            "image",
+            "detailImage"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "paragraphs": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 2,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "action": {
+              "$ref": "#/$defs/siteAction"
+            },
+            "image": {
+              "$ref": "#/$defs/media"
+            },
+            "detailImage": {
+              "$ref": "#/$defs/media"
+            }
+          }
+        }
+      },
+      "title": "StoryOverlaySection"
+    },
+    "StoryPrinciplesSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "story"
+        },
+        "variant": {
+          "const": "principles"
+        },
+        "content": {
+          "title": "Three Principles",
+          "type": "object",
+          "required": [
+            "label",
+            "statement",
+            "items"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "statement": {
+              "type": "string",
+              "minLength": 1
+            },
+            "items": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "description"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "action": {
+                    "$ref": "#/$defs/siteAction"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "StoryPrinciplesSection"
+    },
+    "StoryTeamSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "story"
+        },
+        "variant": {
+          "const": "team"
+        },
+        "content": {
+          "title": "Kitchen Team",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "members"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "members": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "name",
+                  "role"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$"
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "role": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "note": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "StoryTeamSection"
+    },
+    "StoryTeaserSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "story"
+        },
+        "variant": {
+          "const": "teaser"
+        },
+        "content": {
+          "title": "Story Teaser Band",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "action",
+            "image"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "action": {
+              "$ref": "#/$defs/siteAction"
+            },
+            "image": {
+              "$ref": "#/$defs/media"
+            },
+            "caption": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "title": "StoryTeaserSection"
+    },
+    "StoryTimelineSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "type",
+        "variant",
+        "content"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "const": "story"
+        },
+        "variant": {
+          "const": "timeline"
+        },
+        "content": {
+          "title": "Story Timeline",
+          "type": "object",
+          "required": [
+            "title",
+            "intro",
+            "entries"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "title": {
+              "type": "string",
+              "minLength": 1
+            },
+            "intro": {
+              "type": "string",
+              "minLength": 1
+            },
+            "image": {
+              "$ref": "#/$defs/media"
+            },
+            "caption": {
+              "type": "string",
+              "minLength": 1
+            },
+            "entries": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 6,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "label",
+                  "title",
+                  "description"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9-]+$"
+                  },
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "description": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "title": "StoryTimelineSection"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/dishes.featured.schema.json",
+  "title": "Featured Dishes",
+  "type": "object",
+  "required": ["title", "intro", "action", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "intro": { "type": "string", "minLength": 1 },
+    "action": { "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction" },
+    "items": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "required": ["slug"],
+        "additionalProperties": false,
+        "properties": {
+          "slug": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

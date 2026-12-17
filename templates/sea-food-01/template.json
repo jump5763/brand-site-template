@@ -1,0 +1,16 @@
+{
+  "id": "sea-food-01",
+  "templateVersion": "1.0.0",
+  "name": "sea-food-01",
+  "description": "sea-food-01",
+  "tags": [],
+  "formatVersion": 1,
+  "projectRoot": ".",
+  "contentFile": "src/site-schema/current.json",
+  "preview": {
+    "pagePath": "/",
+    "cover": "previews/cover.png",
+    "width": 1600,
+    "height": 900
+  }
+}

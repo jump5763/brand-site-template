@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/dish.detail.schema.json",
+  "title": "Dish Detail",
+  "type": "object",
+  "required": ["slug", "back", "order", "orderNote"],
+  "additionalProperties": false,
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "back": { "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction" },
+    "order": { "$ref": "https://codeforma.local/site-schema/core#/$defs/siteAction" },
+    "orderNote": { "type": "string", "minLength": 1 }
+  }
+}

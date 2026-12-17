@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "story.teaser",
+  "type": "story",
+  "variant": "teaser",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Story Teaser Band",
+    "description": "Full-width tinted band that introduces the restaurant's story with copy at the upper left and a square photograph at the lower right.",
+    "useWhen": ["A page needs a quiet editorial pause that links to the story page"],
+    "avoidWhen": ["The page needs the complete story, team, or multiple photographs"],
+    "rendering": "server"
+  }
+}

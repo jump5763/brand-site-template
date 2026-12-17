@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "locations.preview",
+  "type": "locations",
+  "variant": "preview",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Locations Preview",
+    "description": "Compact branch selector synchronized with address, hours, phone, directions, and a map, resolved from the locations index.",
+    "useWhen": ["A page needs branch switching in a narrow band and a link to the full locations page"],
+    "avoidWhen": ["The page must show complete branch records, photographs, or practical notes"],
+    "rendering": "client-island"
+  }
+}

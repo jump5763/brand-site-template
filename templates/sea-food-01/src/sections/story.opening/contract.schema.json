@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/story.opening.schema.json",
+  "title": "Story Opening",
+  "type": "object",
+  "required": ["emblem", "title", "intro"],
+  "additionalProperties": false,
+  "properties": {
+    "emblem": { "$ref": "https://codeforma.local/site-schema/core#/$defs/media" },
+    "title": { "type": "string", "minLength": 1 },
+    "intro": { "type": "string", "minLength": 1 }
+  }
+}

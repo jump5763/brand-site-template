@@ -1,0 +1,22 @@
+{
+  "placement": "page",
+  "id": "faq.split",
+  "type": "faq",
+  "variant": "split",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Centred FAQ Preview",
+    "description": "A narrow centred column with a centred heading and short introduction, an accordion of selected answers drawn from the FAQ index, and a link through to the full FAQ page beneath them.",
+    "useWhen": [
+      "A few frequent questions should preview the full FAQ page in a calm, centred block",
+      "Visitors need a route from the preview into the complete answer list",
+      "No photograph is needed beside the questions"
+    ],
+    "avoidWhen": [
+      "Every question and answer must be shown in one place",
+      "Questions are grouped by category"
+    ],
+    "rendering": "client-island"
+  }
+}

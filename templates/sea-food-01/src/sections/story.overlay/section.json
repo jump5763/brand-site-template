@@ -1,0 +1,22 @@
+{
+  "placement": "page",
+  "id": "story.overlay",
+  "type": "story",
+  "variant": "overlay",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Story Card over a Parallax Photograph",
+    "description": "A full-screen story photograph used as the section background, drifting slower than the page as a parallax layer while a white content card laid over its bottom-left scrolls normally with the page: a small secondary photograph, the story heading, one or two short paragraphs and a link to the full story. Nothing is pinned, so the following section simply continues the page flow.",
+    "useWhen": [
+      "A wide photograph can hold a full screen with the story excerpt laid over it",
+      "The photograph should move slower than the page for a parallax effect",
+      "The story needs a short excerpt and a link to its own page"
+    ],
+    "avoidWhen": [
+      "The whole story should be readable inline",
+      "Photographs on the page should sit still instead of moving at different speeds"
+    ],
+    "rendering": "client-island"
+  }
+}

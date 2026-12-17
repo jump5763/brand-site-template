@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "hero.editorial",
+  "type": "hero",
+  "variant": "editorial",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Editorial Hero",
+    "description": "Page-opening eyebrow, display headline, introduction, primary action, and a two-photo strip with a dominant left frame.",
+    "useWhen": ["A page opens with one message, one action, and one defining pair of photographs"],
+    "avoidWhen": ["The opening needs a form, a carousel, or more than two images"],
+    "rendering": "server"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "placement": "page",
+  "id": "faq.preview",
+  "type": "faq",
+  "variant": "preview",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "FAQ Preview",
+    "description": "Split heading and accordion quoting a few answers resolved from the FAQ index.",
+    "useWhen": ["A page needs three to five frequent questions that stay identical to the FAQ index"],
+    "avoidWhen": ["The page needs the complete grouped question set"],
+    "rendering": "client-island"
+  }
+}
