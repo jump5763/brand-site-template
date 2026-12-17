@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "story.preview",
+  "type": "story",
+  "variant": "preview",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Story Preview Split",
+    "description": "Edge-to-edge editorial band split 60/40: a full-height brick-red panel carrying the oversized heading, short paragraph and story link on the left, with a single full-bleed photograph on the right that drifts in parallax as the page scrolls. Stacks to copy-then-photo on smaller screens.",
+    "useWhen": [
+      "Introducing the restaurant story with one strong photograph and a short passage",
+      "A page needs an editorial break that pairs copy with a single image"
+    ],
+    "avoidWhen": [
+      "The full brand narrative belongs on the page itself",
+      "Several photographs must be shown together"
+    ],
+    "rendering": "server"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "locations.preview",
+  "type": "locations",
+  "variant": "preview",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Branch Finder Preview",
+    "description": "Centred section heading and introduction with a filled all-locations button directly beneath them, followed by an edge-to-edge carousel of branch cards. The strip opens on the first branch, centred, with empty space to its left, and stops at the last branch instead of wrapping. Each card pairs a Google map on the left half with neighbourhood, address, phone, seven-day hours and directions on the right half. The round arrow buttons centred below the strip step forward and back and disable at either end, all driven by the branch data owned by the Locations page.",
+    "useWhen": [
+      "Previewing branch choice on a home page",
+      "A page needs an interactive map with contact details beside it"
+    ],
+    "avoidWhen": [
+      "The page must list every branch with extended pickup and parking detail",
+      "No branch data exists elsewhere in the site"
+    ],
+    "rendering": "client-island"
+  }
+}

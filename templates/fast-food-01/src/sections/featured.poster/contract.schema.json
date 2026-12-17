@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/featured.poster",
+  "title": "Featured Menu Deck",
+  "type": "object",
+  "required": ["title", "intro", "action", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "intro": { "type": "string", "minLength": 1 },
+    "action": { "$ref": "#/$defs/action" },
+    "items": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["slug"],
+        "properties": {
+          "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "target": { "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget" },
+    "action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "target"],
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "target": { "$ref": "#/$defs/target" }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "menu.item",
+  "type": "menu",
+  "variant": "item",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Menu Item Detail",
+    "description": "One shareable menu item page: a dish photograph with a zoom control on the left that stays put while the page scrolls, and a single right-hand column holding the back link, item name, price, description and ordering action, with the dish story directly beneath the description. Details are resolved from the menu catalog by slug.",
+    "useWhen": [
+      "A menu item needs its own linkable, shareable page",
+      "The same item data must stay consistent with the menu catalog"
+    ],
+    "avoidWhen": [
+      "The item does not exist in the menu catalog",
+      "A short in-page item card is enough"
+    ],
+    "rendering": "server"
+  }
+}

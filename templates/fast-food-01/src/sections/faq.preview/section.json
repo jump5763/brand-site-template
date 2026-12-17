@@ -1,0 +1,22 @@
+{
+  "placement": "page",
+  "id": "faq.preview",
+  "type": "faq",
+  "variant": "preview",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Centred FAQ Preview",
+    "description": "Centred heading and introduction on the pale blue band, followed by a centred question accordion with each question and its plus/minus control at opposite ends and left-aligned answers, then a filled all-questions button beneath it. Answers are reused from the FAQ page; no photograph is shown.",
+    "useWhen": [
+      "Surfacing the first few practical answers on a home page",
+      "A centred, typographic question block fits better than a split with a photograph",
+      "A single filled button should send readers to the complete question set"
+    ],
+    "avoidWhen": [
+      "The reader needs the grouped, complete question set",
+      "No approved answers exist yet"
+    ],
+    "rendering": "server"
+  }
+}

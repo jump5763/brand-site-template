@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "hero.split",
+  "type": "hero",
+  "variant": "split",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Split Hero with Wide Photo",
+    "description": "Brick-red copy field with a display headline, supporting paragraph and one action, followed by a near-full-width photograph and a slim brand strip.",
+    "useWhen": [
+      "Opening a page that needs one dominant message and one wide landscape photograph",
+      "A hero where the headline and the description sit side by side above a shared image"
+    ],
+    "avoidWhen": [
+      "An interior page that leads with a centered editorial title",
+      "A hero that needs multiple competing actions"
+    ],
+    "rendering": "server"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "locations.page",
+  "type": "locations",
+  "variant": "page",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Branch Directory",
+    "description": "Owns the branch data. Renders a white, deliberately simple directory: a page heading, neighborhood pills that switch the selected counter, and one branch block showing the storefront photograph beside the branch name, address, phone number and seven-day opening hours, followed by a wide Google map of that counter, with shareable branch URLs.",
+    "useWhen": [
+      "The site must list every branch with full contact detail",
+      "Other pages need a single editable branch source"
+    ],
+    "avoidWhen": [
+      "Only one branch exists",
+      "A compact map preview is enough"
+    ],
+    "rendering": "client-island"
+  }
+}

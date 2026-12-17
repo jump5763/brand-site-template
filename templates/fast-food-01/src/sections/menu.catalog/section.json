@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "menu.catalog",
+  "type": "menu",
+  "variant": "catalog",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Complete Menu Catalog",
+    "description": "Owns the restaurant's full menu catalog. Renders a title zone, sticky category anchors, a large overhead meal photograph and a continuous burgundy menu column with linked item names and aligned prices.",
+    "useWhen": [
+      "A page must list every item from every category on one page",
+      "Item detail pages or featured-item blocks need a single menu source"
+    ],
+    "avoidWhen": [
+      "Only a small curated selection is required",
+      "A category needs filtering or search rather than anchors"
+    ],
+    "rendering": "client-island"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "placement": "layout.header",
+  "id": "header.pill",
+  "type": "header",
+  "variant": "pill",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Cream Header with White Pill Navigation",
+    "description": "Full-width cream bar with a freestanding wordmark on the left and tightly grouped white capsule navigation plus a filled burgundy order pill on the right, collapsing into a 44px mobile menu.",
+    "useWhen": [
+      "The site needs one shared header with capsule navigation"
+    ],
+    "avoidWhen": [
+      "A page requires its own isolated navigation"
+    ],
+    "rendering": "client-island"
+  }
+}

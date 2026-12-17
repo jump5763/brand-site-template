@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/locations.page",
+  "title": "Branch Directory",
+  "type": "object",
+  "required": ["title", "intro", "branches"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "intro": { "type": "string", "minLength": 1 },
+    "note": { "type": "string" },
+    "branches": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/branch" }
+    }
+  },
+  "$defs": {
+    "media": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "path", "alt"],
+      "properties": {
+        "kind": { "const": "image" },
+        "path": { "type": "string", "pattern": "^(\\/media\\/|https:\\/\\/)" },
+        "alt": { "type": "string" },
+        "width": { "type": "integer", "minimum": 1 },
+        "height": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "branch": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slug",
+        "name",
+        "neighborhood",
+        "address",
+        "phoneDisplay",
+        "phoneHref",
+        "hours",
+        "mapQuery",
+        "directionsHref",
+        "storefront",
+        "details"
+      ],
+      "properties": {
+        "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "name": { "type": "string", "minLength": 1 },
+        "neighborhood": { "type": "string", "minLength": 1 },
+        "summary": { "type": "string" },
+        "address": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 4,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "phoneDisplay": { "type": "string", "minLength": 1 },
+        "phoneHref": { "type": "string", "pattern": "^tel:" },
+        "hours": {
+          "type": "array",
+          "minItems": 7,
+          "maxItems": 7,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["day", "time"],
+            "properties": {
+              "day": { "type": "string", "minLength": 1 },
+              "time": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "mapQuery": { "type": "string", "minLength": 1 },
+        "directionsHref": { "type": "string", "pattern": "^https:\\/\\/" },
+        "orderHref": { "type": "string", "pattern": "^https:\\/\\/" },
+        "storefront": { "$ref": "#/$defs/media" },
+        "details": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["label", "value"],
+            "properties": {
+              "label": { "type": "string", "minLength": 1 },
+              "value": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    }
+  }
+}

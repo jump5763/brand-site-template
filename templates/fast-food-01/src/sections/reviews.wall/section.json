@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "reviews.wall",
+  "type": "reviews",
+  "variant": "wall",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Guest Reviews",
+    "description": "A calm white testimonial band: a left-aligned heading with an optional intro and a visible disclosure note, followed by six equal quote cards on a three-column grid. Each card has a 16px radius, a thin border, a quote in body text and an author line with metadata; no photography.",
+    "useWhen": [
+      "Six approved guest quotes are available and should read as a quiet, text-led band",
+      "A page needs a light closing testimonial section between denser sections"
+    ],
+    "avoidWhen": [
+      "Only one or two short quotes are available",
+      "Quotes are not approved for publication"
+    ],
+    "rendering": "server"
+  }
+}

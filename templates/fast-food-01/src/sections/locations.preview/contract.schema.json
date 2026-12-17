@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/locations.preview",
+  "title": "Branch Finder Preview",
+  "type": "object",
+  "required": ["title", "intro", "action"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "intro": { "type": "string", "minLength": 1 },
+    "action": { "$ref": "#/$defs/action" }
+  },
+  "$defs": {
+    "target": { "$ref": "https://codeforma.local/site-schema/core#/$defs/linkTarget" },
+    "action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "target"],
+      "properties": {
+        "label": { "type": "string", "minLength": 1 },
+        "target": { "$ref": "#/$defs/target" }
+      }
+    }
+  }
+}

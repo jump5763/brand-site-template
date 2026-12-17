@@ -1,0 +1,562 @@
+[
+  {
+    "id": "faq.page",
+    "type": "faq",
+    "variant": "page",
+    "placement": "page",
+    "title": "Grouped FAQ",
+    "description": "Owns the approved FAQ answers. Renders a centred title area and centred group headings above keyboard-operable accordions with burgundy dividers, each question paired with its plus/minus control at the opposite end and its answer left-aligned.",
+    "useWhen": [
+      "A dedicated questions page is required",
+      "Other pages reuse the approved answers"
+    ],
+    "avoidWhen": [
+      "Only three or four questions are needed",
+      "Answers are still draft copy"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "note",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "groups",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "faq.preview",
+    "type": "faq",
+    "variant": "preview",
+    "placement": "page",
+    "title": "Centred FAQ Preview",
+    "description": "Centred heading and introduction on the pale blue band, followed by a centred question accordion with each question and its plus/minus control at opposite ends and left-aligned answers, then a filled all-questions button beneath it. Answers are reused from the FAQ page; no photograph is shown.",
+    "useWhen": [
+      "Surfacing the first few practical answers on a home page",
+      "A centred, typographic question block fits better than a split with a photograph",
+      "A single filled button should send readers to the complete question set"
+    ],
+    "avoidWhen": [
+      "The reader needs the grouped, complete question set",
+      "No approved answers exist yet"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "limit",
+        "required": true,
+        "type": "integer"
+      }
+    ]
+  },
+  {
+    "id": "featured.poster",
+    "type": "featured",
+    "variant": "poster",
+    "placement": "page",
+    "title": "Featured Items Deck",
+    "description": "A centered h2 title and intro above two to four featured menu items that start as a stacked pile and spread into a single row (two columns on tablet) as the section scrolls into view, followed by a centered link to the full menu. Card names, prices, descriptions and images resolve from the menu catalog.",
+    "useWhen": [
+      "A home or landing page should preview two to four menu items from the menu catalog",
+      "A heading block and a single menu call to action frame the featured selection"
+    ],
+    "avoidWhen": [
+      "The page needs the complete menu list",
+      "Featured items are not part of the menu catalog",
+      "More than four items must be shown at once"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "items",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "footer.wordmark",
+    "type": "footer",
+    "variant": "wordmark",
+    "placement": "layout.footer",
+    "title": "Wordmark Band Footer",
+    "description": "Oversized clipped burgundy wordmark band on pale blue, then a four-column site grid: brand name with a short introduction, the Explore navigation column, a Follow column listing Instagram, Facebook, RedNote, TikTok and X, and a Visit address column. It closes with a small copyright row that also carries the policy and credit links.",
+    "useWhen": [
+      "The site needs one shared footer that carries the brand wordmark",
+      "The FAQ link should be available on every page"
+    ],
+    "avoidWhen": [
+      "A minimal footer is sufficient"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "brandName",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "columns",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "visit",
+        "required": true,
+        "type": "object"
+      },
+      {
+        "name": "social",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "copyright",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "meta",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "header.pill",
+    "type": "header",
+    "variant": "pill",
+    "placement": "layout.header",
+    "title": "Cream Header with White Pill Navigation",
+    "description": "Full-width cream bar with a freestanding wordmark on the left and tightly grouped white capsule navigation plus a filled burgundy order pill on the right, collapsing into a 44px mobile menu.",
+    "useWhen": [
+      "The site needs one shared header with capsule navigation"
+    ],
+    "avoidWhen": [
+      "A page requires its own isolated navigation"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "brandName",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "navigation",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "action",
+        "required": true,
+        "type": "object"
+      }
+    ]
+  },
+  {
+    "id": "hero.split",
+    "type": "hero",
+    "variant": "split",
+    "placement": "page",
+    "title": "Split Hero with Wide Photo",
+    "description": "Brick-red copy field with a display headline, supporting paragraph and one action, followed by a near-full-width photograph and a slim brand strip.",
+    "useWhen": [
+      "Opening a page that needs one dominant message and one wide landscape photograph",
+      "A hero where the headline and the description sit side by side above a shared image"
+    ],
+    "avoidWhen": [
+      "An interior page that leads with a centered editorial title",
+      "A hero that needs multiple competing actions"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "headline",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "image",
+        "required": true
+      },
+      {
+        "name": "stripPhrase",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "stripNote",
+        "required": false,
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "id": "legal.page",
+    "type": "legal",
+    "variant": "page",
+    "placement": "page",
+    "title": "Legal Document Page",
+    "description": "Left-aligned long-form policy page: the document title and a short lead line sit on the site grid, then the policy clauses run as hairline-divided rows at a 720px reading measure, with an optional small note under the last clause.",
+    "useWhen": [
+      "A page holds a privacy policy, terms of service or similar long-form legal document",
+      "Approved clause copy is available as short titled passages"
+    ],
+    "avoidWhen": [
+      "The content is marketing or brand storytelling",
+      "The page needs photographs or product detail"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "note",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "sections",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "locations.page",
+    "type": "locations",
+    "variant": "page",
+    "placement": "page",
+    "title": "Branch Directory",
+    "description": "Owns the branch data. Renders a white, deliberately simple directory: a page heading, neighborhood pills that switch the selected counter, and one branch block showing the storefront photograph beside the branch name, address, phone number and seven-day opening hours, followed by a wide Google map of that counter, with shareable branch URLs.",
+    "useWhen": [
+      "The site must list every branch with full contact detail",
+      "Other pages need a single editable branch source"
+    ],
+    "avoidWhen": [
+      "Only one branch exists",
+      "A compact map preview is enough"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "note",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "branches",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "locations.preview",
+    "type": "locations",
+    "variant": "preview",
+    "placement": "page",
+    "title": "Branch Finder Preview",
+    "description": "Centred section heading and introduction with a filled all-locations button directly beneath them, followed by an edge-to-edge carousel of branch cards. The strip opens on the first branch, centred, with empty space to its left, and stops at the last branch instead of wrapping. Each card pairs a Google map on the left half with neighbourhood, address, phone, seven-day hours and directions on the right half. The round arrow buttons centred below the strip step forward and back and disable at either end, all driven by the branch data owned by the Locations page.",
+    "useWhen": [
+      "Previewing branch choice on a home page",
+      "A page needs an interactive map with contact details beside it"
+    ],
+    "avoidWhen": [
+      "The page must list every branch with extended pickup and parking detail",
+      "No branch data exists elsewhere in the site"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "menu.catalog",
+    "type": "menu",
+    "variant": "catalog",
+    "placement": "page",
+    "title": "Complete Menu Catalog",
+    "description": "Owns the restaurant's full menu catalog. Renders a title zone, sticky category anchors, a large overhead meal photograph and a continuous burgundy menu column with linked item names and aligned prices.",
+    "useWhen": [
+      "A page must list every item from every category on one page",
+      "Item detail pages or featured-item blocks need a single menu source"
+    ],
+    "avoidWhen": [
+      "Only a small curated selection is required",
+      "A category needs filtering or search rather than anchors"
+    ],
+    "rendering": "client-island",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "heroImage",
+        "required": true
+      },
+      {
+        "name": "categories",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "menu.item",
+    "type": "menu",
+    "variant": "item",
+    "placement": "page",
+    "title": "Menu Item Detail",
+    "description": "One shareable menu item page: a dish photograph with a zoom control on the left that stays put while the page scrolls, and a single right-hand column holding the back link, item name, price, description and ordering action, with the dish story directly beneath the description. Details are resolved from the menu catalog by slug.",
+    "useWhen": [
+      "A menu item needs its own linkable, shareable page",
+      "The same item data must stay consistent with the menu catalog"
+    ],
+    "avoidWhen": [
+      "The item does not exist in the menu catalog",
+      "A short in-page item card is enough"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "slug",
+        "required": true,
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "id": "reviews.wall",
+    "type": "reviews",
+    "variant": "wall",
+    "placement": "page",
+    "title": "Guest Reviews",
+    "description": "A calm white testimonial band: a left-aligned heading with an optional intro and a visible disclosure note, followed by six equal quote cards on a three-column grid. Each card has a 16px radius, a thin border, a quote in body text and an author line with metadata; no photography.",
+    "useWhen": [
+      "Six approved guest quotes are available and should read as a quiet, text-led band",
+      "A page needs a light closing testimonial section between denser sections"
+    ],
+    "avoidWhen": [
+      "Only one or two short quotes are available",
+      "Quotes are not approved for publication"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "intro",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "note",
+        "required": false,
+        "type": "string"
+      },
+      {
+        "name": "reviews",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  },
+  {
+    "id": "story.page",
+    "type": "story",
+    "variant": "page",
+    "placement": "page",
+    "title": "Editorial Brand Story Page",
+    "description": "Editorial opening on the site grid: the page title and lead line on the left, a small burgundy establishment-year mark on the right, followed by a 21:9 feature photograph. Story passages are set as hairline-divided rows rather than cards, then a full-bleed deep burgundy kitchen practice band pairs the cooking image with copy, and a three-column portrait grid closes the page with the team.",
+    "useWhen": [
+      "A page is dedicated to the restaurant's history, kitchen practice and people",
+      "Approved history and kitchen copy plus at least one story photograph exist"
+    ],
+    "avoidWhen": [
+      "Only a short story preview is needed",
+      "Team details are unverified"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "mark",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "introLine",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "blocks",
+        "required": true,
+        "type": "array"
+      },
+      {
+        "name": "featureImage",
+        "required": true
+      },
+      {
+        "name": "kitchen",
+        "required": true,
+        "type": "object"
+      },
+      {
+        "name": "team",
+        "required": false,
+        "type": "object"
+      },
+      {
+        "name": "note",
+        "required": false,
+        "type": "string"
+      }
+    ]
+  },
+  {
+    "id": "story.preview",
+    "type": "story",
+    "variant": "preview",
+    "placement": "page",
+    "title": "Story Preview Split",
+    "description": "Edge-to-edge editorial band split 60/40: a full-height brick-red panel carrying the oversized heading, short paragraph and story link on the left, with a single full-bleed photograph on the right that drifts in parallax as the page scrolls. Stacks to copy-then-photo on smaller screens.",
+    "useWhen": [
+      "Introducing the restaurant story with one strong photograph and a short passage",
+      "A page needs an editorial break that pairs copy with a single image"
+    ],
+    "avoidWhen": [
+      "The full brand narrative belongs on the page itself",
+      "Several photographs must be shown together"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "title",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "description",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "image",
+        "required": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "faq.page",
+  "type": "faq",
+  "variant": "page",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Grouped FAQ",
+    "description": "Owns the approved FAQ answers. Renders a centred title area and centred group headings above keyboard-operable accordions with burgundy dividers, each question paired with its plus/minus control at the opposite end and its answer left-aligned.",
+    "useWhen": [
+      "A dedicated questions page is required",
+      "Other pages reuse the approved answers"
+    ],
+    "avoidWhen": [
+      "Only three or four questions are needed",
+      "Answers are still draft copy"
+    ],
+    "rendering": "server"
+  }
+}

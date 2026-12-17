@@ -1,0 +1,1798 @@
+{
+  "siteId": "stack-house",
+  "siteUrl": "https://stackhouse.example.com",
+  "theme": {
+    "fonts": {
+      "heading": "League Gothic",
+      "typography": "Jost"
+    },
+    "colors": {
+      "background": "#FFFFFF",
+      "foreground": "#762420",
+      "card": "#FFFFFF",
+      "cardForeground": "#762420",
+      "popover": "#FFFFFF",
+      "popoverForeground": "#762420",
+      "primary": "#762420",
+      "primaryForeground": "#FDFAF3",
+      "secondary": "#CEEDF6",
+      "secondaryForeground": "#762420",
+      "muted": "#F2EADD",
+      "mutedForeground": "#6E5A50",
+      "accent": "#B13730",
+      "accentForeground": "#FDFAF3",
+      "destructive": "#B13730",
+      "destructiveForeground": "#FDFAF3",
+      "border": "#E3D9C7",
+      "input": "#DCD1BE",
+      "ring": "#B13730"
+    }
+  },
+  "layout": {
+    "header": {
+      "id": "site-header",
+      "type": "header",
+      "variant": "pill",
+      "content": {
+        "brandName": "Stack House",
+        "navigation": [
+          { "label": "Home", "target": { "kind": "page", "pageId": "home" } },
+          { "label": "Menu", "target": { "kind": "page", "pageId": "menu" } },
+          { "label": "Our Story", "target": { "kind": "page", "pageId": "our-story" } },
+          { "label": "Locations", "target": { "kind": "page", "pageId": "locations" } }
+        ],
+        "action": {
+          "label": "Order online",
+          "target": { "kind": "external", "href": "https://stackhouse.example.com/order" }
+        }
+      }
+    },
+    "footer": {
+      "id": "site-footer",
+      "type": "footer",
+      "variant": "wordmark",
+      "content": {
+        "brandName": "Stack House",
+        "description": "A nine-stool counter that turned into five Austin burger rooms. Same press, same pickles, same house sauce.",
+        "columns": [
+          {
+            "title": "Explore",
+            "links": [
+              { "label": "Home", "target": { "kind": "page", "pageId": "home" } },
+              { "label": "Menu", "target": { "kind": "page", "pageId": "menu" } },
+              { "label": "Our Story", "target": { "kind": "page", "pageId": "our-story" } },
+              { "label": "Locations", "target": { "kind": "page", "pageId": "locations" } },
+              { "label": "FAQ", "target": { "kind": "page", "pageId": "faq" } }
+            ]
+          }
+        ],
+        "visit": {
+          "title": "Visit",
+          "lines": [
+            "South Congress",
+            "1601 S Congress Ave, Austin, TX 78704",
+            "Open daily from 11:00"
+          ]
+        },
+        "social": [
+          { "label": "Instagram", "target": { "kind": "external", "href": "https://instagram.com/stackhouseatx" } },
+          { "label": "Facebook", "target": { "kind": "external", "href": "https://facebook.com/stackhouseatx" } },
+          { "label": "RedNote", "target": { "kind": "external", "href": "https://www.xiaohongshu.com/user/profile/stackhouseatx" } },
+          { "label": "TikTok", "target": { "kind": "external", "href": "https://www.tiktok.com/@stackhouseatx" } },
+          { "label": "X", "target": { "kind": "external", "href": "https://x.com/stackhouseatx" } }
+        ],
+        "copyright": "© 2025 Stack House. All rights reserved.",
+        "meta": [
+          { "label": "Privacy Policy", "target": { "kind": "page", "pageId": "privacy" } },
+          { "label": "Terms & Conditions", "target": { "kind": "page", "pageId": "terms" } },
+          {
+            "label": "Powered by Connexup",
+            "target": { "kind": "external", "href": "https://www.connexup.ai/" },
+            "newTab": true
+          }
+        ]
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "metadata": {
+        "title": "Stack House · Burgers & Shakes in Austin",
+        "description": "Stack House has been smashing burgers to order in Austin since 1948. Hand-cut fries, malts and counter service at South Congress, East Austin and The Domain.",
+        "canonicalPath": "/",
+        "structuredData": {
+          "@context": "https://schema.org",
+          "@type": "Restaurant",
+          "name": "Stack House",
+          "url": "https://stackhouse.example.com/",
+          "description": "Burger counter in Austin since 1948. Smashed-to-order burgers, hand-cut fries and malts.",
+          "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1800&q=80",
+          "servesCuisine": ["Burgers", "American"],
+          "priceRange": "$$",
+          "acceptsReservations": "False",
+          "telephone": "+1-512-555-0142",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1601 S Congress Ave",
+            "addressLocality": "Austin",
+            "addressRegion": "TX",
+            "postalCode": "78704",
+            "addressCountry": "US"
+          },
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+              "opens": "11:00",
+              "closes": "22:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Friday", "Saturday"],
+              "opens": "11:00",
+              "closes": "23:00"
+            },
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": ["Sunday"],
+              "opens": "11:00",
+              "closes": "21:00"
+            }
+          ],
+          "sameAs": [
+            "https://instagram.com/stackhouseatx",
+            "https://facebook.com/stackhouseatx"
+          ],
+          "hasMenu": "https://stackhouse.example.com/menu"
+        }
+      },
+      "sections": [
+        {
+          "id": "hero-home",
+          "type": "hero",
+          "variant": "split",
+          "content": {
+            "headline": "GOOD BURGERS. GOOD COMPANY.",
+            "description": "Smashed to order on a seasoned flat-top, stacked with pickles, cheese and our house sauce. Five counters in Austin, open from eleven.",
+            "action": { "label": "View the menu", "target": { "kind": "page", "pageId": "menu" } },
+            "image": {
+              "kind": "image",
+              "path": "/media/9f4a8d7d-34a8-4e17-b182-207cf7203a20-dan-gold-E6HjQaB7UEA-unsplash.jpg",
+              "alt": "Double cheeseburger with melted American cheese and pickles on a sesame bun"
+            },
+            "stripPhrase": "Fresh beef, pressed to order",
+            "stripNote": "Austin, Texas · Est. 1948"
+          }
+        },
+        {
+          "id": "featured-home",
+          "type": "featured",
+          "variant": "poster",
+          "content": {
+            "title": "House favorites",
+            "intro": "Four orders that leave the counter more than any others. Start here if it is your first visit.",
+            "action": { "label": "View the full menu", "target": { "kind": "page", "pageId": "menu" } },
+            "items": [
+              { "slug": "stack-house-double" },
+              { "slug": "crispy-chicken-stack" },
+              { "slug": "thick-cut-fries" },
+              { "slug": "salted-caramel-shake" }
+            ]
+          }
+        },
+        {
+          "id": "story-home",
+          "type": "story",
+          "variant": "preview",
+          "content": {
+            "title": "Our story",
+            "description": "Stack House started as a nine-stool counter on South Congress, serving one burger and one shake to people walking home from work. The counter has moved twice. The press has not.",
+            "action": { "label": "Read our story", "target": { "kind": "page", "pageId": "our-story" } },
+            "image": {
+              "kind": "image",
+              "path": "https://images.unsplash.com/photo-1508424757105-b6d5ad9329d0?auto=format&fit=crop&w=1600&q=80",
+              "alt": "Guests sitting at the counter in a warm, softly lit diner"
+            }
+          }
+        },
+        {
+          "id": "locations-home",
+          "type": "locations",
+          "variant": "preview",
+          "content": {
+            "title": "Find a Stack House",
+            "intro": "Five counters across Austin. Pick the one closest to you — the menu is the same, the parking is not.",
+            "action": { "label": "All locations", "target": { "kind": "page", "pageId": "locations" } }
+          }
+        },
+        {
+          "id": "faq-home",
+          "type": "faq",
+          "variant": "preview",
+          "content": {
+            "title": "Good to know",
+            "description": "The four questions we answer most often at the counter.",
+            "limit": 4,
+            "action": {
+              "label": "Read all questions",
+              "target": { "kind": "page", "pageId": "faq" }
+            }
+          }
+        },
+        {
+          "id": "reviews-home",
+          "type": "reviews",
+          "variant": "wall",
+          "content": {
+            "title": "What our guests say",
+            "intro": "Notes collected from the counter book, letters and review pages.",
+            "note": "Sample guest quotes, pending verification",
+            "reviews": [
+              {
+                "quote": "The double is the only burger I order anymore. Thin, crisp edges, and the sauce actually tastes like something.",
+                "author": "Marisol A.",
+                "meta": "South Congress · Google review"
+              },
+              {
+                "quote": "Brought my parents on a Tuesday. Dad ordered a second round of onion rings before finishing the first.",
+                "author": "Devon K.",
+                "meta": "East Austin · Guest note"
+              },
+              {
+                "quote": "Fries are hand-cut and salty in the right way. The malt is thick enough that the straw stands up.",
+                "author": "Priya R.",
+                "meta": "The Domain · Yelp review"
+              },
+              {
+                "quote": "We have been coming since the old counter days. Same pickles, same paper, same people behind the register.",
+                "author": "Tom & Alice W.",
+                "meta": "South Congress · Letter"
+              },
+              {
+                "quote": "Ordered pickup for eight on a Friday. Everything was hot, labelled and ready before we arrived.",
+                "author": "Jules M.",
+                "meta": "East Austin · Google review"
+              },
+              {
+                "quote": "Vegetarian option is not an afterthought here. The garden stack is genuinely the reason I come back.",
+                "author": "Renée B.",
+                "meta": "The Domain · Guest note"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu",
+      "path": "/menu",
+      "metadata": {
+        "title": "Our Menu · Stack House",
+        "description": "Every Stack House burger, chicken sandwich, side, shake and drink with prices, allergens and pickup notes.",
+        "canonicalPath": "/menu",
+        "structuredData": {
+          "@context": "https://schema.org",
+          "@type": "Menu",
+          "name": "Stack House Menu",
+          "url": "https://stackhouse.example.com/menu",
+          "inLanguage": "en-US",
+          "hasMenuSection": [
+            {
+              "@type": "MenuSection",
+              "name": "Burgers",
+              "description": "Smashed to order on the flat-top. Every burger comes with pickles and house sauce."
+            },
+            {
+              "@type": "MenuSection",
+              "name": "Chicken",
+              "description": "Buttermilk-brined, hand-breaded and fried to order."
+            },
+            {
+              "@type": "MenuSection",
+              "name": "Sides",
+              "description": "Fries are fried in beef tallow. Ask us to hold the salt."
+            },
+            {
+              "@type": "MenuSection",
+              "name": "Shakes & Malts",
+              "description": "Spun on the old Hamilton mixer with Blue Bell vanilla."
+            },
+            {
+              "@type": "MenuSection",
+              "name": "Drinks",
+              "description": "Free refills on fountain drinks and tea for dine-in guests."
+            }
+          ]
+        }
+      },
+      "sections": [
+        {
+          "id": "menu-catalog",
+          "type": "menu",
+          "variant": "catalog",
+          "content": {
+            "title": "Our menu",
+            "intro": "Everything we make, on one page. Prices are in USD; ask at the counter about substitutions.",
+            "action": {
+              "label": "Order online",
+              "target": { "kind": "external", "href": "https://stackhouse.example.com/order" }
+            },
+            "heroImage": {
+              "kind": "image",
+              "path": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80",
+              "alt": "Overhead spread of burgers, fries and a shake on a dark table"
+            },
+            "categories": [
+              {
+                "slug": "burgers",
+                "title": "Burgers",
+                "note": "Smashed to order on the flat-top. Every burger comes with pickles and house sauce.",
+                "items": [
+                  {
+                    "slug": "stack-house-double",
+                    "name": "The Stack House Double",
+                    "story": "The order the counter is named for: two patties pressed once each, so the edges go lacy while the middle stays loose. Same sesame bun, same house pickles, same Stack sauce since 1948.",
+                    "description": "Two smashed patties, American cheese, house pickles, shredded lettuce and Stack sauce on a toasted sesame bun.",
+                    "price": "$12.50",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Stack House double cheeseburger with pickles and melted cheese"
+                    },
+                    "variants": [
+                      { "label": "Single", "price": "$9.50" },
+                      { "label": "Double", "price": "$12.50" },
+                      { "label": "Triple", "price": "$15.25" }
+                    ],
+                    "allergens": ["Wheat", "Milk", "Egg", "Soy", "Sesame"],
+                    "ingredients": "Beef, American cheese, dill pickle, iceberg lettuce, white onion, Stack sauce, sesame bun.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "single-stack",
+                    "name": "The Single Stack",
+                    "story": "Ray Halloran's everyday burger — one patty, one slice of American, pickles and Stack sauce. It is the version most of the crew eats on a shift, usually standing up at the pass.",
+                    "description": "One smashed patty with American cheese, pickles and Stack sauce. The everyday order.",
+                    "price": "$9.50",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Single cheeseburger with pickles on a bun beside a paper wrapper"
+                    },
+                    "allergens": ["Wheat", "Milk", "Egg", "Soy", "Sesame"],
+                    "ingredients": "Beef, American cheese, dill pickle, Stack sauce, sesame bun.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "original-1948",
+                    "name": "The Original 1948",
+                    "story": "The counter recipe, unchanged: raw onion, dill pickle and yellow mustard, no sauce and no lettuce. Peg Halloran ran the counter on it and would not let anything else near the bun.",
+                    "description": "The counter recipe: one patty, raw onion, dill pickle and yellow mustard on a plain bun.",
+                    "price": "$9.95",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Simple cheeseburger with onion and mustard on a plain bun"
+                    },
+                    "allergens": ["Wheat", "Milk", "Mustard"],
+                    "ingredients": "Beef, American cheese, white onion, dill pickle, yellow mustard, plain bun.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "bacon-blue-stack",
+                    "name": "Bacon Blue Stack",
+                    "story": "Built for the 2011 dining room: thick-cut bacon and blue cheese over two patties. Crispy onions go on last for the crunch the cheese cannot give.",
+                    "description": "Two patties, thick-cut bacon, blue cheese crumbles and crispy onions.",
+                    "price": "$13.25",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Cheeseburger topped with bacon and crisp onions"
+                    },
+                    "allergens": ["Wheat", "Milk", "Egg"],
+                    "ingredients": "Beef, blue cheese, thick-cut bacon, crispy onion, mayonnaise, sesame bun.",
+                    "availability": "South Congress and East Austin"
+                  },
+                  {
+                    "slug": "chili-cheese-stack",
+                    "name": "Chili Cheese Stack",
+                    "story": "Beef chili cooked down with the same chile base as the house sauce, ladled over two patties and aged cheddar. A knife-and-fork burger, ordered mostly after nine.",
+                    "description": "Two patties under beef chili, aged cheddar, diced onion and mustard.",
+                    "price": "$12.95",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Burger covered with beef chili and melted cheddar"
+                    },
+                    "allergens": ["Wheat", "Milk", "Soy"],
+                    "ingredients": "Beef, beef chili, aged cheddar, white onion, yellow mustard, plain bun.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "mushroom-swiss-stack",
+                    "name": "Mushroom Swiss Stack",
+                    "story": "Mushrooms roasted in beef fat until they darken, then Swiss and garlic aioli. It ran as a staff meal for years before it earned a line on the board.",
+                    "description": "Two patties, roasted mushrooms, Swiss cheese and garlic aioli.",
+                    "price": "$12.75",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Burger with roasted mushrooms and melted Swiss cheese"
+                    },
+                    "allergens": ["Wheat", "Milk", "Egg"],
+                    "ingredients": "Beef, cremini mushroom, Swiss cheese, garlic aioli, sesame bun.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "garden-stack",
+                    "name": "Garden Stack",
+                    "story": "Black bean and beet, bound with oats so it holds on the flat-top without a binder you can taste. It gets its own press and its own corner of the griddle, away from the beef.",
+                    "description": "Black bean and beet patty, avocado, sprouts, pickled onion and herb mayo.",
+                    "price": "$11.50",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Vegetable patty burger with avocado, sprouts and pickled onion"
+                    },
+                    "allergens": ["Wheat", "Egg", "Soy"],
+                    "ingredients": "Black bean, beet, oats, avocado, sunflower sprouts, pickled red onion, herb mayonnaise, sesame bun.",
+                    "availability": "South Congress and East Austin"
+                  }
+                ]
+              },
+              {
+                "slug": "chicken",
+                "title": "Chicken",
+                "note": "Buttermilk-brined, hand-breaded and fried to order.",
+                "items": [
+                  {
+                    "slug": "crispy-chicken-stack",
+                    "name": "Crispy Chicken Stack",
+                    "story": "Thigh meat, not breast, brined overnight in buttermilk and breaded by hand each morning. The honey mustard is mixed in-house with the same dill brine that goes into the pickles.",
+                    "description": "Buttermilk-brined thigh, dill pickle, shredded lettuce and honey mustard.",
+                    "price": "$11.75",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Crispy fried chicken sandwich with pickles and lettuce"
+                    },
+                    "allergens": ["Wheat", "Milk", "Egg", "Mustard"],
+                    "ingredients": "Chicken thigh, buttermilk, flour, dill pickle, iceberg, honey mustard, potato bun.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "nashville-hot-stack",
+                    "name": "Nashville Hot Stack",
+                    "story": "Cayenne butter is brushed on straight out of the fryer, so it soaks into the crust instead of sitting on top. Cool slaw goes underneath to keep the heat honest.",
+                    "description": "Crispy thigh brushed with cayenne butter, pickles and cool slaw.",
+                    "price": "$12.25",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Spicy fried chicken sandwich with slaw and pickles"
+                    },
+                    "allergens": ["Wheat", "Milk", "Egg"],
+                    "ingredients": "Chicken thigh, cayenne butter, dill pickle, cabbage slaw, potato bun.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "grilled-chicken-stack",
+                    "name": "Grilled Chicken Stack",
+                    "story": "Pressed on the same flat-top at the same 425°F, which is why it still comes off with a crust. Avocado and herb mayo keep it light enough for a weekday lunch.",
+                    "description": "Grilled chicken breast, avocado, tomato and herb mayo.",
+                    "price": "$11.25",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Grilled chicken sandwich with avocado and tomato"
+                    },
+                    "allergens": ["Wheat", "Egg"],
+                    "ingredients": "Chicken breast, avocado, tomato, herb mayonnaise, potato bun.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "honey-hot-tenders",
+                    "name": "Honey Hot Tenders",
+                    "story": "Buttermilk-brined tenders, fried to order and tossed while hot in honey cut with cayenne. The ranch is made in-house and thick enough to hold on the end of a tender.",
+                    "description": "Hand-breaded tenders tossed in honey-hot glaze, served with ranch.",
+                    "price": "$10.95",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Basket of glazed fried chicken tenders with dipping sauce"
+                    },
+                    "variants": [
+                      { "label": "3 pieces", "price": "$7.95" },
+                      { "label": "5 pieces", "price": "$10.95" }
+                    ],
+                    "allergens": ["Wheat", "Milk", "Egg"],
+                    "ingredients": "Chicken tender, buttermilk, flour, honey, cayenne, ranch dressing.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "tender-basket",
+                    "name": "Tender Basket",
+                    "story": "Tenders, fries and slaw in a paper-lined basket, with a buttermilk biscuit on the side. The biscuit is baked in the morning and warmed to order.",
+                    "description": "Tenders, thick-cut fries, slaw and a buttermilk biscuit.",
+                    "price": "$11.50",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Chicken tenders with fries and slaw in a paper-lined basket"
+                    },
+                    "allergens": ["Wheat", "Milk", "Egg"],
+                    "ingredients": "Chicken tenders, potatoes, beef tallow, cabbage, buttermilk biscuit.",
+                    "availability": "East Austin and The Domain"
+                  }
+                ]
+              },
+              {
+                "slug": "sides",
+                "title": "Sides",
+                "note": "Fries are fried in beef tallow. Ask us to hold the salt.",
+                "items": [
+                  {
+                    "slug": "thick-cut-fries",
+                    "name": "Thick Cut Fries",
+                    "story": "Cut by hand each morning, soaked, then fried twice — once to cook the inside, once to crisp the outside. They come out of the same beef tallow that toasts the buns.",
+                    "description": "Hand-cut, twice fried and finished with flaky salt.",
+                    "price": "$4.25",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Hand-cut fries with flaky salt in a paper cone"
+                    },
+                    "variants": [
+                      { "label": "Regular", "price": "$4.25" },
+                      { "label": "Large", "price": "$6.25" }
+                    ],
+                    "allergens": [],
+                    "ingredients": "Potatoes, beef tallow, sea salt.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "loaded-cheese-fries",
+                    "name": "Loaded Cheese Fries",
+                    "story": "Cheddar sauce made in-house, poured over fries and finished with pickled jalapeño and scallion. It is a plate built to be shared at the counter.",
+                    "description": "Fries under cheddar sauce, pickled jalapeño and scallion.",
+                    "price": "$6.95",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Fries covered in cheddar sauce with jalapeño and scallion"
+                    },
+                    "allergens": ["Milk", "Wheat"],
+                    "ingredients": "Potatoes, beef tallow, cheddar sauce, pickled jalapeño, scallion.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "onion-rings",
+                    "name": "Onion Rings",
+                    "story": "Sweet onion sliced thick, dipped in buttermilk batter and fried to order. Comeback sauce is the house answer to remoulade.",
+                    "description": "Sweet onion in a buttermilk batter, with comeback sauce.",
+                    "price": "$5.25",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1518013431117-eb1465fa5752?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Stack of golden battered onion rings with dipping sauce"
+                    },
+                    "allergens": ["Wheat", "Milk", "Egg"],
+                    "ingredients": "Sweet onion, buttermilk, flour, comeback sauce.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "fried-pickles",
+                    "name": "Fried Pickles",
+                    "story": "House dill pickles sliced into chips and given a cornmeal crust, so they stay tart under the fry. Ranch on the side to cool the vinegar.",
+                    "description": "Dill pickle chips in a seasoned cornmeal crust with ranch.",
+                    "price": "$5.50",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1518013431117-eb1465fa5752?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Fried pickle chips with a small bowl of ranch"
+                    },
+                    "allergens": ["Milk", "Egg"],
+                    "ingredients": "Dill pickle, cornmeal, buttermilk, ranch dressing.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "tater-tots",
+                    "name": "Tater Tots",
+                    "story": "Tots fried in beef tallow and tossed with the house seasoning — smoked paprika, garlic, a little sugar. Stack sauce for dipping.",
+                    "description": "Crisp tots with house seasoning and a side of Stack sauce.",
+                    "price": "$4.50",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Golden tater tots with a ramekin of sauce"
+                    },
+                    "allergens": [],
+                    "ingredients": "Potatoes, beef tallow, house seasoning, Stack sauce.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "creamy-slaw",
+                    "name": "Creamy Slaw",
+                    "story": "Green cabbage and carrot dressed with buttermilk and cider vinegar just before service, so it never goes soft. It is the same slaw that sits on the Nashville Hot Stack.",
+                    "description": "Green cabbage, carrot and a buttermilk dressing.",
+                    "price": "$3.75",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Small bowl of creamy green cabbage slaw"
+                    },
+                    "allergens": ["Milk", "Egg"],
+                    "ingredients": "Green cabbage, carrot, buttermilk, mayonnaise, cider vinegar.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "green-salad",
+                    "name": "Green Salad",
+                    "story": "Little gem lettuce chilled hard, radish and a buttermilk herb dressing. The dressing starts with the same cultured buttermilk that brines the chicken.",
+                    "description": "Little gem lettuce, radish and a buttermilk herb dressing.",
+                    "price": "$4.95",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Green salad with radish and herb dressing"
+                    },
+                    "allergens": ["Milk"],
+                    "ingredients": "Little gem lettuce, radish, buttermilk herb dressing.",
+                    "availability": "South Congress and The Domain"
+                  }
+                ]
+              },
+              {
+                "slug": "shakes",
+                "title": "Shakes & Malts",
+                "note": "Spun on the old Hamilton mixer with Blue Bell vanilla.",
+                "items": [
+                  {
+                    "slug": "vanilla-bean-shake",
+                    "name": "Vanilla Bean Shake",
+                    "story": "Spun on the old Hamilton mixer with Blue Bell vanilla and whole milk. Nothing else goes in — the machine does the work.",
+                    "description": "Vanilla bean ice cream, whole milk and whipped cream.",
+                    "price": "$6.50",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Tall vanilla milkshake topped with whipped cream"
+                    },
+                    "variants": [
+                      { "label": "12 oz", "price": "$6.50" },
+                      { "label": "20 oz", "price": "$8.50" }
+                    ],
+                    "allergens": ["Milk"],
+                    "ingredients": "Vanilla ice cream, whole milk, whipped cream.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "chocolate-malt",
+                    "name": "Chocolate Malt",
+                    "story": "Dutch cocoa and malted milk powder whisked to a paste before the ice cream goes in, so the malt never turns grainy. Whipped cream on top, no cherry.",
+                    "description": "Dutch cocoa, malted milk and whipped cream.",
+                    "price": "$6.75",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Chocolate malt in a tall glass with whipped cream"
+                    },
+                    "allergens": ["Milk", "Wheat"],
+                    "ingredients": "Vanilla ice cream, Dutch cocoa, malted milk powder, whole milk.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "strawberry-shake",
+                    "name": "Strawberry Shake",
+                    "story": "Strawberries macerated in sugar for a day, then folded into vanilla ice cream with a little buttermilk for tang. It is the only shake we make with fruit from the market.",
+                    "description": "Fresh strawberries, vanilla ice cream and buttermilk.",
+                    "price": "$6.50",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Strawberry milkshake with whipped cream in a paper cup"
+                    },
+                    "allergens": ["Milk"],
+                    "ingredients": "Strawberry, vanilla ice cream, buttermilk.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "salted-caramel-shake",
+                    "name": "Salted Caramel Shake",
+                    "story": "Caramel cooked past amber until it tastes almost burnt, then cooled and salted. Spun to order and finished with a pinch of flaky salt.",
+                    "description": "Burnt caramel, sea salt and vanilla ice cream.",
+                    "price": "$7.25",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Salted caramel milkshake with caramel drizzle"
+                    },
+                    "allergens": ["Milk"],
+                    "ingredients": "Vanilla ice cream, burnt caramel, sea salt, whole milk.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "black-and-white-shake",
+                    "name": "Black and White Shake",
+                    "story": "A vanilla shake poured into a cup lined with chocolate shell, so the first and last mouthfuls are the chocolate ones. A counter trick from the dining-room years that never left.",
+                    "description": "Vanilla shake with a chocolate shell lining the cup.",
+                    "price": "$7.00",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Vanilla milkshake with a chocolate-lined cup"
+                    },
+                    "allergens": ["Milk", "Soy"],
+                    "ingredients": "Vanilla ice cream, whole milk, chocolate shell coating.",
+                    "availability": "South Congress and East Austin"
+                  },
+                  {
+                    "slug": "coffee-malt-shake",
+                    "name": "Coffee Malt Shake",
+                    "story": "Cold brew steeped eighteen hours, blended with malted milk and vanilla ice cream. Only The Domain pours it, because the coffee station lives there.",
+                    "description": "Cold brew, malted milk and vanilla ice cream.",
+                    "price": "$7.25",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Coffee malt shake in a glass beside a straw"
+                    },
+                    "allergens": ["Milk", "Wheat"],
+                    "ingredients": "Cold brew coffee, malted milk powder, vanilla ice cream.",
+                    "availability": "The Domain"
+                  }
+                ]
+              },
+              {
+                "slug": "drinks",
+                "title": "Drinks",
+                "note": "Free refills on fountain drinks and tea for dine-in guests.",
+                "items": [
+                  {
+                    "slug": "house-lemonade",
+                    "name": "House Lemonade",
+                    "story": "Lemons pressed each morning, sweetened while the water is still warm, mint crushed in at the end. Served over crushed ice, never cubes.",
+                    "description": "Pressed lemons, cane sugar and mint over crushed ice.",
+                    "price": "$3.75",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Glass of lemonade with mint and crushed ice"
+                    },
+                    "variants": [
+                      { "label": "Regular", "price": "$3.75" },
+                      { "label": "Large", "price": "$4.75" }
+                    ],
+                    "allergens": [],
+                    "ingredients": "Lemon, cane sugar, mint, filtered water.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "sweet-tea",
+                    "name": "Sweet Tea",
+                    "story": "Brewed strong and sweetened hot, then chilled — the way every Austin kitchen does it. Refills are free for anyone sitting at a table.",
+                    "description": "Brewed strong and sweetened while hot. Served over ice.",
+                    "price": "$3.25",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Tall glass of iced sweet tea with a lemon wedge"
+                    },
+                    "allergens": [],
+                    "ingredients": "Black tea, cane sugar, filtered water.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "fountain-soda",
+                    "name": "Fountain Soda",
+                    "story": "Coke, Diet Coke, Sprite, Dr Pepper or root beer over crushed ice, from the same fountain since the dining room opened. Free refills for dine-in.",
+                    "description": "Coke, Diet Coke, Sprite, Dr Pepper or root beer.",
+                    "price": "$3.25",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Fountain soda in a paper cup with ice"
+                    },
+                    "allergens": [],
+                    "ingredients": "Soft drink syrup, carbonated water, ice.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "frosted-root-beer",
+                    "name": "Frosted Root Beer",
+                    "story": "Root beer poured over crushed ice into a mug kept in the freezer, so the foam sets before it reaches the table. South Congress and The Domain only.",
+                    "description": "Root beer poured over crushed ice in a frosted mug.",
+                    "price": "$4.25",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Frosted glass mug of root beer with foam"
+                    },
+                    "allergens": [],
+                    "ingredients": "Root beer, ice.",
+                    "availability": "South Congress and The Domain"
+                  },
+                  {
+                    "slug": "cold-brew",
+                    "name": "Cold Brew",
+                    "story": "Coffee steeped in cold filtered water for eighteen hours and never heated, which is why it stays sweet without sugar. Poured over ice, no milk by default.",
+                    "description": "Slow-steeped for eighteen hours and served over ice.",
+                    "price": "$4.50",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Glass of cold brew coffee over ice"
+                    },
+                    "allergens": [],
+                    "ingredients": "Coffee, filtered water.",
+                    "availability": "All three branches"
+                  },
+                  {
+                    "slug": "bottled-water",
+                    "name": "Bottled Water",
+                    "story": "Still water in a 16-ounce bottle, for the road. Tap water and a cup are always free at the counter — just ask.",
+                    "description": "Still water, 16 oz. Free tap water is always available.",
+                    "price": "$2.50",
+                    "image": {
+                      "kind": "image",
+                      "path": "https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1400&q=80",
+                      "alt": "Bottle of still water on a counter"
+                    },
+                    "allergens": [],
+                    "ingredients": "Still water.",
+                    "availability": "All three branches"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "our-story",
+      "path": "/our-story",
+      "metadata": {
+        "title": "Our Story · Stack House",
+        "description": "From a nine-stool counter on South Congress in 1948 to five Austin burger rooms. The people, the press and the pickles behind Stack House.",
+        "canonicalPath": "/our-story"
+      },
+      "sections": [
+        {
+          "id": "story-main",
+          "type": "story",
+          "variant": "page",
+          "content": {
+            "mark": "Est. 1948",
+            "introLine": "A nine-stool counter, two cast-iron presses, and a line that never quite stopped.",
+            "title": "Our story",
+            "blocks": [
+              {
+                "title": "The counter",
+                "body": "Stack House opened in the spring of 1948 in a rented room on South Congress with nine stools, a griddle and a hand-lettered sign. Peg Halloran ran the counter. Her husband Ray worked the press, flattening two-ounce balls of beef until the edges went lacy and crisp."
+              },
+              {
+                "title": "The method",
+                "body": "The method has not changed. Beef is ground in the morning, portioned by hand, and pressed once — never twice — so the crust stays on the outside and the middle stays loose. Buns are toasted in the same beef fat that fries the potatoes, and pickles are still made in-house with dill, garlic and a little chili."
+              },
+              {
+                "title": "Three rooms",
+                "body": "In 1974 the counter moved a block south. In 2011 it grew a dining room. In 2019 we opened in East Austin, and in 2022 at The Domain. One menu, one press technique, and a standing rule that nobody waits more than nine minutes for a burger."
+              }
+            ],
+            "featureImage": {
+              "kind": "image",
+              "path": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=1200&q=80",
+              "alt": "Double cheeseburger with melted cheese and pickles on a plate"
+            },
+            "kitchen": {
+              "title": "One press, one pass",
+              "description": "Every patty is pressed once, for fifteen seconds, on a flat-top held at 425°F. That single press is what gives a Stack House burger its crisp edge without drying out the middle.",
+              "image": {
+                "kind": "image",
+                "path": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=80",
+                "alt": "Spatula pressing a beef patty on a hot grill plate"
+              }
+            },
+            "team": {
+              "title": "The counter today",
+              "intro": "The people who run the press, the register and the pickup shelf.",
+              "members": [
+                {
+                  "name": "Marcus Halloran",
+                  "role": "Owner, third generation",
+                  "image": {
+                    "kind": "image",
+                    "path": "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=800&q=80",
+                    "alt": "Marcus Halloran standing at the kitchen pass"
+                  }
+                },
+                {
+                  "name": "Dee Alvarez",
+                  "role": "Kitchen lead, South Congress",
+                  "image": {
+                    "kind": "image",
+                    "path": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=80",
+                    "alt": "Dee Alvarez working the flat-top grill"
+                  }
+                },
+                {
+                  "name": "Nia Whitfield",
+                  "role": "Front of house, East Austin",
+                  "image": {
+                    "kind": "image",
+                    "path": "https://images.unsplash.com/photo-1508424757105-b6d5ad9329d0?auto=format&fit=crop&w=800&q=80",
+                    "alt": "Nia Whitfield taking an order at the counter"
+                  }
+                }
+              ]
+            },
+            "note": "Team profiles are sample copy pending owner approval."
+          }
+        }
+      ]
+    },
+    {
+      "id": "locations",
+      "path": "/locations",
+      "metadata": {
+        "title": "Locations & Hours · Stack House",
+        "description": "South Congress, East Austin, The Domain, Mueller and Burnet Road. Addresses, opening hours, phone numbers and maps for every Stack House branch.",
+        "canonicalPath": "/locations"
+      },
+      "sections": [
+        {
+          "id": "locations-main",
+          "type": "locations",
+          "variant": "page",
+          "content": {
+            "title": "Find a Stack House",
+            "intro": "Five counters in Austin. Addresses, opening hours and phone numbers are below — choose a branch and the details stay with it.",
+            "note": "Sample branch details. Confirm addresses, phone numbers and opening hours with each branch before launch.",
+            "branches": [
+              {
+                "slug": "south-congress",
+                "name": "Stack House South Congress",
+                "neighborhood": "South Congress",
+                "summary": "The original counter, with the press in the window.",
+                "address": ["1601 S Congress Ave", "Austin, TX 78704"],
+                "phoneDisplay": "(512) 555-0142",
+                "phoneHref": "tel:+15125550142",
+                "hours": [
+                  { "day": "Monday", "time": "11:00 – 22:00" },
+                  { "day": "Tuesday", "time": "11:00 – 22:00" },
+                  { "day": "Wednesday", "time": "11:00 – 22:00" },
+                  { "day": "Thursday", "time": "11:00 – 22:00" },
+                  { "day": "Friday", "time": "11:00 – 23:00" },
+                  { "day": "Saturday", "time": "11:00 – 23:00" },
+                  { "day": "Sunday", "time": "11:00 – 21:00" }
+                ],
+                "mapQuery": "1601 S Congress Ave, Austin, TX 78704",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=1601%20S%20Congress%20Ave%2C%20Austin%2C%20TX%2078704",
+                "orderHref": "https://stackhouse.example.com/order",
+                "storefront": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80",
+                  "alt": "Brick storefront of the South Congress Stack House at dusk"
+                },
+                "details": [
+                  { "label": "Pickup", "value": "Counter pickup on the south side of the building." },
+                  { "label": "Parking", "value": "Free lot behind the building, entrance on Monroe Street." },
+                  { "label": "Access", "value": "Step-free entrance and accessible restroom on the ground floor." },
+                  { "label": "Seating", "value": "Nine counter stools and twelve table seats. Walk-in only." }
+                ]
+              },
+              {
+                "slug": "east-austin",
+                "name": "Stack House East Austin",
+                "neighborhood": "East Austin",
+                "summary": "A bigger dining room, a full bar and a patio that takes dogs.",
+                "address": ["2400 E 6th St", "Austin, TX 78702"],
+                "phoneDisplay": "(512) 555-0187",
+                "phoneHref": "tel:+15125550187",
+                "hours": [
+                  { "day": "Monday", "time": "11:00 – 22:00" },
+                  { "day": "Tuesday", "time": "11:00 – 22:00" },
+                  { "day": "Wednesday", "time": "11:00 – 22:00" },
+                  { "day": "Thursday", "time": "11:00 – 22:00" },
+                  { "day": "Friday", "time": "11:00 – 23:00" },
+                  { "day": "Saturday", "time": "11:00 – 23:00" },
+                  { "day": "Sunday", "time": "11:00 – 21:00" }
+                ],
+                "mapQuery": "2400 E 6th St, Austin, TX 78702",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=2400%20E%206th%20St%2C%20Austin%2C%20TX%2078702",
+                "orderHref": "https://stackhouse.example.com/order",
+                "storefront": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1508424757105-b6d5ad9329d0?auto=format&fit=crop&w=1200&q=80",
+                  "alt": "Dining room of the East Austin Stack House with counter seating"
+                },
+                "details": [
+                  { "label": "Pickup", "value": "Pickup shelf just inside the 6th Street door." },
+                  { "label": "Parking", "value": "Street parking on 6th and Pedernales; valet Friday and Saturday." },
+                  { "label": "Patio", "value": "Covered patio seats 24. Well-behaved dogs welcome." },
+                  { "label": "Groups", "value": "Call ahead for parties of eight or more." }
+                ]
+              },
+              {
+                "slug": "the-domain",
+                "name": "Stack House The Domain",
+                "neighborhood": "The Domain",
+                "summary": "North Austin, with the largest room and the shortest wait.",
+                "address": ["11410 Century Oaks Terrace", "Austin, TX 78758"],
+                "phoneDisplay": "(512) 555-0163",
+                "phoneHref": "tel:+15125550163",
+                "hours": [
+                  { "day": "Monday", "time": "11:00 – 22:00" },
+                  { "day": "Tuesday", "time": "11:00 – 22:00" },
+                  { "day": "Wednesday", "time": "11:00 – 22:00" },
+                  { "day": "Thursday", "time": "11:00 – 22:00" },
+                  { "day": "Friday", "time": "11:00 – 23:00" },
+                  { "day": "Saturday", "time": "11:00 – 23:00" },
+                  { "day": "Sunday", "time": "11:00 – 22:00" }
+                ],
+                "mapQuery": "11410 Century Oaks Terrace, Austin, TX 78758",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=11410%20Century%20Oaks%20Terrace%2C%20Austin%2C%20TX%2078758",
+                "orderHref": "https://stackhouse.example.com/order",
+                "storefront": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1200&q=80",
+                  "alt": "Stack House dining room at The Domain with banquette seating"
+                },
+                "details": [
+                  { "label": "Pickup", "value": "Dedicated pickup counter to the left of the host stand." },
+                  { "label": "Parking", "value": "Free garage parking in the Century Oaks garage." },
+                  { "label": "Access", "value": "Elevator access, step-free entrance and accessible restrooms." },
+                  { "label": "Seating", "value": "Forty-two seats. Same-day call-ahead list from 17:00." }
+                ]
+              },
+              {
+                "slug": "mueller",
+                "name": "Stack House Mueller",
+                "neighborhood": "Mueller",
+                "summary": "A park-side room that fills up after little league games.",
+                "address": ["1900 Aldrich St", "Austin, TX 78723"],
+                "phoneDisplay": "(512) 555-0119",
+                "phoneHref": "tel:+15125550119",
+                "hours": [
+                  { "day": "Monday", "time": "11:00 – 22:00" },
+                  { "day": "Tuesday", "time": "11:00 – 22:00" },
+                  { "day": "Wednesday", "time": "11:00 – 22:00" },
+                  { "day": "Thursday", "time": "11:00 – 22:00" },
+                  { "day": "Friday", "time": "11:00 – 23:00" },
+                  { "day": "Saturday", "time": "11:00 – 23:00" },
+                  { "day": "Sunday", "time": "11:00 – 21:00" }
+                ],
+                "mapQuery": "1900 Aldrich St, Austin, TX 78723",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=1900%20Aldrich%20St%2C%20Austin%2C%20TX%2078723",
+                "orderHref": "https://stackhouse.example.com/order",
+                "storefront": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80",
+                  "alt": "Stack House Mueller dining room with bentwood chairs and pendant lights"
+                },
+                "details": [
+                  { "label": "Pickup", "value": "Pickup window on the Aldrich Street side of the room." },
+                  { "label": "Parking", "value": "Free garage parking in the McBee Street garage, two minutes on foot." },
+                  { "label": "Access", "value": "Step-free entrance and accessible restrooms on the same level." },
+                  { "label": "Seating", "value": "Thirty-six seats indoors, twenty on the covered terrace." }
+                ]
+              },
+              {
+                "slug": "burnet-road",
+                "name": "Stack House Burnet Road",
+                "neighborhood": "Burnet Road",
+                "summary": "The smallest room, built for a quick lunch at the counter.",
+                "address": ["5413 Burnet Rd", "Austin, TX 78756"],
+                "phoneDisplay": "(512) 555-0128",
+                "phoneHref": "tel:+15125550128",
+                "hours": [
+                  { "day": "Monday", "time": "11:00 – 21:00" },
+                  { "day": "Tuesday", "time": "11:00 – 21:00" },
+                  { "day": "Wednesday", "time": "11:00 – 21:00" },
+                  { "day": "Thursday", "time": "11:00 – 22:00" },
+                  { "day": "Friday", "time": "11:00 – 22:00" },
+                  { "day": "Saturday", "time": "11:00 – 22:00" },
+                  { "day": "Sunday", "time": "11:00 – 20:00" }
+                ],
+                "mapQuery": "5413 Burnet Rd, Austin, TX 78756",
+                "directionsHref": "https://www.google.com/maps/dir/?api=1&destination=5413%20Burnet%20Rd%2C%20Austin%2C%20TX%2078756",
+                "orderHref": "https://stackhouse.example.com/order",
+                "storefront": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1200&q=80",
+                  "alt": "Counter and open kitchen at the Burnet Road Stack House"
+                },
+                "details": [
+                  { "label": "Pickup", "value": "Order at the register and collect at the end of the counter." },
+                  { "label": "Parking", "value": "Eight spaces in front, plus street parking on Rufus Drive." },
+                  { "label": "Access", "value": "Ramped entrance; the dining room and restroom are step-free." },
+                  { "label": "Seating", "value": "Twelve counter stools. Weekday lunch is takeaway only after 12:30." }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "path": "/faq",
+      "metadata": {
+        "title": "FAQ · Stack House",
+        "description": "Answers about visiting, ordering, pickup, ingredients and allergies at Stack House in Austin.",
+        "canonicalPath": "/faq",
+        "structuredData": {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you take reservations?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. All five rooms are walk-in only. Parties of eight or more can call the branch ahead and we will hold a table where the room allows it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long is the wait on a Friday?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Expect twenty to thirty minutes between 18:00 and 20:00 at South Congress and East Austin. The Domain is usually under ten minutes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is there parking at each branch?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "South Congress has a free lot behind the building. East Austin is street parking. The Domain has free garage parking in the Century Oaks garage."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are dogs allowed?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Dogs are welcome on the East Austin patio. South Congress and The Domain are indoors only, so service animals are the only exception there."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does online ordering work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Order online from the link in the header. Choose your branch, pick a pickup window, and pay before you arrive. Your order is packed and labelled on the pickup shelf."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I order by phone?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Call your branch during opening hours. Phone orders are for pickup only and are paid at the counter."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long do pickup orders take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Fifteen to twenty minutes at lunch and dinner, ten minutes off-peak. Large orders of ten or more items need thirty minutes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I change an order after placing it?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Call the branch as soon as possible. If the kitchen has not started the order we can change it; once a patty is on the press we cannot."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is in the Stack sauce?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Mayonnaise, pickled cucumber, mustard, tomato, a little chili and smoked paprika. It contains egg and mustard, and it is made fresh every morning."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you have vegetarian options?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The Garden Stack is a black bean and beet patty with avocado and sprouts. Fries, tots, onion rings, fried pickles and the green salad are also meat-free, though fries are fried in beef tallow."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you handle allergies?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tell the counter before ordering. We prepare food in a shared kitchen with wheat, milk, egg, soy, sesame, mustard and nuts present, so we cannot guarantee an allergen-free plate."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where does the beef come from?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A family ranch in Lockhart, Texas. Beef is ground each morning at the South Congress kitchen and delivered to the other two branches before service."
+              }
+            }
+          ]
+        }
+      },
+      "sections": [
+        {
+          "id": "faq-main",
+          "type": "faq",
+          "variant": "page",
+          "content": {
+            "title": "Questions, answered",
+            "intro": "Everything guests ask at the counter, grouped so you can find it quickly. If your question is not here, call your branch.",
+            "note": "Sample answers pending review by the kitchen team.",
+            "groups": [
+              {
+                "title": "Visiting",
+                "questions": [
+                  {
+                    "question": "Do you take reservations?",
+                    "answer": "No. All five rooms are walk-in only. Parties of eight or more can call the branch ahead and we will hold a table where the room allows it."
+                  },
+                  {
+                    "question": "How long is the wait on a Friday?",
+                    "answer": "Expect twenty to thirty minutes between 18:00 and 20:00 at South Congress and East Austin. The Domain is usually under ten minutes."
+                  },
+                  {
+                    "question": "Is there parking at each branch?",
+                    "answer": "South Congress has a free lot behind the building. East Austin is street parking. The Domain has free garage parking in the Century Oaks garage."
+                  },
+                  {
+                    "question": "Are dogs allowed?",
+                    "answer": "Dogs are welcome on the East Austin patio. South Congress and The Domain are indoors only, so service animals are the only exception there."
+                  }
+                ]
+              },
+              {
+                "title": "Ordering & pickup",
+                "questions": [
+                  {
+                    "question": "How does online ordering work?",
+                    "answer": "Order online from the link in the header. Choose your branch, pick a pickup window, and pay before you arrive. Your order is packed and labelled on the pickup shelf."
+                  },
+                  {
+                    "question": "Can I order by phone?",
+                    "answer": "Yes. Call your branch during opening hours. Phone orders are for pickup only and are paid at the counter."
+                  },
+                  {
+                    "question": "How long do pickup orders take?",
+                    "answer": "Fifteen to twenty minutes at lunch and dinner, ten minutes off-peak. Large orders of ten or more items need thirty minutes."
+                  },
+                  {
+                    "question": "Can I change an order after placing it?",
+                    "answer": "Call the branch as soon as possible. If the kitchen has not started the order we can change it; once a patty is on the press we cannot."
+                  }
+                ]
+              },
+              {
+                "title": "Ingredients",
+                "questions": [
+                  {
+                    "question": "What is in the Stack sauce?",
+                    "answer": "Mayonnaise, pickled cucumber, mustard, tomato, a little chili and smoked paprika. It contains egg and mustard, and it is made fresh every morning."
+                  },
+                  {
+                    "question": "Do you have vegetarian options?",
+                    "answer": "Yes. The Garden Stack is a black bean and beet patty with avocado and sprouts. Fries, tots, onion rings, fried pickles and the green salad are also meat-free, though fries are fried in beef tallow."
+                  },
+                  {
+                    "question": "How do you handle allergies?",
+                    "answer": "Tell the counter before ordering. We prepare food in a shared kitchen with wheat, milk, egg, soy, sesame, mustard and nuts present, so we cannot guarantee an allergen-free plate."
+                  },
+                  {
+                    "question": "Where does the beef come from?",
+                    "answer": "A family ranch in Lockhart, Texas. Beef is ground each morning at the South Congress kitchen and delivered to the other two branches before service."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "privacy",
+      "path": "/privacy",
+      "metadata": {
+        "title": "Privacy Policy · Stack House",
+        "description": "How Stack House handles the information you give us when you order online, join the mailing list or browse this site.",
+        "canonicalPath": "/privacy"
+      },
+      "sections": [
+        {
+          "id": "privacy-main",
+          "type": "legal",
+          "variant": "page",
+          "content": {
+            "title": "Privacy Policy",
+            "intro": "How Stack House handles the information you give us when you order online, join the mailing list or browse this site.",
+            "sections": [
+              {
+                "title": "Information we collect",
+                "paragraphs": [
+                  "We collect your name, phone number and email address when you place an online order or join the mailing list. Card payments are handled by our ordering provider; we see only the last four digits and the amount.",
+                  "This website records anonymous page views. We do not run advertising trackers and we do not sell customer data."
+                ]
+              },
+              {
+                "title": "How we use it",
+                "paragraphs": [
+                  "Order details are used to prepare and hand over your food, and to call you if the kitchen needs to check something.",
+                  "Email addresses are used for the monthly menu note only. Every note carries an unsubscribe link that works immediately."
+                ]
+              },
+              {
+                "title": "Who we share it with",
+                "paragraphs": [
+                  "We share order details with our payment processor and with the branch preparing the order. We do not share your details with anyone else, except where the law requires it."
+                ]
+              },
+              {
+                "title": "How long we keep it",
+                "paragraphs": [
+                  "Order records are kept for twenty-four months for accounting and allergy follow-up. Ask us to delete your email address and we will remove it within thirty days."
+                ]
+              },
+              {
+                "title": "Contact",
+                "paragraphs": [
+                  "Questions about this policy, or a request to see or delete your details, go to privacy@stackhouse.example.com."
+                ]
+              }
+            ],
+            "note": "Sample policy text. Replace with wording approved by counsel before launch."
+          }
+        }
+      ]
+    },
+    {
+      "id": "terms",
+      "path": "/terms",
+      "metadata": {
+        "title": "Terms & Conditions · Stack House",
+        "description": "The terms that apply when you order from Stack House online or visit this website.",
+        "canonicalPath": "/terms"
+      },
+      "sections": [
+        {
+          "id": "terms-main",
+          "type": "legal",
+          "variant": "page",
+          "content": {
+            "title": "Terms & Conditions",
+            "intro": "The terms that apply when you order from Stack House online or visit this website.",
+            "sections": [
+              {
+                "title": "Online orders",
+                "paragraphs": [
+                  "An order is accepted once payment clears and a pickup time is confirmed on screen. Prices are shown in US dollars and include Texas sales tax.",
+                  "Paying online holds your pickup window. It does not reserve a table; all five rooms are walk-in only."
+                ]
+              },
+              {
+                "title": "Changes and cancellations",
+                "paragraphs": [
+                  "Call your branch as soon as you can. We can change or cancel an order until the kitchen starts it; once a patty is on the press the order stands.",
+                  "Orders not collected within two hours of the pickup window are discarded and are not refunded."
+                ]
+              },
+              {
+                "title": "Allergies and ingredients",
+                "paragraphs": [
+                  "Our kitchen handles wheat, milk, egg, soy, sesame, mustard and nuts. Tell the counter about an allergy before you order; we cannot guarantee an allergen-free plate.",
+                  "Fries and onion rings are fried in beef tallow."
+                ]
+              },
+              {
+                "title": "Menu, prices and photographs",
+                "paragraphs": [
+                  "Menu items and prices can change without notice. Photographs show the dish as it is served, but portion and garnish may vary."
+                ]
+              },
+              {
+                "title": "Using this website",
+                "paragraphs": [
+                  "The text and photographs on this site belong to Stack House. Do not reuse them for commercial purposes without written permission."
+                ]
+              },
+              {
+                "title": "Contact",
+                "paragraphs": [
+                  "Questions about these terms go to hello@stackhouse.example.com."
+                ]
+              }
+            ],
+            "note": "Sample terms. Replace with wording approved by counsel before launch."
+          }
+        }
+      ]
+    },
+    {
+      "id": "menu-stack-house-double",
+      "path": "/menu/stack-house-double",
+      "metadata": {
+        "title": "The Stack House Double · Stack House",
+        "description": "Two smashed patties, American cheese, house pickles, shredded lettuce and Stack sauce on a toasted sesame bun.",
+        "canonicalPath": "/menu/stack-house-double"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "stack-house-double" } }
+      ]
+    },
+    {
+      "id": "menu-single-stack",
+      "path": "/menu/single-stack",
+      "metadata": {
+        "title": "The Single Stack · Stack House",
+        "description": "One smashed patty with American cheese, pickles and Stack sauce. The everyday order.",
+        "canonicalPath": "/menu/single-stack"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "single-stack" } }
+      ]
+    },
+    {
+      "id": "menu-original-1948",
+      "path": "/menu/original-1948",
+      "metadata": {
+        "title": "The Original 1948 · Stack House",
+        "description": "The counter recipe: one patty, raw onion, dill pickle and yellow mustard on a plain bun.",
+        "canonicalPath": "/menu/original-1948"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "original-1948" } }
+      ]
+    },
+    {
+      "id": "menu-bacon-blue-stack",
+      "path": "/menu/bacon-blue-stack",
+      "metadata": {
+        "title": "Bacon Blue Stack · Stack House",
+        "description": "Two patties, thick-cut bacon, blue cheese crumbles and crispy onions.",
+        "canonicalPath": "/menu/bacon-blue-stack"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "bacon-blue-stack" } }
+      ]
+    },
+    {
+      "id": "menu-chili-cheese-stack",
+      "path": "/menu/chili-cheese-stack",
+      "metadata": {
+        "title": "Chili Cheese Stack · Stack House",
+        "description": "Two patties under beef chili, aged cheddar, diced onion and mustard.",
+        "canonicalPath": "/menu/chili-cheese-stack"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "chili-cheese-stack" } }
+      ]
+    },
+    {
+      "id": "menu-mushroom-swiss-stack",
+      "path": "/menu/mushroom-swiss-stack",
+      "metadata": {
+        "title": "Mushroom Swiss Stack · Stack House",
+        "description": "Two patties, roasted mushrooms, Swiss cheese and garlic aioli.",
+        "canonicalPath": "/menu/mushroom-swiss-stack"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "mushroom-swiss-stack" } }
+      ]
+    },
+    {
+      "id": "menu-garden-stack",
+      "path": "/menu/garden-stack",
+      "metadata": {
+        "title": "Garden Stack · Stack House",
+        "description": "Black bean and beet patty, avocado, sprouts, pickled onion and herb mayo.",
+        "canonicalPath": "/menu/garden-stack"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "garden-stack" } }
+      ]
+    },
+    {
+      "id": "menu-crispy-chicken-stack",
+      "path": "/menu/crispy-chicken-stack",
+      "metadata": {
+        "title": "Crispy Chicken Stack · Stack House",
+        "description": "Buttermilk-brined thigh, dill pickle, shredded lettuce and honey mustard.",
+        "canonicalPath": "/menu/crispy-chicken-stack"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "crispy-chicken-stack" } }
+      ]
+    },
+    {
+      "id": "menu-nashville-hot-stack",
+      "path": "/menu/nashville-hot-stack",
+      "metadata": {
+        "title": "Nashville Hot Stack · Stack House",
+        "description": "Crispy thigh brushed with cayenne butter, pickles and cool slaw.",
+        "canonicalPath": "/menu/nashville-hot-stack"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "nashville-hot-stack" } }
+      ]
+    },
+    {
+      "id": "menu-grilled-chicken-stack",
+      "path": "/menu/grilled-chicken-stack",
+      "metadata": {
+        "title": "Grilled Chicken Stack · Stack House",
+        "description": "Grilled chicken breast, avocado, tomato and herb mayo.",
+        "canonicalPath": "/menu/grilled-chicken-stack"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "grilled-chicken-stack" } }
+      ]
+    },
+    {
+      "id": "menu-honey-hot-tenders",
+      "path": "/menu/honey-hot-tenders",
+      "metadata": {
+        "title": "Honey Hot Tenders · Stack House",
+        "description": "Hand-breaded tenders tossed in honey-hot glaze, served with ranch.",
+        "canonicalPath": "/menu/honey-hot-tenders"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "honey-hot-tenders" } }
+      ]
+    },
+    {
+      "id": "menu-tender-basket",
+      "path": "/menu/tender-basket",
+      "metadata": {
+        "title": "Tender Basket · Stack House",
+        "description": "Tenders, thick-cut fries, slaw and a buttermilk biscuit.",
+        "canonicalPath": "/menu/tender-basket"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "tender-basket" } }
+      ]
+    },
+    {
+      "id": "menu-thick-cut-fries",
+      "path": "/menu/thick-cut-fries",
+      "metadata": {
+        "title": "Thick Cut Fries · Stack House",
+        "description": "Hand-cut, twice fried and finished with flaky salt.",
+        "canonicalPath": "/menu/thick-cut-fries"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "thick-cut-fries" } }
+      ]
+    },
+    {
+      "id": "menu-loaded-cheese-fries",
+      "path": "/menu/loaded-cheese-fries",
+      "metadata": {
+        "title": "Loaded Cheese Fries · Stack House",
+        "description": "Fries under cheddar sauce, pickled jalapeño and scallion.",
+        "canonicalPath": "/menu/loaded-cheese-fries"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "loaded-cheese-fries" } }
+      ]
+    },
+    {
+      "id": "menu-onion-rings",
+      "path": "/menu/onion-rings",
+      "metadata": {
+        "title": "Onion Rings · Stack House",
+        "description": "Sweet onion in a buttermilk batter, with comeback sauce.",
+        "canonicalPath": "/menu/onion-rings"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "onion-rings" } }
+      ]
+    },
+    {
+      "id": "menu-fried-pickles",
+      "path": "/menu/fried-pickles",
+      "metadata": {
+        "title": "Fried Pickles · Stack House",
+        "description": "Dill pickle chips in a seasoned cornmeal crust with ranch.",
+        "canonicalPath": "/menu/fried-pickles"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "fried-pickles" } }
+      ]
+    },
+    {
+      "id": "menu-tater-tots",
+      "path": "/menu/tater-tots",
+      "metadata": {
+        "title": "Tater Tots · Stack House",
+        "description": "Crisp tots with house seasoning and a side of Stack sauce.",
+        "canonicalPath": "/menu/tater-tots"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "tater-tots" } }
+      ]
+    },
+    {
+      "id": "menu-creamy-slaw",
+      "path": "/menu/creamy-slaw",
+      "metadata": {
+        "title": "Creamy Slaw · Stack House",
+        "description": "Green cabbage, carrot and a buttermilk dressing.",
+        "canonicalPath": "/menu/creamy-slaw"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "creamy-slaw" } }
+      ]
+    },
+    {
+      "id": "menu-green-salad",
+      "path": "/menu/green-salad",
+      "metadata": {
+        "title": "Green Salad · Stack House",
+        "description": "Little gem lettuce, radish and a buttermilk herb dressing.",
+        "canonicalPath": "/menu/green-salad"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "green-salad" } }
+      ]
+    },
+    {
+      "id": "menu-vanilla-bean-shake",
+      "path": "/menu/vanilla-bean-shake",
+      "metadata": {
+        "title": "Vanilla Bean Shake · Stack House",
+        "description": "Vanilla bean ice cream, whole milk and whipped cream.",
+        "canonicalPath": "/menu/vanilla-bean-shake"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "vanilla-bean-shake" } }
+      ]
+    },
+    {
+      "id": "menu-chocolate-malt",
+      "path": "/menu/chocolate-malt",
+      "metadata": {
+        "title": "Chocolate Malt · Stack House",
+        "description": "Dutch cocoa, malted milk and whipped cream.",
+        "canonicalPath": "/menu/chocolate-malt"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "chocolate-malt" } }
+      ]
+    },
+    {
+      "id": "menu-strawberry-shake",
+      "path": "/menu/strawberry-shake",
+      "metadata": {
+        "title": "Strawberry Shake · Stack House",
+        "description": "Fresh strawberries, vanilla ice cream and buttermilk.",
+        "canonicalPath": "/menu/strawberry-shake"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "strawberry-shake" } }
+      ]
+    },
+    {
+      "id": "menu-salted-caramel-shake",
+      "path": "/menu/salted-caramel-shake",
+      "metadata": {
+        "title": "Salted Caramel Shake · Stack House",
+        "description": "Burnt caramel, sea salt and vanilla ice cream.",
+        "canonicalPath": "/menu/salted-caramel-shake"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "salted-caramel-shake" } }
+      ]
+    },
+    {
+      "id": "menu-black-and-white-shake",
+      "path": "/menu/black-and-white-shake",
+      "metadata": {
+        "title": "Black and White Shake · Stack House",
+        "description": "Vanilla shake with a chocolate shell lining the cup.",
+        "canonicalPath": "/menu/black-and-white-shake"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "black-and-white-shake" } }
+      ]
+    },
+    {
+      "id": "menu-coffee-malt-shake",
+      "path": "/menu/coffee-malt-shake",
+      "metadata": {
+        "title": "Coffee Malt Shake · Stack House",
+        "description": "Cold brew, malted milk and vanilla ice cream.",
+        "canonicalPath": "/menu/coffee-malt-shake"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "coffee-malt-shake" } }
+      ]
+    },
+    {
+      "id": "menu-house-lemonade",
+      "path": "/menu/house-lemonade",
+      "metadata": {
+        "title": "House Lemonade · Stack House",
+        "description": "Pressed lemons, cane sugar and mint over crushed ice.",
+        "canonicalPath": "/menu/house-lemonade"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "house-lemonade" } }
+      ]
+    },
+    {
+      "id": "menu-sweet-tea",
+      "path": "/menu/sweet-tea",
+      "metadata": {
+        "title": "Sweet Tea · Stack House",
+        "description": "Brewed strong and sweetened while hot. Served over ice.",
+        "canonicalPath": "/menu/sweet-tea"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "sweet-tea" } }
+      ]
+    },
+    {
+      "id": "menu-fountain-soda",
+      "path": "/menu/fountain-soda",
+      "metadata": {
+        "title": "Fountain Soda · Stack House",
+        "description": "Coke, Diet Coke, Sprite, Dr Pepper or root beer.",
+        "canonicalPath": "/menu/fountain-soda"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "fountain-soda" } }
+      ]
+    },
+    {
+      "id": "menu-frosted-root-beer",
+      "path": "/menu/frosted-root-beer",
+      "metadata": {
+        "title": "Frosted Root Beer · Stack House",
+        "description": "Root beer poured over crushed ice in a frosted mug.",
+        "canonicalPath": "/menu/frosted-root-beer"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "frosted-root-beer" } }
+      ]
+    },
+    {
+      "id": "menu-cold-brew",
+      "path": "/menu/cold-brew",
+      "metadata": {
+        "title": "Cold Brew · Stack House",
+        "description": "Slow-steeped for eighteen hours and served over ice.",
+        "canonicalPath": "/menu/cold-brew"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "cold-brew" } }
+      ]
+    },
+    {
+      "id": "menu-bottled-water",
+      "path": "/menu/bottled-water",
+      "metadata": {
+        "title": "Bottled Water · Stack House",
+        "description": "Still water, 16 oz. Free tap water is always available.",
+        "canonicalPath": "/menu/bottled-water"
+      },
+      "sections": [
+        { "id": "item-detail", "type": "menu", "variant": "item", "content": { "slug": "bottled-water" } }
+      ]
+    }
+  ]
+}

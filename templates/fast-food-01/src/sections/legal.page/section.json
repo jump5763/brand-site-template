@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "legal.page",
+  "type": "legal",
+  "variant": "page",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Legal Document Page",
+    "description": "Left-aligned long-form policy page: the document title and a short lead line sit on the site grid, then the policy clauses run as hairline-divided rows at a 720px reading measure, with an optional small note under the last clause.",
+    "useWhen": [
+      "A page holds a privacy policy, terms of service or similar long-form legal document",
+      "Approved clause copy is available as short titled passages"
+    ],
+    "avoidWhen": [
+      "The content is marketing or brand storytelling",
+      "The page needs photographs or product detail"
+    ],
+    "rendering": "server"
+  }
+}

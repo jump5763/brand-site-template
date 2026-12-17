@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codeforma.local/sections/reviews.wall",
+  "title": "Guest Reviews",
+  "type": "object",
+  "required": ["title", "reviews"],
+  "additionalProperties": false,
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "intro": { "type": "string" },
+    "note": { "type": "string" },
+    "reviews": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["quote", "author", "meta"],
+        "properties": {
+          "quote": { "type": "string", "minLength": 1 },
+          "author": { "type": "string", "minLength": 1 },
+          "meta": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

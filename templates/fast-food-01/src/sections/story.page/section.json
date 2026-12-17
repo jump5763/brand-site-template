@@ -1,0 +1,21 @@
+{
+  "placement": "page",
+  "id": "story.page",
+  "type": "story",
+  "variant": "page",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Editorial Brand Story Page",
+    "description": "Editorial opening on the site grid: the page title and lead line on the left, a small burgundy establishment-year mark on the right, followed by a 21:9 feature photograph. Story passages are set as hairline-divided rows rather than cards, then a full-bleed deep burgundy kitchen practice band pairs the cooking image with copy, and a three-column portrait grid closes the page with the team.",
+    "useWhen": [
+      "A page is dedicated to the restaurant's history, kitchen practice and people",
+      "Approved history and kitchen copy plus at least one story photograph exist"
+    ],
+    "avoidWhen": [
+      "Only a short story preview is needed",
+      "Team details are unverified"
+    ],
+    "rendering": "server"
+  }
+}

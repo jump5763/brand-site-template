@@ -1,0 +1,20 @@
+{
+  "placement": "layout.footer",
+  "id": "footer.wordmark",
+  "type": "footer",
+  "variant": "wordmark",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Wordmark Band Footer",
+    "description": "Oversized clipped burgundy wordmark band on pale blue, then a four-column site grid: brand name with a short introduction, the Explore navigation column, a Follow column listing Instagram, Facebook, RedNote, TikTok and X, and a Visit address column. It closes with a small copyright row that also carries the policy and credit links.",
+    "useWhen": [
+      "The site needs one shared footer that carries the brand wordmark",
+      "The FAQ link should be available on every page"
+    ],
+    "avoidWhen": [
+      "A minimal footer is sufficient"
+    ],
+    "rendering": "server"
+  }
+}

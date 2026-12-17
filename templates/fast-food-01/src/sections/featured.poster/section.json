@@ -1,0 +1,22 @@
+{
+  "placement": "page",
+  "id": "featured.poster",
+  "type": "featured",
+  "variant": "poster",
+  "contract": "./contract.schema.json",
+  "definition": "./definition.tsx",
+  "capability": {
+    "title": "Featured Items Deck",
+    "description": "A centered h2 title and intro above two to four featured menu items that start as a stacked pile and spread into a single row (two columns on tablet) as the section scrolls into view, followed by a centered link to the full menu. Card names, prices, descriptions and images resolve from the menu catalog.",
+    "useWhen": [
+      "A home or landing page should preview two to four menu items from the menu catalog",
+      "A heading block and a single menu call to action frame the featured selection"
+    ],
+    "avoidWhen": [
+      "The page needs the complete menu list",
+      "Featured items are not part of the menu catalog",
+      "More than four items must be shown at once"
+    ],
+    "rendering": "client-island"
+  }
+}
