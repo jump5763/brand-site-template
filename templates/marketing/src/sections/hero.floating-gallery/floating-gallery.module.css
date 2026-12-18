@@ -1,0 +1,410 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+}
+
+.stage {
+  --cu-amp: 1;
+  --cu-card-scale: 1;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.slot {
+  position: absolute;
+  display: none;
+  z-index: 1;
+  pointer-events: auto;
+  transform: translateX(-50%) rotate(var(--cu-tilt, 0deg));
+}
+
+.slot01 {
+  --cu-tilt: -1.6deg;
+}
+
+.slot02 {
+  --cu-tilt: 1.4deg;
+}
+
+.slot03 {
+  --cu-tilt: -1.1deg;
+}
+
+.slot04 {
+  --cu-tilt: 1.9deg;
+}
+
+.slot05 {
+  --cu-tilt: -1.3deg;
+}
+
+.slot06 {
+  --cu-tilt: 1deg;
+}
+
+.slot07 {
+  --cu-tilt: -1.8deg;
+}
+
+.slot08 {
+  --cu-tilt: 1.5deg;
+}
+
+.slot09 {
+  --cu-tilt: -1.2deg;
+}
+
+.slot10 {
+  --cu-tilt: 0.8deg;
+}
+
+.slot11 {
+  --cu-tilt: -1.5deg;
+}
+
+.float {
+  display: block;
+  will-change: transform;
+}
+
+.lift {
+  display: block;
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.frame {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 6px;
+  background-color: #FFFFFF;
+  border: 1px solid rgba(20, 20, 20, 0.06);
+  border-radius: 15px;
+  box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.12), 0px 6px 12px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 320ms ease;
+}
+
+.ratioSquare {
+  aspect-ratio: 1 / 1;
+}
+
+.ratioPortrait {
+  aspect-ratio: 2 / 3;
+}
+
+.ratioTall {
+  aspect-ratio: 9 / 16;
+}
+
+.window {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: block;
+  overflow: hidden;
+  border-radius: 9px;
+  background-color: #F1F1F1;
+}
+
+.image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  user-select: none;
+}
+
+.content {
+  position: absolute;
+  left: 50%;
+  top: 47%;
+  z-index: 2;
+  width: max-content;
+  max-width: 94vw;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+/* Base masks: cards that drift off the viewport edge fade out. */
+.slot04 .frame {
+  -webkit-mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 76%, transparent 100%);
+}
+
+.slot05 .frame {
+  -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 78%, transparent 100%);
+}
+
+.slot09 .frame {
+  -webkit-mask-image: linear-gradient(to bottom, #000 64%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 64%, transparent 100%);
+}
+
+.slot10 .frame {
+  -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 70%, transparent 100%);
+}
+
+.slot11 .frame {
+  -webkit-mask-image: linear-gradient(to bottom, #000 58%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 58%, transparent 100%);
+}
+
+@media (max-width: 639px) {
+  .stage {
+    --cu-amp: 0.72;
+  }
+
+  .content {
+    top: 24%;
+  }
+
+  .slot01 {
+    display: block;
+    left: 50%;
+    bottom: 19%;
+    z-index: 2;
+    width: calc(clamp(126px, 38vw, 196px) * var(--cu-card-scale, 1));
+  }
+
+  .slot02 {
+    display: block;
+    left: 3%;
+    bottom: 29%;
+    width: calc(clamp(104px, 30vw, 158px) * var(--cu-card-scale, 1));
+  }
+
+  .slot03 {
+    display: block;
+    left: 97%;
+    bottom: 28%;
+    width: calc(clamp(100px, 29vw, 150px) * var(--cu-card-scale, 1));
+  }
+
+  .slot04 {
+    display: block;
+    left: 25%;
+    bottom: 2%;
+    z-index: 4;
+    width: calc(clamp(124px, 39vw, 190px) * var(--cu-card-scale, 1));
+  }
+
+  .slot05 {
+    display: block;
+    left: 76%;
+    bottom: 3%;
+    z-index: 3;
+    width: calc(clamp(116px, 36vw, 176px) * var(--cu-card-scale, 1));
+  }
+}
+
+@media (min-width: 640px) {
+  .stage {
+    --cu-amp: 0.85;
+    --cu-card-scale: 1;
+  }
+
+  .slot {
+    display: block;
+    transform: translate(-50%, -50%) rotate(var(--cu-tilt, 0deg));
+  }
+
+  .slot04 .frame,
+  .slot05 .frame {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .slot01 {
+    left: 49%;
+    top: 1%;
+    width: calc(clamp(112px, 17.5vw, 170px) * var(--cu-card-scale, 1));
+  }
+
+  .slot02 {
+    left: 6%;
+    top: 22%;
+    width: calc(clamp(92px, 15vw, 140px) * var(--cu-card-scale, 1));
+  }
+
+  .slot03 {
+    left: 93%;
+    top: 17%;
+    width: calc(clamp(98px, 16vw, 148px) * var(--cu-card-scale, 1));
+  }
+
+  .slot04 {
+    left: 3%;
+    top: 45%;
+    width: calc(clamp(80px, 12.5vw, 116px) * var(--cu-card-scale, 1));
+  }
+
+  .slot05 {
+    left: 96%;
+    top: 42%;
+    width: calc(clamp(96px, 15vw, 140px) * var(--cu-card-scale, 1));
+  }
+
+  .slot06 {
+    left: 9%;
+    top: 68%;
+    width: calc(clamp(106px, 17.5vw, 164px) * var(--cu-card-scale, 1));
+  }
+
+  .slot07 {
+    left: 91%;
+    top: 64%;
+    width: calc(clamp(90px, 13.5vw, 128px) * var(--cu-card-scale, 1));
+  }
+
+  .slot08 {
+    left: 86%;
+    top: 84%;
+    width: calc(clamp(98px, 15.5vw, 144px) * var(--cu-card-scale, 1));
+  }
+
+  .slot09 {
+    left: 0%;
+    top: 92%;
+    width: calc(clamp(100px, 16vw, 150px) * var(--cu-card-scale, 1));
+  }
+
+  .slot10 {
+    left: 29%;
+    top: 93%;
+    width: calc(clamp(94px, 14.5vw, 136px) * var(--cu-card-scale, 1));
+  }
+
+  .slot11 {
+    left: 68%;
+    top: 99%;
+    width: calc(clamp(110px, 17vw, 160px) * var(--cu-card-scale, 1));
+  }
+}
+
+@media (min-width: 1024px) {
+  .stage {
+    --cu-amp: 1;
+    --cu-card-scale: 1;
+  }
+
+  .slot01 {
+    left: 45%;
+    top: 3%;
+    width: calc(clamp(124px, 12vw, 232px) * var(--cu-card-scale, 1));
+  }
+
+  .slot02 {
+    left: 25%;
+    top: 20%;
+    width: calc(clamp(104px, 10vw, 190px) * var(--cu-card-scale, 1));
+  }
+
+  .slot03 {
+    left: 77%;
+    top: 13%;
+    width: calc(clamp(108px, 11.5vw, 220px) * var(--cu-card-scale, 1));
+  }
+
+  .slot04 {
+    left: 9%;
+    top: 36%;
+    width: calc(clamp(80px, 8vw, 150px) * var(--cu-card-scale, 1));
+  }
+
+  .slot05 {
+    left: 92%;
+    top: 38%;
+    width: calc(clamp(104px, 10.5vw, 196px) * var(--cu-card-scale, 1));
+  }
+
+  .slot06 {
+    left: 17%;
+    top: 58%;
+    width: calc(clamp(120px, 12vw, 230px) * var(--cu-card-scale, 1));
+  }
+
+  .slot07 {
+    left: 76%;
+    top: 56%;
+    width: calc(clamp(92px, 9.5vw, 176px) * var(--cu-card-scale, 1));
+  }
+
+  .slot08 {
+    left: 84%;
+    top: 75%;
+    width: calc(clamp(106px, 11vw, 204px) * var(--cu-card-scale, 1));
+  }
+
+  .slot09 {
+    left: 1%;
+    top: 88%;
+    width: calc(clamp(108px, 11vw, 210px) * var(--cu-card-scale, 1));
+  }
+
+  .slot10 {
+    left: 31%;
+    top: 88%;
+    width: calc(clamp(96px, 10vw, 186px) * var(--cu-card-scale, 1));
+  }
+
+  .slot11 {
+    left: 65%;
+    top: 98%;
+    width: calc(clamp(118px, 12vw, 226px) * var(--cu-card-scale, 1));
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .slot:hover .lift {
+    transform: translate3d(0, -5px, 0) scale(1.02);
+  }
+
+  .slot:hover .frame {
+    box-shadow: 0px 26px 52px rgba(0, 0, 0, 0.16), 0px 8px 16px rgba(0, 0, 0, 0.07);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lift,
+  .frame {
+    transition: none;
+  }
+}
+
+/* Compact-height safeguards. */
+@media (max-width: 639px) and (max-height: 640px) {
+  .stage {
+    --cu-card-scale: 0.88;
+  }
+
+  .content {
+    top: 21%;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) and (max-height: 520px) {
+  .stage {
+    --cu-card-scale: 0.68;
+    --cu-amp: 0.7;
+  }
+
+  .content {
+    top: 50%;
+  }
+}
+
+@media (min-width: 1024px) and (max-height: 640px) {
+  .stage {
+    --cu-card-scale: 0.82;
+  }
+}

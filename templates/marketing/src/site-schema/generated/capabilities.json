@@ -1,0 +1,41 @@
+[
+  {
+    "id": "hero.floating-gallery",
+    "type": "hero",
+    "variant": "floating-gallery",
+    "placement": "page",
+    "title": "Floating Gallery Hero",
+    "description": "Full-viewport hero with a centered wordmark, accent-colored headline and status line framed by a decorative gallery of floating artwork cards.",
+    "useWhen": [
+      "A single-screen launch or coming-soon page needs one centered message framed by decorative artwork",
+      "The page's primary content is a wordmark, one headline with an accent phrase, and a short status line"
+    ],
+    "avoidWhen": [
+      "The page needs navigation, calls to action, forms, or long-form content",
+      "Artwork cards must carry links, captions, or interactive content"
+    ],
+    "rendering": "server",
+    "contentFields": [
+      {
+        "name": "wordmark",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "status",
+        "required": true,
+        "type": "string"
+      },
+      {
+        "name": "headline",
+        "required": true,
+        "type": "object"
+      },
+      {
+        "name": "cards",
+        "required": true,
+        "type": "array"
+      }
+    ]
+  }
+]

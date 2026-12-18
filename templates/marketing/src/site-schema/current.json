@@ -1,0 +1,185 @@
+{
+  "siteId": "connexup",
+  "siteUrl": "http://localhost:3000",
+  "theme": {
+    "fonts": {
+      "heading": "Poppins",
+      "typography": "Poppins"
+    },
+    "colors": {
+      "background": "#FCFCFC",
+      "foreground": "#141414",
+      "card": "#FFFFFF",
+      "cardForeground": "#141414",
+      "popover": "#FFFFFF",
+      "popoverForeground": "#141414",
+      "primary": "#AE7BFF",
+      "primaryForeground": "#FFFFFF",
+      "secondary": "#F4F4F5",
+      "secondaryForeground": "#141414",
+      "muted": "#F4F4F5",
+      "mutedForeground": "#777777",
+      "accent": "#F4F4F5",
+      "accentForeground": "#141414",
+      "destructive": "#DC2626",
+      "destructiveForeground": "#FFFFFF",
+      "border": "#E9E9EA",
+      "input": "#E9E9EA",
+      "ring": "#AE7BFF"
+    }
+  },
+  "pages": [
+    {
+      "id": "home",
+      "path": "/",
+      "metadata": {
+        "title": "connexup — AI-Powered Marketing & Business Growth",
+        "description": "connexup brings AI-powered marketing and business growth. Launching soon.",
+        "canonicalPath": "/",
+        "robots": {
+          "index": false,
+          "follow": false
+        }
+      },
+      "sections": [
+        {
+          "id": "coming-soon",
+          "type": "hero",
+          "variant": "floating-gallery",
+          "content": {
+            "wordmark": "connexup",
+            "status": "COMING SOON",
+            "headline": {
+              "leadLines": ["AI-Powered", "Marketing &"],
+              "accent": "Business Growth"
+            },
+            "cards": [
+              {
+                "id": "violet-waves",
+                "ratio": "tall",
+                "media": {
+                  "kind": "image",
+                  "path": "/media/47325cba-d865-40b4-b7eb-e640d8010ae3-Untitled_Project_-_Food_Product_IG_Post_-_Soft_Nostalgia.png",
+                  "alt": "Abstract three-dimensional waves in violet and lavender",
+                  "width": 600,
+                  "height": 1067
+                }
+              },
+              {
+                "id": "pink-portrait",
+                "ratio": "portrait",
+                "media": {
+                  "kind": "image",
+                  "path": "/media/c20b9448-40d0-4604-9ac1-6c63332012b7-Untitled_Project_-_Conceptual_Teaser_Instagram_Ad.png",
+                  "alt": "Editorial portrait of a woman in warm pink light",
+                  "width": 600,
+                  "height": 900
+                }
+              },
+              {
+                "id": "yellow-headphones",
+                "ratio": "square",
+                "media": {
+                  "kind": "image",
+                  "path": "/media/9a3e0b10-8788-46f0-8a0e-39fdd2fa50e0-Untitled_Project_-_Conceptual_Teaser_Instagram_Ad_1.png",
+                  "alt": "Minimal product photograph of headphones against a vivid yellow backdrop",
+                  "width": 600,
+                  "height": 600
+                }
+              },
+              {
+                "id": "orange-sunglasses",
+                "ratio": "portrait",
+                "media": {
+                  "kind": "image",
+                  "path": "/media/a052a907-abc8-4b8f-9d12-2f7c5394a223-Untitled_Project_-_Soft_Nostalgia_IG_Ad.png",
+                  "alt": "Conceptual product photograph of sunglasses against a warm orange backdrop",
+                  "width": 600,
+                  "height": 900
+                }
+              },
+              {
+                "id": "blue-analytics",
+                "ratio": "portrait",
+                "media": {
+                  "kind": "image",
+                  "path": "/media/e612f126-b51a-4f7f-905a-9f768379dd00-Untitled_Project_-_croissant_poster_ads_template.png",
+                  "alt": "Laptop showing growth charts and analytics dashboards",
+                  "width": 600,
+                  "height": 900
+                }
+              },
+              {
+                "id": "creative-team",
+                "ratio": "square",
+                "media": {
+                  "kind": "image",
+                  "path": "/media/fe3a8c63-5c66-4474-87a9-b8b8ed62b5a0-Untitled_Project_-_Food_Product_Soft_Nostalgia_IG_Post.png",
+                  "alt": "Creative team collaborating around laptops in a bright studio",
+                  "width": 600,
+                  "height": 600
+                }
+              },
+              {
+                "id": "ai-vision",
+                "ratio": "square",
+                "media": {
+                  "kind": "image",
+                  "path": "/media/d71f40c1-7718-460b-b678-12c2b43229d5-Untitled_Project_-_2.png",
+                  "alt": "AI-inspired artwork glowing in violet and blue",
+                  "width": 600,
+                  "height": 600
+                }
+              },
+              {
+                "id": "bold-graphic",
+                "ratio": "portrait",
+                "media": {
+                  "kind": "image",
+                  "path": "/media/3fbbda95-65dd-4e60-b5b8-de3d2d7b196c-Untitled_Project_-_Restaurant_Promo_-_Quirky_Retro_Minimalist.png",
+                  "alt": "Bold abstract artwork in saturated pink, lime and blue",
+                  "width": 600,
+                  "height": 900
+                }
+              },
+              {
+                "id": "forest-light",
+                "ratio": "portrait",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&h=900&q=80",
+                  "alt": "Sunlight filtering through a deep green forest canopy",
+                  "width": 600,
+                  "height": 900
+                }
+              },
+              {
+                "id": "design-desk",
+                "ratio": "square",
+                "media": {
+                  "kind": "image",
+                  "path": "/media/da5a4875-5a36-499c-bd05-40a24cb1a9c8-Untitled_Project_-_Soft_Nostalgia_Instagram_Ad.png",
+                  "alt": "Designer's desk with colour swatches and creative tools",
+                  "width": 600,
+                  "height": 600
+                }
+              },
+              {
+                "id": "gradient-dream",
+                "ratio": "tall",
+                "media": {
+                  "kind": "image",
+                  "path": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=600&h=1067&q=80",
+                  "alt": "Contemporary gradient artwork blending pink, yellow and violet",
+                  "width": 600,
+                  "height": 1067
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "layout": {}
+}
